@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="BusinessSpeak.Talk.30151101" Value="Coff... Ho bisogno di sangue... per curare le mie ferite..." />
+
+    <String Key="BusinessSpeak.Talk.30151102" Value="Spendi 5 Salute per ottenere 1 Componente d'arma." />
+
+    <String Key="BusinessSpeak.Talk.30151103" Value="Spendi 20 Salute per ottenere 1 Componente d'arma, 1 Arma, e 1 Reliquia." />
+
+    <String Key="BusinessSpeak.Talk.30151104" Value="Rifiuta l'accordo." />
+
+    <String Key="BusinessSpeak.Talk.30151105" Value="Oh, sono vivo... Dammi un momento per riprendere fiato…" />
+
+    <String Key="BusinessSpeak.Talk.30151106" Value="Grazie. Farò pagare quelle streghe!" />
+
+    <String Key="BusinessSpeak.Talk.30151107" Value="Non hai altro sangue da offrire?" />
+
+    <String Key="BusinessSpeak.Talk.30151108" Value="Va bene. Posso resistere ancora un po'..." />
+
+    <String Key="BusinessSpeak.Talk.30151201" Value="Condividi un po' di sangue con me. Ti ricompenserò." />
+
+    <String Key="BusinessSpeak.Talk.30151202" Value="Spendi 5 Salute per ottenere 1 Reliquia." />
+
+    <String Key="BusinessSpeak.Talk.30151203" Value="Spendi 20 Salute per ottenere 3 Reliquie." />
+
+    <String Key="BusinessSpeak.Talk.30151204" Value="Rifiuta l'accordo." />
+
+    <String Key="BusinessSpeak.Talk.30151205" Value="Spero che questo ti sia d'aiuto." />
+
+    <String Key="BusinessSpeak.Talk.30151206" Value="Spero che questi ti siano d'aiuto." />
+
+    <String Key="BusinessSpeak.Talk.30151207" Value="Immagino che la mia fortuna sia davvero pessima..." />
+
+    <String Key="BusinessSpeak.Talk.30152101" Value="A giudicare dal tuo abbigliamento, anche tu sei un cacciatore. Se tieni alla vita, torna indietro finché sei ancora in tempo." />
+
+    <String Key="BusinessSpeak.Talk.30152102" Value="Chiedi a Elena di unirsi a te." />
+
+    <String Key="BusinessSpeak.Talk.30152103" Value="Per ora, collaborare è la scelta giusta. Basta che tu non diventi un peso morto." />
+
+    <String Key="BusinessSpeak.Talk.30153101" Value="Coff... Sangue, cacciatore. Dammene un po'." />
+
+    <String Key="BusinessSpeak.Talk.30153102" Value="Spendi 5 Salute per ottenere 1 Componente d'arma." />
+
+    <String Key="BusinessSpeak.Talk.30153103" Value="Spendi 20 Salute per ottenere 1 Componente d'arma, 1 Arma, e 1 Reliquia." />
+
+    <String Key="BusinessSpeak.Talk.30153104" Value="Rifiuta l'accordo." />
+
+    <String Key="BusinessSpeak.Talk.30153105" Value="Che la Luce Sacra ti benedica." />
+
+    <String Key="BusinessSpeak.Talk.30153106" Value="Deve essere stato Dio a mandarti da me." />
+
+    <String Key="BusinessSpeak.Talk.30153107" Value="E sia." />
+
+    <String Key="BusinessSpeak.Talk.30153108" Value="Allora oggi morirò per mano di un eretico." />
+
+    <String Key="BusinessSpeak.Talk.30153201" Value="Seguace di Dio, ti prego aiutami." />
+
+    <String Key="BusinessSpeak.Talk.30153202" Value="Spendi 5 Salute per ottenere 1 Reliquia." />
+
+    <String Key="BusinessSpeak.Talk.30153203" Value="Spendi 20 Salute per ottenere 3 Reliquie." />
+
+    <String Key="BusinessSpeak.Talk.30153204" Value="Rifiuta l'accordo." />
+
+    <String Key="BusinessSpeak.Talk.30153205" Value="Sei un devoto seguace di Dio." />
+
+    <String Key="BusinessSpeak.Talk.30153206" Value="Che tu possa portare distruzione agli eretici." />
+
+    <String Key="BusinessSpeak.Talk.30153207" Value="Dio... ha distolto lo sguardo da me…?" />
+
+    <String Key="BusinessSpeak.Talk.30181101" Value="Hai bisogno di cure?" />
+
+    <String Key="BusinessSpeak.Talk.30181102" Value="(Applica Benda) Ripristina 30 Salute." />
+
+    <String Key="BusinessSpeak.Talk.30181103" Value="(Bevi Pozione) Salute massima +10." />
+
+    <String Key="BusinessSpeak.Talk.30221101" Value="Pesciolino, Vuoi giocare con me? Se perdi, diventerai il mio cagnolino." />
+
+    <String Key="BusinessSpeak.Talk.30221102" Value="Grr, sottovaluti il mio potere!" />
+
+    <String Key="BusinessSpeak.Talk.30221103" Value="Grr, sottovaluti il mio potere!" />
+
+    <String Key="BusinessSpeak.Talk.30221104" Value="Grr, sottovaluti il mio potere!" />
+
+    <String Key="BusinessSpeak.Talk.30221105" Value="Grr, sottovaluti il mio potere!" />
+
+    <String Key="BusinessSpeak.Talk.30221106" Value="Grr, sottovaluti il mio potere!" />
+
+    <String Key="BusinessSpeak.Talk.30221107" Value="Lascia perdere. Magari la prossima volta." />
+
+    <String Key="BusinessSpeak.Talk.30221108" Value="Hai già paura?" />
+
+    <String Key="BusinessSpeak.Talk.30221201" Value="Maledizione... Non riesco ancora a battere un cacciatore?" />
+
+    <String Key="BusinessSpeak.Talk.30221202" Value="Tutto qui? È tutto ciò che sai fare??" />
+
+    <String Key="BusinessSpeak.Talk.30221203" Value="Aspetta e vedrai. La prossima volta, ti terrò sotto il mio tacco!" />
+
+    <String Key="BusinessSpeak.Talk.30231101" Value="Aprire il forziere? Sembra che attirerà strani mostri." />
+
+    <String Key="BusinessSpeak.Talk.30231102" Value="Non importa. Aprilo comunque." />
+
+    <String Key="BusinessSpeak.Talk.30231103" Value="Non importa. Aprilo comunque." />
+
+    <String Key="BusinessSpeak.Talk.30231104" Value="Non importa. Aprilo comunque." />
+
+    <String Key="BusinessSpeak.Talk.30231105" Value="Non importa. Aprilo comunque." />
+
+    <String Key="BusinessSpeak.Talk.30231106" Value="Non importa. Aprilo comunque." />
+
+    <String Key="BusinessSpeak.Talk.30231107" Value="Lascia perdere. Magari la prossima volta." />
+
+    <String Key="BusinessSpeak.Talk.30241101" Value="Sono braccato dai mostri. Puoi aiutarmi?" />
+
+    <String Key="BusinessSpeak.Talk.30241102" Value="Sono pronto." />
+
+    <String Key="BusinessSpeak.Talk.30241103" Value="Sono pronto." />
+
+    <String Key="BusinessSpeak.Talk.30241104" Value="Sono pronto." />
+
+    <String Key="BusinessSpeak.Talk.30241105" Value="Sono pronto." />
+
+    <String Key="BusinessSpeak.Talk.30241106" Value="Sono pronto." />
+
+    <String Key="BusinessSpeak.Talk.30241107" Value="Lascia perdere. Magari la prossima volta." />
+
+    <String Key="BusinessSpeak.Talk.30251101" Value="Pesca una carta." />
+
+    <String Key="BusinessSpeak.Talk.30251102" Value="Rivela il destino." />
+
+    <String Key="BusinessSpeak.Talk.30251103" Value="Sembra che tu non sia ancora stato scelto dal destino. Fino al nostro prossimo incontro." />
+
+    <String Key="BusinessSpeak.Talk.30251104" Value="Hai pescato &quot;Il Matto,&quot; simbolo dell'inizio di un viaggio... Ti dono questi vecchi stivali. Che la strada davanti a te sia meno impervia." />
+
+    <String Key="BusinessSpeak.Talk.30251105" Value="Hai pescato &quot;Il Mago,&quot; un vortice di pensieri intrecciati... Questo cilindro ti spetta per destino. Prendilo." />
+
+    <String Key="BusinessSpeak.Talk.30251106" Value="Hai pescato &quot;La Papessa,&quot; un segno di echi abissali... Custodisci bene questa ghirlanda. Potrebbe proteggerti dalle calamità." />
+
+    <String Key="BusinessSpeak.Talk.30251107" Value="Hai pescato &quot;L'Imperatrice,&quot; una proiezione della fertile maternità... Che questo forziere ti conceda abbondanza." />
+
+    <String Key="BusinessSpeak.Talk.30251108" Value="Hai pescato &quot;L'Imperatore,&quot; la manifestazione dell'ordine e dell'autorità... Impugna la spada. Che la sua lama squarci la confusione." />
+
+    <String Key="BusinessSpeak.Talk.30251109" Value="Hai pescato &quot;Il Papa,&quot; un riflesso del velo sacro... Lo scettro disperderà la malvagità per te." />
+
+    <String Key="BusinessSpeak.Talk.30251110" Value="Hai pescato &quot;Gli Amanti,&quot; l'intreccio dei due fili del destino... Ti affido questa confezione regalo. Che gli amanti trovino un legame eterno." />
+
+    <String Key="BusinessSpeak.Talk.30251111" Value="Hai pescato &quot;Il Carro,&quot; una favola sul superamento degli ostacoli... La ruota è tua. Nessuno potrà sbarrarti la strada." />
+
+    <String Key="BusinessSpeak.Talk.30251112" Value="Hai pescato &quot;La Forza,&quot; una metafora del domare le belve con il fuoco del cuore... Questi schinieri ti calzano bene. Che i tuoi passi siano saldi come una montagna." />
+
+    <String Key="BusinessSpeak.Talk.30251113" Value="Hai pescato &quot;L'Eremita,&quot; le braci morenti di una lanterna in cerca... Ti dono questo mantello. Può celare la tua figura nella notte oscura." />
+
+    <String Key="BusinessSpeak.Talk.30251114" Value="Hai pescato &quot;La Ruota della Fortuna,&quot; la misura del cambiamento costante... Solleva la bilancia, e lascia che vegli eternamente su di te." />
+
+    <String Key="BusinessSpeak.Talk.30251115" Value="Hai pescato &quot;La Giustizia,&quot; una crepa che giudica l'essenza... Ti affido questa spada. Che la sua lama rimanga fedele alla tua visione." />
+
+    <String Key="BusinessSpeak.Talk.30251116" Value="Hai pescato &quot;L'Appeso,&quot; un nodo nato da una prospettiva capovolta... Conserva questa corda. Potrebbe ancora rivelarsi molto utile." />
+
+    <String Key="BusinessSpeak.Talk.30251117" Value="Hai pescato &quot;La Morte,&quot; rivelazione dell'inevitabile fine... Questa falce smussata ti ha incontrato. È utile per tagliare erba e rampicanti." />
+
+    <String Key="BusinessSpeak.Talk.30251118" Value="Hai pescato &quot;La Temperanza,&quot; un segno in cui due elementi si fondono... Questo amuleto d'argilla è tuo. Indossalo vicino al cuore per trovare la pace." />
+
+    <String Key="BusinessSpeak.Talk.30251119" Value="Hai pescato &quot;Il Diavolo,&quot; la sostanza delle catene del desiderio... Lancia la moneta. Che esca testa o croce, il cammino davanti a te resta ancora da scrivere." />
+
+    <String Key="BusinessSpeak.Talk.30251120" Value="Hai pescato &quot;La Torre,&quot; le rovine di un preludio crollato... Questa chiave cade nel tuo palmo. Una porta attende di essere aperta." />
+
+    <String Key="BusinessSpeak.Talk.30251121" Value="Hai pescato &quot;La Stella,&quot; un frammento di debole speranza... Questo bastone è tuo. La sua tenue luce potrebbe riscaldare la fredda notte." />
+
+    <String Key="BusinessSpeak.Talk.30251122" Value="Hai pescato &quot;La Luna,&quot; un velo di illusioni... Cammina con questo bastone, e la nebbia spettrale arretrerà di tre passi." />
+
+    <String Key="BusinessSpeak.Talk.30251123" Value="Hai pescato &quot;Il Sole,&quot; resti di una cocente falsità... Ti affido questo bastone da passeggio. Che aggiunga un po' di calore ai tuoi viaggi." />
+
+    <String Key="BusinessSpeak.Talk.30251124" Value="Hai pescato &quot;Il Giudizio,&quot; ricettacolo della resa dei conti... Lo spadone è tuo da impugnare. Recidi il fuoco karmico e salda i vecchi debiti." />
+
+    <String Key="BusinessSpeak.Talk.30251125" Value="Hai pescato &quot;Il Mondo,&quot; detriti di un ciclo concluso... Pongo questo sassolino nel tuo palmo, che possa diffondere un tenue bagliore sul tuo nuovo viaggio." />
+
+    <String Key="BusinessSpeak.Talk.30261101" Value="Cacciatore, ti prego aiutami!" />
+
+    <String Key="BusinessSpeak.Talk.30261102" Value="Prima calmati." />
+
+    <String Key="BusinessSpeak.Talk.30261103" Value="Che cosa è successo?" />
+
+    <String Key="BusinessSpeak.Talk.30261104" Value="Si è sentito un forte rumore in città, e poi i mostri hanno cominciato a riversarsi fuori dai boschi." />
+
+    <String Key="BusinessSpeak.Talk.30261105" Value="Tutta questa zona pullula di mostri... Dobbiamo andarcene in fretta." />
+
+    <String Key="BusinessSpeak.Talk.30261106" Value="Questo posto non è sicuro. Dov'è il porto più vicino?" />
+
+    <String Key="BusinessSpeak.Talk.30261107" Value="C'è un porto in città. Ti ci porterò!" />
+
+    <String Key="BusinessSpeak.Talk.30261108" Value="Ho l'impressione che tu mi stia mentendo, perché non sono coraggioso..." />
+
+    <String Key="BusinessSpeak.Talk.30261109" Value="OH?" />
+
+    <String Key="BusinessSpeak.Talk.30261110" Value="Quindi sei ancora vivo?" />
+
+    <String Key="BusinessSpeak.Talk.30261111" Value="Ma guarda, piccolo...! Ugh, non è il momento di scherzare—abbiamo un'emergenza da affrontare!" />
+
+    <String Key="BusinessSpeak.Talk.30261112" Value="Sono Lily, un'apprendista sacerdotessa. Un'improvvisa Calamità delle Streghe si è abbattuta sull'isola, che ormai è caduta. Mi è stato affidato il compito di allestire qui un accampamento temporaneo per radunare i sopravvissuti." />
+
+    <String Key="BusinessSpeak.Talk.30261113" Value="Proprio ora, davanti a te si presenta un'occasione irripetibile. Se riusciremo a collaborare e a superare questa crisi, le nostre imprese saranno sicuramente celebrate e cantate per generazioni—proprio come quelle del leggendario cacciatore Reinhardt!" />
+
+    <String Key="BusinessSpeak.Talk.30261114" Value="Eroe, che ne pensi?" />
+
+    <String Key="BusinessSpeak.Talk.30261115" Value="Quindi, che cosa dovrei fare?" />
+
+    <String Key="BusinessSpeak.Talk.30261116" Value="NO." />
+
+    <String Key="BusinessSpeak.Talk.30261117" Value="Supera ogni difficoltà e salva tutti gli esseri viventi! È così semplice." />
+
+    <String Key="BusinessSpeak.Talk.30261118" Value="..." />
+
+    <String Key="BusinessSpeak.Talk.30261119" Value="Allora lascia fare a me! &quot;Futuro&quot; sacerdote leggendario!" />
+
+    <String Key="BusinessSpeak.Talk.30261120" Value="Non sembra affatto semplice..." />
+
+    <String Key="BusinessSpeak.Talk.30261121" Value="Come cacciatore, non hai proprio nessuna ambizione??" />
+
+    <String Key="BusinessSpeak.Talk.30261122" Value="Non dovrebbe essere semplice per un &quot;futuro&quot; cacciatore leggendario?" />
+
+    <String Key="BusinessSpeak.Talk.30261123" Value="In realtà ho molta paura di morire, e non ho alcun desiderio di farmi coinvolgere nella tua strana avventura." />
+
+    <String Key="BusinessSpeak.Talk.30261124" Value="Io sì. Ho intenzione di dirigermi ai moli, salire su una nave, e scappare." />
+
+    <String Key="BusinessSpeak.Talk.30261125" Value="Sembra abbastanza ragionevole..." />
+
+    <String Key="BusinessSpeak.Talk.30261126" Value="Non mi stai mentendo, vero..." />
+
+    <String Key="BusinessSpeak.Talk.30261127" Value="Forse non lo sai, ma l'intera isola sembra essere circondata da una tempesta evocata dalle streghe. Finché questo caos non verrà fermato, nessuno potrà fuggire." />
+
+    <String Key="BusinessSpeak.Talk.30261128" Value="Maledizione..." />
+
+    <String Key="BusinessSpeak.Talk.30261129" Value="Santo cielo, che cosa ho mai fatto per meritarmi tutto questo?!" />
+
+    <String Key="BusinessSpeak.Talk.30261130" Value="Allora mettiamoci in cammino! &quot;Futuro&quot; cacciatore leggendario!" />
+
+    <String Key="BusinessSpeak.Talk.30261131" Value="Smettila di pensare a tutte quelle sciocchezze. È ora di partire!" />
+
+    <String Key="BusinessSpeak.Talk.30261132" Value="Guarda il lato positivo. Ora almeno hai un obiettivo, andiamo." />
+
+    <String Key="BusinessSpeak.Talk.30271101" Value="Hai bisogno che la sventura venga allontanata?" />
+
+    <String Key="BusinessSpeak.Talk.30271102" Value="Inverti il destino di una Carta dei Tarocchi." />
+
+    <String Key="BusinessSpeak.Talk.30271103" Value="Non ne ho bisogno." />
+
+    <String Key="BusinessSpeak.Talk.30271104" Value="Allora che il destino ci faccia incontrare di nuovo." />
+
+    <String Key="BusinessSpeak.Talk.30272101" Value="Tu sei dunque colui che porta il destino. Ti prego di permettermi di seguirti." />
+
+    <String Key="BusinessSpeak.Talk.30272102" Value="Accetta la richiesta dell'indovina." />
+
+    <String Key="BusinessSpeak.Talk.30272103" Value="Grazie, Vostra Grazia." />
+
+    <String Key="BusinessSpeak.Talk.30283101" Value="Ah... Dove sono finiti i mostri?" />
+
+    <String Key="BusinessSpeak.Talk.30283102" Value="Li ho uccisi tutti." />
+
+    <String Key="BusinessSpeak.Talk.30283103" Value="Fiuu, finalmente siamo al sicuro. Quando avrò trovato la mia forgia, verrò ad aiutarti!" />
+
+    <String Key="BusinessSpeak.Talk.30331101" Value="Chi sei? Non vorrai mica le mie bombe, vero?" />
+
+    <String Key="BusinessSpeak.Talk.30331102" Value="Invita Jenny a unirsi a te." />
+
+    <String Key="BusinessSpeak.Talk.30331103" Value="Non avrai nessuna bomba!" />
+
+    <String Key="BusinessSpeak.Talk.30341101" Value="Be', questa dannata tempesta ci ha intrappolati su quest'isola." />
+
+    <String Key="BusinessSpeak.Talk.30341102" Value="Invita Marcus a unirsi a te." />
+
+    <String Key="BusinessSpeak.Talk.30341103" Value="Bene. Riduciamo questi mostri in poltiglia." />
+
+    <String Key="BusinessSpeak.Talk.30351101" Value="Maledizione, mi ci è voluta un'eternità per mettere insieme mille monete. Posso unirmi a te?" />
+
+    <String Key="BusinessSpeak.Talk.30351102" Value="Invita Lanny a unirsi a te." />
+
+    <String Key="BusinessSpeak.Talk.30351103" Value="Come previsto la caccia fa guadagnare. Che sia qualcun altro a badare alla bancarella." />
+
+    <String Key="BusinessSpeak.Talk.30411101" Value="In breve: Long Tong. Cacciatore." />
+
+    <String Key="BusinessSpeak.Talk.30411102" Value="Presenta l'accampamento a Long Tong." />
+
+    <String Key="BusinessSpeak.Talk.30411103" Value="In breve: mi unirò a te." />
+
+    <String Key="BusinessSpeak.Talk.30421101" Value="Sono la bellissima ragazza cosmica, super, imbattibile e indovina! Il destino garantiva assolutamente che ci saremmo incontrati proprio qui!" />
+
+    <String Key="BusinessSpeak.Talk.30421102" Value="?" />
+
+    <String Key="BusinessSpeak.Talk.30421103" Value="Non pensarci troppo. Stella si unirà sicuramente, assolutamente!" />
+
+    <String Key="BusinessSpeak.Talk.30431101" Value="Hai lasciato cadere un'ascia d'oro o un'ascia d'argento?" />
+
+    <String Key="BusinessSpeak.Talk.30431102" Value="Ho lasciato cadere un'ascia d'oro." />
+
+    <String Key="BusinessSpeak.Talk.30431103" Value="Ho lasciato cadere un'ascia d'argento." />
+
+    <String Key="BusinessSpeak.Talk.30431104" Value="Non uso asce. Uso pistole." />
+
+    <String Key="BusinessSpeak.Talk.30431105" Value="Come desideri." />
+
+    <String Key="BusinessSpeak.Talk.30431106" Value="Come desideri." />
+
+    <String Key="BusinessSpeak.Talk.30431107" Value="Sei davvero un bambino onesto." />
+
+    <String Key="BusinessSpeak.Talk.30431201" Value="Nessuna risposta." />
+
+    <String Key="BusinessSpeak.Talk.30441101" Value="Ehi, eroe! Ho una sorpresa per te!" />
+
+    <String Key="BusinessSpeak.Talk.30441102" Value="(Scatola a sinistra) Perdi 10 Salute, ottieni 50 Monete." />
+
+    <String Key="BusinessSpeak.Talk.30441103" Value="(Scatola a destra) Ripristina 10 Salute, ottieni 1 Reliquia casuale." />
+
+    <String Key="BusinessSpeak.Talk.30441104" Value="La mia sorpresa ti ha commosso?" />
+
+    <String Key="BusinessSpeak.Talk.30442101" Value="Riposati. Con me nei paraggi, sei perfettamente al sicuro." />
+
+    <String Key="BusinessSpeak.Talk.30442102" Value="(Riposati) Ripristina 30 Salute." />
+
+    <String Key="BusinessSpeak.Talk.30442103" Value="(Rimani vigile) Perdi 10 Salute, ottieni 1 Reliquia casuale." />
+
+    <String Key="BusinessSpeak.Talk.30442104" Value="Quanto sei testardo. Ecco, prendi questo." />
+
+    <String Key="BusinessSpeak.Talk.30442105" Value="Riposati per bene, così avrai la forza necessaria per le battaglie che ti attendono~" />
+
+    <String Key="BusinessSpeak.Talk.30443101" Value="I tesori di oggi sono davvero speciali.! Vuoi dare un'occhiata?" />
+
+    <String Key="BusinessSpeak.Talk.30443102" Value="Prendi direttamente 10 Monete." />
+
+    <String Key="BusinessSpeak.Talk.30443103" Value="Dai un'occhiata senza impegno. (Perdi 5 Salute)" />
+
+    <String Key="BusinessSpeak.Talk.30443104" Value="Oh, una Reliquia. Sicuro di non voler dare un'altra occhiata?" />
+
+    <String Key="BusinessSpeak.Talk.30443105" Value="Prendila direttamente." />
+
+    <String Key="BusinessSpeak.Talk.30443106" Value="Cerca a fondo. (Perdi 20 Salute)" />
+
+    <String Key="BusinessSpeak.Talk.30443107" Value="Hehe, una Reliquia Epica. Vuoi riprovare?" />
+
+    <String Key="BusinessSpeak.Talk.30443108" Value="Meglio smettere finché sono in vantaggio!" />
+
+    <String Key="BusinessSpeak.Talk.30443109" Value="Cerca ancora più attentamente. (Perdi 50 Salute)" />
+
+    <String Key="BusinessSpeak.Talk.30443110" Value="Wow, una Reliquia Leggendaria! Continua a cercare. Più alto è il rischio, maggiore è la ricompensa!~" />
+
+    <String Key="BusinessSpeak.Talk.30443111" Value="È ora di andare. Bisogna sapere quando fermarsi." />
+
+    <String Key="BusinessSpeak.Talk.30443112" Value="Cerca attentamente un'ultima volta. (Perdi 200 Salute)" />
+
+    <String Key="BusinessSpeak.Talk.30443113" Value="Sapevo che avevi buon gusto! Il mio intuito sulle persone non sbaglia mai~" />
+
+    <String Key="BusinessSpeak.Talk.30443114" Value="Tch~~~~~" />
+
+    <String Key="BusinessSpeak.Talk.30443115" Value="Che noia~ Ti fermi già?" />
+
+    <String Key="BusinessSpeak.Talk.30443116" Value="Mamma mia. Quando sei diventato così terribilmente noioso?" />
+
+    <String Key="BusinessSpeak.Talk.30443117" Value="Eh~ Sei già arrivato fin qui. Un altro non farà male!" />
+
+    <String Key="BusinessSpeak.Talk.30444101" Value="Dimentica ciò che hai visto. Non dire una parola a nessuno! In cambio, ti creerò una Reliquia personalizzata." />
+
+    <String Key="BusinessSpeak.Talk.30444102" Value="Voglio una Reliquia &lt;color=#e92f2f&gt;Fisica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444103" Value="Voglio una Reliquia &lt;color=#11f7ef&gt;Gelida&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444104" Value="Voglio una Reliquia &lt;color=#f7e301&gt;Fulminea&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444105" Value="Voglio una Reliquia &lt;color=#3dda4f&gt;Acida&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444106" Value="Voglio una Reliquia &lt;color=#f44f06&gt;Infuocata&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444107" Value="Ora scegli una qualità." />
+
+    <String Key="BusinessSpeak.Talk.30444108" Value="Ora scegli una qualità." />
+
+    <String Key="BusinessSpeak.Talk.30444109" Value="Ora scegli una qualità." />
+
+    <String Key="BusinessSpeak.Talk.30444110" Value="Ora scegli una qualità." />
+
+    <String Key="BusinessSpeak.Talk.30444111" Value="Ora scegli una qualità." />
+
+    <String Key="BusinessSpeak.Talk.30444112" Value="(Questo costa denaro?) Qualità Comune." />
+
+    <String Key="BusinessSpeak.Talk.30444113" Value="(Spendi poco) Paga 10 Monete per ottenere la qualità &lt;color=#05b2ea&gt;Rara&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444114" Value="(Spendi molto) Paga 50 Monete per ottenere la qualità &lt;color=#b41cf4&gt;Epica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444115" Value="(Spendi una fortuna) Paga 200 Monete per ottenere la qualità &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444116" Value="(Questo costa denaro?) Qualità Comune." />
+
+    <String Key="BusinessSpeak.Talk.30444117" Value="(Spendi poco) Paga 10 Monete per ottenere la qualità &lt;color=#05b2ea&gt;Rara&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444118" Value="(Spendi molto) Paga 50 Monete per ottenere la qualità &lt;color=#b41cf4&gt;Epica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444119" Value="(Spendi una fortuna) Paga 200 Monete per ottenere la qualità &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444120" Value="(Questo costa denaro?) Qualità Comune." />
+
+    <String Key="BusinessSpeak.Talk.30444121" Value="(Spendi poco) Paga 10 Monete per ottenere la qualità &lt;color=#05b2ea&gt;Rara&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444122" Value="(Spendi molto) Paga 50 Monete per ottenere la qualità &lt;color=#b41cf4&gt;Epica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444123" Value="(Spendi una fortuna) Paga 200 Monete per ottenere la qualità &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444124" Value="(Questo costa denaro?) Qualità Comune." />
+
+    <String Key="BusinessSpeak.Talk.30444125" Value="(Spendi poco) Paga 10 Monete per ottenere la qualità &lt;color=#05b2ea&gt;Rara&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444126" Value="(Spendi molto) Paga 50 Monete per ottenere la qualità &lt;color=#b41cf4&gt;Epica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444127" Value="(Spendi una fortuna) Paga 200 Monete per ottenere la qualità &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444128" Value="(Questo costa denaro?) Qualità Comune." />
+
+    <String Key="BusinessSpeak.Talk.30444129" Value="(Spendi poco) Paga 10 Monete per ottenere la qualità &lt;color=#05b2ea&gt;Rara&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444130" Value="(Spendi molto) Paga 50 Monete per ottenere la qualità &lt;color=#b41cf4&gt;Epica&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444131" Value="(Spendi una fortuna) Paga 200 Monete per ottenere la qualità &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30444132" Value="Me l'hai promesso! Non dire una parola!!" />
+
+    <String Key="BusinessSpeak.Talk.30445101" Value="Ebbene, ebbene! Eroe, che ne dici di una pozione meravigliosa?" />
+
+    <String Key="BusinessSpeak.Talk.30445102" Value="(Scegli la quantità) Prendi 3 pozioni casuali." />
+
+    <String Key="BusinessSpeak.Talk.30445103" Value="(Scegli la qualità) Prendi 1 pozione &lt;color=#f4a51c&gt;Leggendaria&lt;/color&gt;." />
+
+    <String Key="BusinessSpeak.Talk.30445104" Value="Scelta intelligente~" />
+
+    <String Key="BusinessSpeak.Talk.30441201" Value="Grazie per essere passato!~" />
+
+    <String Key="BusinessSpeak.Talk.30441301" Value="Torna la prossima volta. Sto chiudendo il negozio~" />
+
+    <String Key="BusinessSpeak.Talk.30441401" Value="Torna a trovarmi qualche volta." />
+
+    <String Key="BusinessSpeak.Talk.30441501" Value="Oh cielo, cominciavo a pensare che ti fossi dimenticato di me, eroe?" />
+
+    <String Key="BusinessSpeak.Talk.30441601" Value="Eroe, che sorpresa incontrarti di nuovo in questo mondo." />
+
+    <String Key="BusinessSpeak.Talk.30442201" Value="Grazie per essere passato!~" />
+
+    <String Key="BusinessSpeak.Talk.30442301" Value="Torna la prossima volta. Sto chiudendo il negozio~" />
+
+    <String Key="BusinessSpeak.Talk.30442401" Value="Torna a trovarmi qualche volta." />
+
+    <String Key="BusinessSpeak.Talk.30442501" Value="Oh cielo, cominciavo a pensare che ti fossi dimenticato di me, eroe?" />
+
+    <String Key="BusinessSpeak.Talk.30442601" Value="Eroe, che sorpresa incontrarti di nuovo in questo mondo." />
+
+    <String Key="BusinessSpeak.Talk.30443201" Value="Grazie per essere passato!~" />
+
+    <String Key="BusinessSpeak.Talk.30443301" Value="Torna la prossima volta. Sto chiudendo il negozio~" />
+
+    <String Key="BusinessSpeak.Talk.30443401" Value="Torna a trovarmi qualche volta." />
+
+    <String Key="BusinessSpeak.Talk.30443501" Value="Oh cielo, cominciavo a pensare che ti fossi dimenticato di me, eroe?" />
+
+    <String Key="BusinessSpeak.Talk.30443601" Value="Eroe, che sorpresa incontrarti di nuovo in questo mondo." />
+
+    <String Key="BusinessSpeak.Talk.30444201" Value="Grazie per essere passato!~" />
+
+    <String Key="BusinessSpeak.Talk.30444301" Value="Torna la prossima volta. Sto chiudendo il negozio~" />
+
+    <String Key="BusinessSpeak.Talk.30444401" Value="Torna a trovarmi qualche volta." />
+
+    <String Key="BusinessSpeak.Talk.30444501" Value="Oh cielo, cominciavo a pensare che ti fossi dimenticato di me, eroe?" />
+
+    <String Key="BusinessSpeak.Talk.30444601" Value="Eroe, che sorpresa incontrarti di nuovo in questo mondo." />
+
+    <String Key="BusinessSpeak.Talk.30445201" Value="Grazie per essere passato!~" />
+
+    <String Key="BusinessSpeak.Talk.30445301" Value="Torna la prossima volta. Sto chiudendo il negozio~" />
+
+    <String Key="BusinessSpeak.Talk.30445401" Value="Torna a trovarmi qualche volta." />
+
+    <String Key="BusinessSpeak.Talk.30445501" Value="Oh cielo, cominciavo a pensare che ti fossi dimenticato di me, eroe?" />
+
+    <String Key="BusinessSpeak.Talk.30445601" Value="Eroe, che sorpresa incontrarti di nuovo in questo mondo." />
+
+    <String Key="BusinessSpeak.Talk.30461101" Value="Una lapide civilizzata, che osserva con indifferenza ogni visitatore." />
+
+    <String Key="BusinessSpeak.Talk.30471101" Value="Frammento di cristallo rimasto dopo la morte del falso dio. Desideri..." />
+
+    <String Key="BusinessSpeak.Talk.30471102" Value="Distruggi il frammento." />
+
+    <String Key="BusinessSpeak.Talk.30471103" Value="Lascia decidere a Lily." />
+
+    <String Key="BusinessSpeak.Talk.30541101" Value="Hmm?... Questa scena... sembra già successa prima?" />
+
+    <String Key="BusinessSpeak.Talk.30551101" Value="Ti prego... devi... non... arrenderti mai..." />
+
+    <String Key="BusinessSpeak.Talk.30561101" Value="Hai sottratto una piccola barca all'Ordine. Desideri..." />
+
+    <String Key="BusinessSpeak.Talk.30561102" Value="Salpa." />
+
+    <String Key="BusinessSpeak.Talk.30571101" Value="Cacciatore, dobbiamo andarcene da qui, presto!" />
+
+    <String Key="BusinessSpeak.Talk.30571102" Value="Non abbiamo già ripetuto questa scena molte volte?" />
+
+    <String Key="BusinessSpeak.Talk.30571103" Value="Va bene." />
+
+    <String Key="BusinessSpeak.Talk.30571104" Value="Cacciatore, forse sei troppo stressato. Andiamocene e basta, ti prego." />
+
+    <String Key="BusinessSpeak.Talk.30571105" Value="Forza, muoviamoci! Sbrigati, Cacciatore!" />
+
+    <String Key="BusinessSpeak.Talk.30571201" Value="Cacciatore, stai bene?" />
+
+    <String Key="BusinessSpeak.Talk.30571301" Value="Cacciatore... ti prego fai molta attenzione!" />
+
+    <String Key="BusinessSpeak.Talk.30581101" Value="Cacciatore, lo sento. Il muro della tempesta è scomparso." />
+
+    <String Key="BusinessSpeak.Talk.30581102" Value="Come ti senti?" />
+
+    <String Key="BusinessSpeak.Talk.30581103" Value="Sto bene. Non preoccuparti. Questo posto sta crollando. Dobbiamo andare." />
+
+    <String Key="BusinessSpeak.Talk.30581104" Value="Vai al porto." />
+
+    <String Key="BusinessSpeak.Talk.130112101" Value="Buona qualità, prezzo equo, onestà con tutti." />
+
+    <String Key="BusinessSpeak.Talk.130151101" Value="Coff... C'è qualcuno...? Aiutatemi... Vi prego..." />
+
+    <String Key="BusinessSpeak.Talk.130151201" Value="Fa male... fa così male..." />
+
+    <String Key="BusinessSpeak.Talk.130153101" Value="Maledetta strega... coff..." />
+
+    <String Key="BusinessSpeak.Talk.130153201" Value="Devo... purificare tutti i mostri..." />
+
+    <String Key="BusinessSpeak.Talk.130161101" Value="Pozioni fresche! Appena uscite dal calderone!" />
+
+    <String Key="BusinessSpeak.Talk.130161201" Value="Qualcuno vuole una pozione?" />
+
+    <String Key="BusinessSpeak.Talk.130201101" Value="Oh, un altro cacciatore. Vuoi potenziare la tua arma?" />
+
+    <String Key="BusinessSpeak.Talk.130401101" Value="Avviso a tutti gli esseri dell'Isola di Wavelock:" />
+
+    <String Key="BusinessSpeak.Talk.130401102" Value="Per supremo decreto della Chiesa del Sacro Sole, quest'area è stata designata come: Zona di Contaminazione Caotica Profonda Irreversibile." />
+
+    <String Key="BusinessSpeak.Talk.130401103" Value="È ora in corso l'esecuzione del Protocollo di Purificazione Finale." />
+
+    <String Key="BusinessSpeak.Talk.130401104" Value="Possano i vostri spiriti rimanenti trovare la salvezza nella purezza e nella pace assolute." />
+
+    <String Key="BusinessSpeak.Talk.130401105" Value="Purificazione, inizio." />
+
+    <String Key="BusinessSpeak.Talk.130444101" Value="Eek! Da dove sei spuntato? Mi hai quasi fatto morire di paura!" />
+
+    <String Key="BusinessSpeak.Talk.230141101" Value="Impiegnerò ogni briciolo della mia magia per curarti." />
+
+    <String Key="BusinessSpeak.Talk.230371101" Value="Presto, presto! Il circo sta per iniziare!" />
+
+    <String Key="BusinessSpeak.Talk.230372101" Value="Di chi stai aspettando l'esibizione?" />
+
+    <String Key="BusinessSpeak.Talk.230373101" Value="Whoa, attento! Non precipitare sul pubblico qui sotto!" />
+
+    <String Key="BusinessSpeak.Talk.230374101" Value="Aspetta... siamo già morti?" />
+
+    <String Key="BusinessSpeak.Talk.230375101" Value="La principessa si è davvero superata con la torta!" />
+
+    <String Key="BusinessSpeak.Talk.230381101" Value="Dev'esserci un errore... Non posso essere un eretico..." />
+
+    <String Key="BusinessSpeak.Talk.230391101" Value="Se questa è la volontà degli dei, allora l'accetto..." />
+
+    <String Key="BusinessSpeak.Talk.230262101" Value="Era Ella? Come ha fatto a ridursi così? Ieri l'ho vista ancora distribuire pane ai poveri......" />
+
+    <String Key="BusinessSpeak.Talk.230262201" Value="Cacciatore, una volta attraversata la Città Bassa davanti a noi, raggiungeremo il porto." />
+
+    <String Key="BusinessSpeak.Talk.230262301" Value="Mi dispiace, Cacciatore... La tempesta ha distrutto le navi. Dovremo trovare un'altra strada." />
+
+    <String Key="BusinessSpeak.Talk.230262401" Value="Com'è potuta finire così la festa? Tutti... tutti sono diventati mostri..." />
+
+    <String Key="BusinessSpeak.Talk.230262501" Value="Cacciatore, c'è qualcosa di strano in questa fogna. Dovremmo addentrarci ancora?" />
+
+    <String Key="BusinessSpeak.Talk.230262601" Value="Persino la Fortezza di Wavelock è caduta... Riusciremo davvero a uscirne, Cacciatore?" />
+
+    <String Key="BusinessSpeak.Talk.230262701" Value="Quel mostro era terrificante, ma... in qualche modo... sembrava familiare." />
+
+    <String Key="BusinessSpeak.Talk.230262801" Value="Finalmente siamo dentro la fortezza, Cacciatore. Non so cosa ci attenda più avanti." />
+
+    <String Key="BusinessSpeak.Talk.230262901" Value="Il cuore di questo disastro dovrebbe essere poco più avanti. Ti prego, fai attenzione!" />
+
+    <String Key="BusinessSpeak.Talk.230263001" Value="Qualunque cosa accada, Cacciatore, resterò con te." />
+
+    <String Key="BusinessSpeak.Talk.500000101" Value="Sembra che siamo al sicuro. Per ora." />
+
+    <String Key="BusinessSpeak.Talk.500000201" Value="Ma l'Ordine ci inseguirà fino ai confini della terra, vero?" />
+
+    <String Key="BusinessSpeak.Talk.500000301" Value="Dopo ciò che abbiamo visto dell'Ordine? Possiamo scordarci pace e tranquillità." />
+
+    <String Key="BusinessSpeak.Talk.500000401" Value="Allora... che cosa facciamo adesso?" />
+
+    <String Key="BusinessSpeak.Talk.500000501" Value="In breve: non c'è via di fuga." />
+
+    <String Key="BusinessSpeak.Talk.500000601" Value="Allora facciamoli saltare in aria! Se bruciamo noi, bruceranno con noi!" />
+
+    <String Key="BusinessSpeak.Talk.500000701" Value="Uh... devo morire anch'io?" />
+
+    <String Key="BusinessSpeak.Talk.500000801" Value="Sì. Questo dev'essere il nostro destino cosmico, super, imbattibile,, garantito al cento per cento." />
+
+    <String Key="BusinessSpeak.Talk.500000901" Value="?" />
+
+    <String Key="BusinessSpeak.Talk.500001001" Value="......" />
+
+    <String Key="BusinessSpeak.Talk.500001101" Value="Se dobbiamo davvero entrare in guerra con l'Ordine, la nostra squadra non dovrebbe avere un nome?" />
+
+    <String Key="BusinessSpeak.Talk.500001201" Value="Squadra Autodistruzione! Facciamo saltare in aria quei bastardi!" />
+
+    <String Key="BusinessSpeak.Talk.500001301" Value="Abbiamo attraversato il muro della tempesta, quindi... Spezzatempesta?" />
+
+    <String Key="BusinessSpeak.Talk.500001401" Value="Che ne dite di Cani Randagi? Anche se moriremo in un fosso, prima gli strapperemo un pezzo a morsi." />
+
+    <String Key="BusinessSpeak.Talk.500001501" Value="In breve: Squadra del Drago." />
+
+    <String Key="BusinessSpeak.Talk.500001601" Value="Autodistruzione! Autodistruzione! Autodistruzione! " />
+
+    <String Key="BusinessSpeak.Talk.500001701" Value="Eh……" />
+
+    <String Key="BusinessSpeak.Talk.500001801" Value="Questo nome ha potere: la Squadra Cosmica Super-Duper Imbattibile Vincente al Cento per Cento della Bellissima Stella e dei Suoi Amici!" />
+
+    <String Key="BusinessSpeak.Talk.500001901" Value="A proposito... Non avete paura di entrare in guerra con la Chiesa?" />
+
+    <String Key="BusinessSpeak.Talk.500002001" Value="Sì." />
+
+    <String Key="BusinessSpeak.Talk.500002101" Value="Certo che sì." />
+
+    <String Key="BusinessSpeak.Talk.500002201" Value="Ma siamo arrivati troppo lontano per tornare indietro. L'unica via d'uscita è andare avanti." />
+
+    <String Key="BusinessSpeak.Talk.500002301" Value="Allora che ne dite di…" />
+
+  </Dictionary>
+
+</Dictionaries>

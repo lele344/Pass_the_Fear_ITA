@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="TeamSkill.Name.90101" Value="Danni finali +5%" />
+
+    <String Key="TeamSkill.Name.90102" Value="Salute base +5%" />
+
+    <String Key="TeamSkill.Name.90201" Value="Puoi acquistare gratuitamente 1 pozione in ogni negozio." />
+
+    <String Key="TeamSkill.Name.90202" Value="Quando apri un forziere per la prima volta, ottieni 15 monete." />
+
+    <String Key="TeamSkill.Name.90203" Value="Quando entri in un negozio, recuperi il 25% della salute perduta." />
+
+    <String Key="TeamSkill.Name.90301" Value="Danni critici +20%" />
+
+    <String Key="TeamSkill.Name.90302" Value="Probabilità di critico +5% Probabilità di Punizione +5%" />
+
+    <String Key="TeamSkill.Name.90303" Value="Velocità di movimento +8%" />
+
+    <String Key="TeamSkill.Name.90304" Value="Riduce del 5% tutti i danni subiti." />
+
+    <String Key="TeamSkill.Name.90401" Value="Guadagno indicatore suprema +15%" />
+
+    <String Key="TeamSkill.Name.90402" Value="+1 banco di reliquie nei negozi" />
+
+    <String Key="TeamSkill.Name.90403" Value="Quando entri in un negozio, ottieni 10 &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;." />
+
+    <String Key="TeamSkill.Name.90501" Value="&lt;color=#d6b85b&gt;All'uso della suprema:&lt;/color&gt; aumenta del 25% la probabilità di critico per 8 secondi." />
+
+    <String Key="TeamSkill.Name.90502" Value="Danni abilità di battaglia +15%" />
+
+    <String Key="TeamSkill.Name.90503" Value="Attacco dei proiettili +15%" />
+
+    <String Key="TeamSkill.Name.90504" Value="Quando sconfiggi un boss, hai il 10% di probabilità che venga rilasciata una reliquia non identificata aggiuntiva." />
+
+    <String Key="TeamSkill.Name.90505" Value="Se non subisci danni per 5 secondi, velocità di movimento +15%." />
+
+    <String Key="TeamSkill.Name.90506" Value="&lt;color=#d6b85b&gt;[Breve tregua]&lt;/color&gt; conferisce 5 &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; aggiuntivi." />
+
+    <String Key="TeamSkill.Name.90507" Value="Dopo aver subito danni: se la salute è inferiore al 50%, crea una bolla protettiva che dura 5 secondi. I giocatori al suo interno sono immuni a tutti i danni. Una volta per fase." />
+
+    <String Key="TeamSkill.Name.905021" Value="Danni abilità di battaglia +30%" />
+
+    <String Key="TeamSkill.Name.905031" Value="Attacco dei proiettili +30%" />
+
+    <String Key="TeamSkill.Name.905041" Value="Quando sconfiggi un boss, hai il 20% di probabilità che venga rilasciata una reliquia non identificata aggiuntiva." />
+
+    <String Key="TeamSkill.Name.905051" Value="Se non subisci danni per 5 secondi, velocità di movimento +30%." />
+
+    <String Key="TeamSkill.Name.905061" Value="&lt;color=#d6b85b&gt;[Breve tregua]&lt;/color&gt; conferisce 10 &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; aggiuntivi." />
+
+    <String Key="TeamSkill.Name.90601" Value="&lt;color=#d6b85b&gt;All'attivazione di Trasmutazione:&lt;/color&gt; 10% di probabilità di infliggere ai nemici il 260% dei danni elementali dell'arma attuale. Questi danni sono influenzati dai bonus ai danni delle abilità di battaglia." />
+
+    <String Key="TeamSkill.Name.90602" Value="All'inizio di una partita, ottieni una reliquia &lt;color=#b41cf4&gt;epica&lt;/color&gt; non identificata." />
+
+    <String Key="TeamSkill.Name.90603" Value="Quando la salute è inferiore al 30%, ottieni l'effetto &lt;color=#d6b85b&gt;[Lotta per sopravvivere]&lt;/color&gt;: colpire i nemici con i proiettili ripristina l'1% della salute massima. Può attivarsi al massimo una volta al secondo." />
+
+    <String Key="TeamSkill.Name.90701" Value="Tempo di recupero abilità di battaglia -10%" />
+
+    <String Key="TeamSkill.Name.90702" Value="Cadenza di fuoco +15% Velocità di ricarica +15%" />
+
+    <String Key="TeamSkill.Name.90703" Value="Quando entri in un crocevia, hai il 50% di probabilità di ottenere 1 arma o componente d'arma non identificati." />
+
+    <String Key="TeamSkill.Name.90704" Value="Quando entri in un crocevia, hai il 50% di probabilità di ottenere 1 reliquia non identificata." />
+
+    <String Key="TeamSkill.Name.90705" Value="Sconfiggere un boss ripristina il 10% della salute perduta." />
+
+    <String Key="TeamSkill.Name.90706" Value="Mentre sei nello stato &lt;color=#d6b85b&gt;[Lotta per sopravvivere]&lt;/color&gt;, riduce del 10% i danni subiti." />
+
+    <String Key="TeamSkill.Name.907011" Value="Tempo di recupero abilità di battaglia -20%" />
+
+    <String Key="TeamSkill.Name.907021" Value="Cadenza di fuoco +30% Velocità di ricarica +30%" />
+
+    <String Key="TeamSkill.Name.907031" Value="Quando entri in un crocevia, ottieni 1 arma o componente d'arma non identificati." />
+
+    <String Key="TeamSkill.Name.907041" Value="Quando entri in un crocevia, ottieni 1 reliquia non identificata." />
+
+    <String Key="TeamSkill.Name.907051" Value="Sconfiggere un boss ripristina il 20% della salute perduta." />
+
+    <String Key="TeamSkill.Name.907061" Value="Mentre sei nello stato &lt;color=#d6b85b&gt;[Lotta per sopravvivere]&lt;/color&gt;, riduce del 20% i danni subiti." />
+
+    <String Key="TeamSkill.Name.90801" Value="Quando attivi &lt;color=#d6b85b&gt;[Colpo al punto debole]&lt;/color&gt;, riduci del 20% il tempo di recupero attuale dell'abilità di battaglia." />
+
+    <String Key="TeamSkill.Name.90802" Value="Quando attivi &lt;color=#d6b85b&gt;[Colpo al punto debole]&lt;/color&gt;, il bonus di &lt;color=#d6b85b&gt;[Estrazione rapida]&lt;/color&gt; raddoppia per 3 secondi." />
+
+    <String Key="TeamSkill.Name.90803" Value="Quando apri i forzieri nelle stanze di armi e componenti d'arma, puoi rinunciare alla ricompensa per aggiornare invece l'affisso dell'arma principale." />
+
+    <String Key="TeamSkill.Name.90804" Value="Puoi aggiornare una volta la selezione delle reliquie." />
+
+    <String Key="TeamSkill.Name.90805" Value="Aumenta del 50% l'effetto di &lt;color=#d6b85b&gt;[Cacciatore del bagno di sangue]&lt;/color&gt;." />
+
+    <String Key="TeamSkill.Name.90806" Value="&lt;color=#d6b85b&gt;[Lotta per sopravvivere]&lt;/color&gt; ora si attiva quando la salute è inferiore al 50%." />
+
+    <String Key="TeamSkill.Name.90901" Value="Aumenta del 10% la probabilità di attivazione di &lt;color=#d6b85b&gt;[Colpo al punto debole]&lt;/color&gt;." />
+
+    <String Key="TeamSkill.Name.90902" Value="La probabilità di ottenere oggetti &lt;color=#b41cf4&gt;epici&lt;/color&gt; aumenta leggermente." />
+
+    <String Key="TeamSkill.Name.90903" Value="Dopo essere stato abbattuto, risorgi con il 30% della salute massima. (Disponibile una volta per partita)" />
+
+    <String Key="TeamSkill.Name.91001" Value="Danni finali +30% La probabilità di ottenere armi &lt;color=#ff4b9a&gt;mitiche&lt;/color&gt; aumenta leggermente." />
+
+    <String Key="TeamSkill.Name.91002" Value="Salute base +30% La probabilità di ottenere reliquie &lt;color=#f4a51c&gt;leggendarie&lt;/color&gt; aumenta leggermente." />
+
+  </Dictionary>
+
+</Dictionaries>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Emoji.Name.1001" Value="Felice" />
+
+    <String Key="Emoji.Name.1002" Value="Dolore" />
+
+    <String Key="Emoji.Name.1003" Value="Aiuto" />
+
+    <String Key="Emoji.Name.1004" Value="Presto" />
+
+    <String Key="Emoji.Name.1005" Value="Nervoso" />
+
+    <String Key="Emoji.Name.1006" Value="Mettersi in mostra" />
+
+    <String Key="Emoji.Name.1007" Value="Dispiaciuto" />
+
+    <String Key="Emoji.Name.1008" Value="OK" />
+
+    <String Key="Emoji.Name.1009" Value="Che cosa vuoi dire?" />
+
+    <String Key="Emoji.Name.1010" Value="?" />
+
+    <String Key="Emoji.Name.1011" Value="Sbagliato" />
+
+    <String Key="Emoji.Name.1012" Value="Svenimento" />
+
+    <String Key="Emoji.Name.1013" Value="Ricco e spericolato" />
+
+    <String Key="Emoji.Name.1014" Value="Disprezzo" />
+
+    <String Key="Emoji.Name.1015" Value="Mente vuota" />
+
+    <String Key="Emoji.Name.1016" Value="Senza parole" />
+
+    <String Key="Emoji.Name.1017" Value="Lacrime dal ridere" />
+
+    <String Key="Emoji.Name.1018" Value="Cordiale" />
+
+  </Dictionary>
+
+</Dictionaries>

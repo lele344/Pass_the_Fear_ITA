@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="MapId.Name.10101" Value="Accampamento temporaneo" />
+
+    <String Key="MapId.Name.10201" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10301" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10302" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10401" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10402" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10501" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10502" Value="Boschi di Brezzamarina" />
+
+    <String Key="MapId.Name.10601" Value="Ingresso del villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.10701" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.10801" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.10802" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.10901" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.10902" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.11001" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.11002" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.11101" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.11102" Value="Villaggio di Brezzamarina" />
+
+    <String Key="MapId.Name.11201" Value="Crocevia" />
+
+    <String Key="MapId.Name.11301" Value="Ponte della porta" />
+
+    <String Key="MapId.Name.20101" Value="Viale del Re" />
+
+    <String Key="MapId.Name.20201" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20301" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20302" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20401" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20402" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20501" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20502" Value="Quartiere residenziale inferiore" />
+
+    <String Key="MapId.Name.20601" Value="Ingresso del mercato" />
+
+    <String Key="MapId.Name.20701" Value="Viale del mercato" />
+
+    <String Key="MapId.Name.20801" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.20802" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.20901" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.20902" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.21001" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.21002" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.21101" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.21102" Value="Mercato del porto" />
+
+    <String Key="MapId.Name.21201" Value="Ingresso della piazza del porto" />
+
+    <String Key="MapId.Name.21301" Value="Piazza del porto di Wavelock" />
+
+    <String Key="MapId.Name.30101" Value="Ingresso dell'ascensore dell'aeroporto" />
+
+    <String Key="MapId.Name.30201" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30301" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30302" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30401" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30402" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30501" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30502" Value="Aeroporto di Wavelock" />
+
+    <String Key="MapId.Name.30601" Value="Ingresso della piattaforma principale dell'aeroporto" />
+
+    <String Key="MapId.Name.30701" Value="Piattaforma principale dell'aeroporto" />
+
+    <String Key="MapId.Name.30801" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.30802" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.30901" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.30902" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.31001" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.31002" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.31101" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.31102" Value="Quartiere residenziale superiore" />
+
+    <String Key="MapId.Name.31201" Value="Fronte della Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.31301" Value="Piazza della Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.40101" Value="Ingresso delle fogne della fortezza" />
+
+    <String Key="MapId.Name.40201" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40301" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40302" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40401" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40402" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40501" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40502" Value="Fogne della fortezza" />
+
+    <String Key="MapId.Name.40601" Value="Passaggio segreto" />
+
+    <String Key="MapId.Name.40701" Value="Impianto di smaltimento dei campioni" />
+
+    <String Key="MapId.Name.40801" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.40802" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.40901" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.40902" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.41001" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.41002" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.41101" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.41102" Value="Laboratorio di Wavelock" />
+
+    <String Key="MapId.Name.41201" Value="Passaggio segreto del laboratorio" />
+
+    <String Key="MapId.Name.41301" Value="Cava del caos" />
+
+    <String Key="MapId.Name.50101" Value="Camera segreta della Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50201" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50301" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50302" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50401" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50402" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50501" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50502" Value="Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.50601" Value="Anticamera del trono" />
+
+    <String Key="MapId.Name.50701" Value="Sala del trono" />
+
+    <String Key="MapId.Name.50801" Value="Ingresso del Corridoio Celeste" />
+
+    <String Key="MapId.Name.50802" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.50901" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.50902" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.51001" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.51002" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.51101" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.51102" Value="Corridoio Celeste" />
+
+    <String Key="MapId.Name.51201" Value="Giardino Celeste" />
+
+    <String Key="MapId.Name.51301" Value="Giardino Celeste" />
+
+    <String Key="MapId.Name.51401" Value="Sala rituale" />
+
+    <String Key="MapId.Name.60101" Value="Flotta dell'Ordine" />
+
+    <String Key="MapId.Name.70101" Value="Porto della Fortezza di Wavelock" />
+
+    <String Key="MapId.Name.70201" Value="Regno segreto" />
+
+    <String Key="MapId.Name.10000" Value="Boschi di Brezzamarina" />
+
+  </Dictionary>
+
+</Dictionaries>

@@ -1,0 +1,1731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="ExtraEffect.EffectName.1101612" Value="Tipo di danno" />
+
+    <String Key="ExtraEffect.EffectName.1101622" Value="Tipo di danno" />
+
+    <String Key="ExtraEffect.EffectName.1101632" Value="Tipo di danno" />
+
+    <String Key="ExtraEffect.EffectName.1101642" Value="Tipo di danno" />
+
+    <String Key="ExtraEffect.EffectName.1101712" Value="Tipo di stato" />
+
+    <String Key="ExtraEffect.EffectName.1101722" Value="Tipo di stato" />
+
+    <String Key="ExtraEffect.EffectName.1101732" Value="Tipo di stato" />
+
+    <String Key="ExtraEffect.EffectName.1101742" Value="Tipo di stato" />
+
+    <String Key="ExtraEffect.EffectName.1102912" Value="Tiratore Fulmineo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1102922" Value="Tiratore Fulmineo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1102932" Value="Tiratore Fulmineo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1102942" Value="Tiratore Fulmineo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103012" Value="Scintilla Rapida attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103022" Value="Scintilla Rapida attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103032" Value="Scintilla Rapida attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103042" Value="Scintilla Rapida attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103112" Value="Lancio Elettrificato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103122" Value="Lancio Elettrificato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103132" Value="Lancio Elettrificato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103142" Value="Lancio Elettrificato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103212" Value="Punta Tonante attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103222" Value="Punta Tonante attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103232" Value="Punta Tonante attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103242" Value="Punta Tonante attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103312" Value="Punta di Freccia Elettrificata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103322" Value="Punta di Freccia Elettrificata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103332" Value="Punta di Freccia Elettrificata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103342" Value="Punta di Freccia Elettrificata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103412" Value="Canna Caricata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103422" Value="Canna Caricata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103432" Value="Canna Caricata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103442" Value="Canna Caricata attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103512" Value="Fenice attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103522" Value="Fenice attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103532" Value="Fenice attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103542" Value="Fenice attiva" />
+
+    <String Key="ExtraEffect.EffectName.1103612" Value="Fuoco Intrecciato +" />
+
+    <String Key="ExtraEffect.EffectName.1103622" Value="Fuoco Intrecciato +" />
+
+    <String Key="ExtraEffect.EffectName.1103632" Value="Fuoco Intrecciato +" />
+
+    <String Key="ExtraEffect.EffectName.1103642" Value="Fuoco Intrecciato +" />
+
+    <String Key="ExtraEffect.EffectName.1103712" Value="Riscaldatore Rapido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103722" Value="Riscaldatore Rapido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103732" Value="Riscaldatore Rapido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103742" Value="Riscaldatore Rapido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103912" Value="Dardo di Fuoco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103922" Value="Dardo di Fuoco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103932" Value="Dardo di Fuoco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1103942" Value="Dardo di Fuoco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104012" Value="Fuoco del Caos attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104022" Value="Fuoco del Caos attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104032" Value="Fuoco del Caos attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104042" Value="Fuoco del Caos attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104212" Value="Cercatore di Tesori attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104222" Value="Cercatore di Tesori attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104232" Value="Cercatore di Tesori attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104242" Value="Cercatore di Tesori attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104312" Value="Canna d'Epoca attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104322" Value="Canna d'Epoca attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104332" Value="Canna d'Epoca attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104342" Value="Canna d'Epoca attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104612" Value="Rompighiaccio attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104622" Value="Rompighiaccio attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104632" Value="Rompighiaccio attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104642" Value="Rompighiaccio attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104712" Value="Re della Neve attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104722" Value="Re della Neve attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104732" Value="Re della Neve attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104742" Value="Re della Neve attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104812" Value="Guardia d'Acciaio Ardente attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104822" Value="Guardia d'Acciaio Ardente attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104832" Value="Guardia d'Acciaio Ardente attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104842" Value="Guardia d'Acciaio Ardente attiva" />
+
+    <String Key="ExtraEffect.EffectName.1104912" Value="Occhio di Falco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104922" Value="Occhio di Falco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104932" Value="Occhio di Falco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1104942" Value="Occhio di Falco attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105112" Value="Gelo Istantaneo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105122" Value="Gelo Istantaneo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105132" Value="Gelo Istantaneo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105142" Value="Gelo Istantaneo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105212" Value="Demolitore di Baluardi attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105222" Value="Demolitore di Baluardi attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105232" Value="Demolitore di Baluardi attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105242" Value="Demolitore di Baluardi attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105312" Value="Caricatore Pesante attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105322" Value="Caricatore Pesante attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105332" Value="Caricatore Pesante attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105342" Value="Caricatore Pesante attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105412" Value="Inverno Profondo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105422" Value="Inverno Profondo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105432" Value="Inverno Profondo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105442" Value="Inverno Profondo attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105512" Value="Mega Meteora attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105522" Value="Mega Meteora attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105532" Value="Mega Meteora attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105542" Value="Mega Meteora attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105612" Value="Shock dell'Anima attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105622" Value="Shock dell'Anima attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105632" Value="Shock dell'Anima attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105642" Value="Shock dell'Anima attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105712" Value="Dispersione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105722" Value="Dispersione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105732" Value="Dispersione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105742" Value="Dispersione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105812" Value="Pastoso attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105822" Value="Pastoso attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105832" Value="Pastoso attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105842" Value="Pastoso attivo" />
+
+    <String Key="ExtraEffect.EffectName.1105912" Value="Resurrezione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105922" Value="Resurrezione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105932" Value="Resurrezione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1105942" Value="Resurrezione attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106012" Value="Cicatrice Corrosiva attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106022" Value="Cicatrice Corrosiva attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106032" Value="Cicatrice Corrosiva attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106042" Value="Cicatrice Corrosiva attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106141" Value="Cuore della Terminazione passivo" />
+
+    <String Key="ExtraEffect.EffectName.1106142" Value="Cuore della Terminazione attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106512" Value="Bobina Magnetica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106522" Value="Bobina Magnetica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106532" Value="Bobina Magnetica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106542" Value="Bobina Magnetica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106612" Value="Ferro Forgiato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106622" Value="Ferro Forgiato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106632" Value="Ferro Forgiato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106642" Value="Ferro Forgiato attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106712" Value="Fiamma della Calamità attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106722" Value="Fiamma della Calamità attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106732" Value="Fiamma della Calamità attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106742" Value="Fiamma della Calamità attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106812" Value="Raffica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106822" Value="Raffica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106832" Value="Raffica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106842" Value="Raffica attiva" />
+
+    <String Key="ExtraEffect.EffectName.1106912" Value="Ghiaccio Solido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106922" Value="Ghiaccio Solido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106932" Value="Ghiaccio Solido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1106942" Value="Ghiaccio Solido attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107012" Value="Macchina delle Bolle attiva" />
+
+    <String Key="ExtraEffect.EffectName.1107022" Value="Macchina delle Bolle attiva" />
+
+    <String Key="ExtraEffect.EffectName.1107032" Value="Macchina delle Bolle attiva" />
+
+    <String Key="ExtraEffect.EffectName.1107042" Value="Macchina delle Bolle attiva" />
+
+    <String Key="ExtraEffect.EffectName.1107112" Value="Buco Nero attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107122" Value="Buco Nero attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107132" Value="Buco Nero attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107142" Value="Buco Nero attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107212" Value="Comune attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107222" Value="Comune attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107232" Value="Comune attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107242" Value="Comune attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107312" Value="Cannone ad Aria attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107322" Value="Cannone ad Aria attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107332" Value="Cannone ad Aria attivo" />
+
+    <String Key="ExtraEffect.EffectName.1107342" Value="Cannone ad Aria attivo" />
+
+    <String Key="ExtraEffect.EffectName.90101" Value="Addestramento al Tiro" />
+
+    <String Key="ExtraEffect.EffectName.90102" Value="Addestramento Fisico" />
+
+    <String Key="ExtraEffect.EffectName.90201" Value="Ruba una Pozione" />
+
+    <String Key="ExtraEffect.EffectName.90202" Value="Un Piccolo Sacchetto di Monete" />
+
+    <String Key="ExtraEffect.EffectName.90203" Value="Riposati" />
+
+    <String Key="ExtraEffect.EffectName.90301" Value="Tiro Lv.1 +" />
+
+    <String Key="ExtraEffect.EffectName.90302" Value="Tiro Lv.1 +" />
+
+    <String Key="ExtraEffect.EffectName.90303" Value="Agilità Lv.1 +" />
+
+    <String Key="ExtraEffect.EffectName.90304" Value="Fisico Lv.1 +" />
+
+    <String Key="ExtraEffect.EffectName.90401" Value="Spirito Combattivo" />
+
+    <String Key="ExtraEffect.EffectName.90402" Value="Più Scelte" />
+
+    <String Key="ExtraEffect.EffectName.90403" Value="Breve Tregua" />
+
+    <String Key="ExtraEffect.EffectName.90501" Value="Intento Omicida" />
+
+    <String Key="ExtraEffect.EffectName.90502" Value="Abilità di Battaglia Lv.2 +" />
+
+    <String Key="ExtraEffect.EffectName.90503" Value="Tiro Lv.2 +" />
+
+    <String Key="ExtraEffect.EffectName.90504" Value="Cacciatore di Taglie" />
+
+    <String Key="ExtraEffect.EffectName.90505" Value="Agilità Fulminea" />
+
+    <String Key="ExtraEffect.EffectName.90506" Value="Armatura +" />
+
+    <String Key="ExtraEffect.EffectName.90507" Value="Bolla Protettiva" />
+
+    <String Key="ExtraEffect.EffectName.905021" Value="Abilità di Battaglia Lv.2 +" />
+
+    <String Key="ExtraEffect.EffectName.905031" Value="Tiro Lv.2 +" />
+
+    <String Key="ExtraEffect.EffectName.905041" Value="Cacciatore di Taglie" />
+
+    <String Key="ExtraEffect.EffectName.905051" Value="Agilità Fulminea" />
+
+    <String Key="ExtraEffect.EffectName.905061" Value="Armatura +" />
+
+    <String Key="ExtraEffect.EffectName.90601" Value="Colpo al Punto Debole" />
+
+    <String Key="ExtraEffect.EffectName.90602" Value="Cacciatore Epico" />
+
+    <String Key="ExtraEffect.EffectName.90603" Value="Lotta per Sopravvivere" />
+
+    <String Key="ExtraEffect.EffectName.90701" Value="Abilità di Battaglia Lv.3 +" />
+
+    <String Key="ExtraEffect.EffectName.90702" Value="Estrazione Rapida" />
+
+    <String Key="ExtraEffect.EffectName.90703" Value="Venditore di Armi" />
+
+    <String Key="ExtraEffect.EffectName.90704" Value="Venditore di Reliquie" />
+
+    <String Key="ExtraEffect.EffectName.90705" Value="Cacciatore del Bagno di Sangue" />
+
+    <String Key="ExtraEffect.EffectName.90706" Value="Lotta per Sopravvivere +" />
+
+    <String Key="ExtraEffect.EffectName.907011" Value="Abilità di Battaglia Lv.3 +" />
+
+    <String Key="ExtraEffect.EffectName.907021" Value="Estrazione Rapida" />
+
+    <String Key="ExtraEffect.EffectName.907031" Value="Venditore di Armi" />
+
+    <String Key="ExtraEffect.EffectName.907041" Value="Venditore di Reliquie" />
+
+    <String Key="ExtraEffect.EffectName.907051" Value="Cacciatore del Bagno di Sangue" />
+
+    <String Key="ExtraEffect.EffectName.907061" Value="Lotta per Sopravvivere +" />
+
+    <String Key="ExtraEffect.EffectName.90801" Value="Effetto Debolezza" />
+
+    <String Key="ExtraEffect.EffectName.90802" Value="Colpo Rapido" />
+
+    <String Key="ExtraEffect.EffectName.90803" Value="Spada Riforgiata" />
+
+    <String Key="ExtraEffect.EffectName.90804" Value="Un Altro Lotto di Reliquie" />
+
+    <String Key="ExtraEffect.EffectName.90805" Value="Cacciatore d'Onore" />
+
+    <String Key="ExtraEffect.EffectName.90806" Value="Potenziamento Rapido" />
+
+    <String Key="ExtraEffect.EffectName.90901" Value="Effetto Debolezza +" />
+
+    <String Key="ExtraEffect.EffectName.90902" Value="Un Tesoro alla Porta" />
+
+    <String Key="ExtraEffect.EffectName.90903" Value="Ancora una Volta" />
+
+    <String Key="ExtraEffect.EffectName.91001" Value="Colpo Finale" />
+
+    <String Key="ExtraEffect.EffectName.91002" Value="Corpo d'Acciaio" />
+
+    <String Key="ExtraEffect.EsayDescription.1002241" Value="&lt;color=#ffaecf&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo Finale]&lt;/link&gt;&lt;/color&gt;: Infligge sempre Colpi Critici e attiva direttamente &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;.\n·&lt;color=#d77d3a&gt;I danni inflitti da &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; aumentano del 666%.&lt;/color&gt;&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1002321" Value="Quando un &lt;color=#11f7ef&gt;Proiettile di Ghiaccio&lt;/color&gt; colpisce un nemico, si divide in 3 &lt;color=#11f7ef&gt;Schegge Glaciali&lt;/color&gt; che volano all'indietro. Le &lt;color=#11f7ef&gt;Schegge Glaciali&lt;/color&gt; infliggono il 20% dei danni dei &lt;color=#11f7ef&gt;Proiettili di Ghiaccio&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1002331" Value="Quando un &lt;color=#11f7ef&gt;Proiettile di Ghiaccio&lt;/color&gt; colpisce un nemico, si divide in 3 &lt;color=#11f7ef&gt;Schegge Glaciali&lt;/color&gt; che volano all'indietro. Le &lt;color=#11f7ef&gt;Schegge Glaciali&lt;/color&gt; infliggono il &lt;color=#d77d3a&gt;50%&lt;/color&gt; dei danni dei &lt;color=#11f7ef&gt;Proiettili di Ghiaccio&lt;/color&gt; e &lt;color=#d77d3a&gt;possono perforare tutti i nemici.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1002551" Value="&lt;color=#ffaecf&gt;Attaccare i nemici affetti da &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; diffonde &lt;color=#3dda4f&gt;[Pestilenza]&lt;/color&gt;, infliggendo &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; pari al 300% dell'Attacco dei Proiettili e attivando &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt;.\n·Quando i nemici già affetti da &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; subiscono danni da &lt;color=#3dda4f&gt;[Pestilenza]&lt;/color&gt;, &lt;color=#3dda4f&gt;[Pestilenza]&lt;/color&gt; si attiva nuovamente. Possono essere colpiti da &lt;color=#3dda4f&gt;[Pestilenza]&lt;/color&gt; una sola volta nell'arco di un breve periodo.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1002851" Value="&lt;color=#ffaecf&gt;Meno proiettili possiedi, maggiore diventa l'Attacco dei Proiettili. Quando il caricatore è al di sotto della metà, spara un &lt;color=#e92f2f&gt;Proiettile della Gola&lt;/color&gt;, infliggendo &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; ad area pari al 500% dell'Attacco dei Proiettili.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003151" Value="&lt;color=#ffaecf&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo Finale]&lt;/link&gt;&lt;/color&gt;: Applica &lt;color=#11f7ef&gt;Marchio della Morte&lt;/color&gt;. Quando raggiunge 4 accumuli o il bersaglio muore, sprigiona un &lt;color=#11f7ef&gt;Anello della Morte&lt;/color&gt; che applica &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; a tutti.\n·&lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; applica anche &lt;color=#11f7ef&gt;Marchio della Morte&lt;/color&gt; e giustizia direttamente i nemici con meno del 10% di Salute.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003251" Value="&lt;color=#ffaecf&gt;L'energia pervade il tuo corpo, scagliandoti come un proiettile rimbalzante e infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; a tutti i nemici lungo il percorso. Durante questo periodo sei invincibile.\n·Maggiore è la tua Velocità di Movimento, maggiore è il numero di Proiettili e più potente diventa &lt;color=#f7e301&gt;Lampo&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003351" Value="&lt;color=#ffaecf&gt;Per ogni accumulo di &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;/&lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt;/&lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, i tuoi proiettili infliggono 1 danno elementale aggiuntivo del tipo corrispondente, influenzato dal bonus ai &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt;.\n·&lt;color=#f7e301&gt;&lt;link=\&quot;9021\&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt;: Raddoppia il bonus ai danni elementali aggiuntivi.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003441" Value="&lt;color=#ffaecf&gt;&lt;color=#d6b85b&gt;Ricaricando con il caricatore pieno&lt;/color&gt;: Carica i tuoi proiettili.\n·&lt;color=#d6b85b&gt;Lv.1&lt;/color&gt;: Spara un &lt;color=#f7e301&gt;Proiettile di Energia Lampeggiante&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 500% dell'Attacco dei Proiettili.\n·&lt;color=#d6b85b&gt;Lv.2&lt;/color&gt;: Spara un'&lt;color=#f7e301&gt;Onda d'Urto Perforante&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 1000% dell'Attacco dei Proiettili.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003531" Value="Afferrando l'&lt;color=#3dda4f&gt;Osso della Coda di Scorpione&lt;/color&gt; mentre torna indietro, ricarichi i proiettili. Dopo averlo afferrato 3 volte consecutive, l'&lt;color=#3dda4f&gt;Osso della Coda di Scorpione&lt;/color&gt; infligge &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; ad area pari al 100% dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1003541" Value="&lt;color=#d77d3a&gt;Entro 2 secondi dall'aver afferrato l'&lt;color=#3dda4f&gt;Osso della Coda di Scorpione&lt;/color&gt;, Attacco dei Proiettili +30%. Questo effetto può accumularsi.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003612" Value="Quando possiedi &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, sparare ha una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;Probabilità Adattiva&lt;/link&gt;&lt;/color&gt; del 20% di attivare un'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1003613" Value="&lt;color=#d77d3a&gt;Quando possiedi più di 60 &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, Danni delle &lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; +100%. Ogni volta che un'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; non si attiva, la sua probabilità di attivazione aumenta dell'1% finché non si attiva.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003712" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9031\&quot;&gt;[Primo Colpo]&lt;/link&gt;&lt;/color&gt;: Aumenta la Probabilità di Critico del 15% per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1003713" Value="&lt;color=#d77d3a&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9031\&quot;&gt;[Primo Colpo]&lt;/link&gt;&lt;/color&gt;: Aumenta la Probabilità di Critico del 25% e i Danni Critici del 30% per 5 secondi.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1003931" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: Aumenta del 50% i danni del tuo prossimo colpo." />
+
+    <String Key="ExtraEffect.EsayDescription.1003941" Value="&lt;color=#d77d3a&gt;Ogni terzo colpo sullo stesso bersaglio infligge il 100% di &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; aggiuntivi e attiva &lt;color=#e92f2f&gt;&lt;link=\&quot;9011\&quot;&gt;[Emorragia]&lt;/link&gt;&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004031" Value="&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia&lt;/color&gt;: Il proiettile successivo evoca una &lt;color=#f44f06&gt;Tempesta di Fiamme&lt;/color&gt; che dura 2 secondi, infliggendo ogni secondo il 100% di &lt;color=#f44f06&gt;Danni da Fuoco &lt;/color&gt;dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004041" Value="&lt;color=#d77d3a&gt;Danni delle &lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; +50%. Ogni volta che &lt;color=#f44f06&gt;Tempesta di Fiamme&lt;/color&gt; infligge danni, il tempo di recupero della tua &lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; si riduce di 1 secondo.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004131" Value="&lt;color=#d6b85b&gt;Carica Completa&lt;/color&gt;: Quando i tuoi proiettili infliggono danni, attivano &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004141" Value="&lt;color=#d77d3a&gt;Dopo aver attivato complessivamente 20 volte &lt;color=#d6b85b&gt;&lt;link=\&quot;9033\&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;, una &lt;color=#f44f06&gt;Meteora&lt;/color&gt; cade sul nemico più vicino, infliggendo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; ad area pari al 1000%.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004231" Value="Proiettili +4\n·Dopo che i proiettili infliggono danni 3 volte in un breve periodo, attiva &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004241" Value="&lt;color=#d77d3a&gt;Infliggi sempre Colpi Critici ai nemici affetti da &lt;/color&gt;&lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004431" Value="Dopo aver &lt;color=#d6b85b&gt;smesso di sparare&lt;/color&gt; per 1 secondo, il colpo successivo diventa un &lt;color=#f7e301&gt;Raggio Fulmineo&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 450% dell'Attacco dei Proiettili. Maggiore è la Cadenza di Fuoco, minore è l'intervallo." />
+
+    <String Key="ExtraEffect.EsayDescription.1004441" Value="Dopo aver &lt;color=#d6b85b&gt;smesso di sparare&lt;/color&gt; per 1 secondo, il colpo successivo diventa un &lt;color=#f7e301&gt;Raggio Fulmineo&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 450% dell'Attacco dei Proiettili. Maggiore è la Cadenza di Fuoco, minore è l'intervallo.\n·&lt;color=#d77d3a&gt;Il &lt;color=#f7e301&gt;Raggio Fulmineo&lt;/color&gt; ha una probabilità di trasformarsi in un &lt;color=#f7e301&gt;Super Raggio Fulmineo&lt;/color&gt;, raddoppiando i danni.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004513" Value="Ogni 4 colpi sparati ottieni +1 Rimbalzo. Si azzera dopo la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004514" Value="&lt;color=#d77d3a&gt;I danni da Rimbalzo non diminuiscono e possono rimbalzare verso di te.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004731" Value="Quando i proiettili colpiscono i nemici, creano una &lt;color=#3dda4f&gt;Nebbia&lt;/color&gt;. I nemici al suo interno subiscono il 60% di &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; al secondo per 1 secondo. \n·Più a lungo carichi, più potente diventa la &lt;color=#3dda4f&gt;Nebbia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004741" Value="&lt;color=#d77d3a&gt;I proiettili creano una &lt;color=#3dda4f&gt;Nebbia&lt;/color&gt; lungo il loro percorso. &lt;/color&gt;I nemici al suo interno subiscono il 60% di &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; al secondo per 1 secondo. \n·Più a lungo carichi, più potente diventa la &lt;color=#3dda4f&gt;Nebbia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1004831" Value="Proiettili +4\n·Infligge sempre Colpi Critici ai nemici vicini" />
+
+    <String Key="ExtraEffect.EsayDescription.1004841" Value="&lt;color=#d77d3a&gt;Danni Critici dei proiettili +150%.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1004931" Value="Danni ai nemici lontani +200%." />
+
+    <String Key="ExtraEffect.EsayDescription.1004941" Value="Il danno dei proiettili inflitto ai nemici lontani aumenta del 200%&lt;color=#d77d3a&gt; e attiva direttamente &lt;color=#e92f2f&gt;&lt;link=\&quot;9011\&quot;&gt;[Emorragia]&lt;/link&gt;&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005031" Value="&lt;color=#d6b85b&gt;Quando i colpi raggiungono i nemici&lt;/color&gt;: Aumenta la Velocità dei Proiettili del 2% e ha una probabilità dello 0,5% di attivare direttamente &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;. Può attivarsi al massimo una volta al secondo, accumulandosi fino a 100 volte, e si azzera dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1005041" Value="&lt;color=#d6b85b&gt;Quando i colpi raggiungono i nemici&lt;/color&gt;: Aumenta la Velocità dei Proiettili del 2%, l'&lt;color=#d77d3a&gt;Attacco dei Proiettili del 3%&lt;/color&gt;, e ha una probabilità dell'&lt;color=#d77d3a&gt;1%&lt;/color&gt; di attivare direttamente &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;. Può attivarsi al massimo una volta al secondo, accumulandosi fino a 100 volte, e si azzera dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1005131" Value="Sparare ai nemici affetti da &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;/&lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;/&lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; li &lt;color=#f44f06&gt;[Brucia]&lt;/color&gt;, infliggendo ogni secondo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; pari al 10% dell'Attacco dei Proiettili per 4 secondi. Si accumula infinitamente." />
+
+    <String Key="ExtraEffect.EsayDescription.1005141" Value="Sparare ai nemici affetti da &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;/&lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;/&lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; li &lt;color=#f44f06&gt;[Brucia]&lt;/color&gt;, infliggendo ogni secondo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; pari al &lt;color=#d77d3a&gt;20%&lt;/color&gt; dell'Attacco dei Proiettili &lt;color=#d77d3a&gt;e ha una probabilità del 15% di attivare &lt;/color&gt;&lt;color=#f44f06&gt;Ignizione&lt;/color&gt;, dura 4 secondi. Si accumula infinitamente." />
+
+    <String Key="ExtraEffect.EsayDescription.1005142" Value="Sparare ai nemici affetti da &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;/&lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;/&lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; li &lt;color=#f44f06&gt;[Brucia]&lt;/color&gt;, infliggendo ogni secondo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; pari al 10% dell'Attacco dei Proiettili per 4 secondi. Si accumula infinitamente." />
+
+    <String Key="ExtraEffect.EsayDescription.1005231" Value="Ogni 4 colpi sparati ottieni +1 Proiettile. Si azzera dopo la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1005241" Value="&lt;color=#d77d3a&gt;Ogni proiettile aggiuntivo aumenta i tuoi Danni Finali del 15%.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005331" Value="&lt;color=#d6b85b&gt;Caricare&lt;/color&gt; aumenta i Proiettili, e i danni dei proiettili aggiuntivi non diminuiscono.\n·Tutti i proiettili infliggono il 25% di &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; aggiuntivi." />
+
+    <String Key="ExtraEffect.EsayDescription.1005341" Value="&lt;color=#d77d3a&gt;Dopo che i proiettili infliggono danni 5 volte in un breve periodo: Sprigiona una &lt;color=#11f7ef&gt;Nova Gelida&lt;/color&gt; sul bersaglio, infliggendo &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt; in un'ampia area.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005631" Value="Danni da Trasmutazione +30%. Anche i colpi &lt;color=#3dda4f&gt;Viscosi&lt;/color&gt; sono influenzati dai bonus ai Danni da Trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1005641" Value="Danni da Trasmutazione +&lt;color=#d77d3a&gt;60%&lt;/color&gt;. Anche i colpi &lt;color=#3dda4f&gt;Viscosi&lt;/color&gt; sono influenzati dai bonus ai Danni da Trasmutazione.\n·&lt;color=#d77d3a&gt;Il &lt;color=#3dda4f&gt;Valore di Corrosione&lt;/color&gt; di &lt;color=#3dda4f&gt;Viscoso&lt;/color&gt; è raddoppiato. Ogni attivazione di &lt;color=#3dda4f&gt;&lt;link=\&quot;9014\&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt; aumenta i Danni da Trasmutazione del 10%, effetto rimosso dopo aver completato il livello.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005431" Value="&lt;color=#d6b85b&gt;Spara istantaneamente a Carica Completa&lt;/color&gt;: Il &lt;color=#f7e301&gt;Giavellotto Fulmineo&lt;/color&gt; diventa un'&lt;color=#f7e301&gt;Onda Tonante Esplosiva&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 200% dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1005441" Value="&lt;color=#d6b85b&gt;Spara istantaneamente a Carica Completa&lt;/color&gt;: Il &lt;color=#f7e301&gt;Giavellotto Fulmineo&lt;/color&gt; diventa un'&lt;color=#f7e301&gt;Onda Tonante Esplosiva&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al &lt;color=#d77d3a&gt;500%&lt;/color&gt; dell'Attacco dei Proiettili.&lt;color=#d77d3a&gt;\n·&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia:&lt;/color&gt; Per i successivi 3 secondi, ogni colpo parte a Carica Completa.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005513" Value="I &lt;color=#f7e301&gt;Chiodi d'Acciaio&lt;/color&gt; &lt;color=#f7e301&gt;marchiano&lt;/color&gt; i nemici. Ogni secondo, dei &lt;color=#f7e301&gt;Fulmini&lt;/color&gt; colpiscono un numero di bersagli &lt;color=#f7e301&gt;marchiati&lt;/color&gt; pari al &lt;color=#d6b85b&gt;numero di Proiettili&lt;/color&gt;, infliggendo il 100% di &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt;.\n·&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Fa esplodere i marchi ed evoca &lt;color=#f7e301&gt;Fulmini&lt;/color&gt; che infliggono danni doppi." />
+
+    <String Key="ExtraEffect.EsayDescription.1005514" Value="I &lt;color=#f7e301&gt;Chiodi d'Acciaio&lt;/color&gt; &lt;color=#f7e301&gt;marchiano&lt;/color&gt; i nemici. Ogni secondo, dei &lt;color=#f7e301&gt;Fulmini&lt;/color&gt; colpiscono un numero di bersagli &lt;color=#f7e301&gt;marchiati&lt;/color&gt; pari al &lt;color=#d6b85b&gt;numero di Proiettili&lt;/color&gt;, infliggendo il &lt;color=#d77d3a&gt;200% di &lt;/color&gt;&lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; ad area.\n·&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Fa esplodere i marchi ed evoca &lt;color=#f7e301&gt;Fulmini&lt;/color&gt; che infliggono &lt;color=#d77d3a&gt;danni tripli&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1005831" Value="&lt;color=#d6b85b&gt;Carica Completa&lt;/color&gt;: Infligge sempre un &lt;color=#d6b85b&gt;[&lt;link=\&quot;9034\&quot;&gt;Castigo&lt;/link&gt;]&lt;/color&gt;, il 50% della Probabilità di &lt;link=\&quot;9034\&quot;&gt;Castigo&lt;/link&gt; viene convertito in un bonus ai Danni Finali." />
+
+    <String Key="ExtraEffect.EsayDescription.1005841" Value="&lt;color=#d6b85b&gt;Carica Completa&lt;/color&gt;: Infligge sempre un &lt;color=#d6b85b&gt;[&lt;link=\&quot;9034\&quot;&gt;Castigo&lt;/link&gt;]&lt;/color&gt;, il &lt;color=#d77d3a&gt;100%&lt;/color&gt; della Probabilità di &lt;link=\&quot;9034\&quot;&gt;Castigo&lt;/link&gt; viene convertito in un bonus ai Danni Finali.\n·&lt;color=#d77d3a&gt;Limite dell'Attacco dei Proiettili +100%\n·&lt;color=#d77d3a&gt;&lt;color=#d6b85b&gt;[&lt;link=\&quot;9034\&quot;&gt;Castigo&lt;/link&gt;]&lt;/color&gt;: Ricarica istantaneamente i tuoi proiettili.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1005931" Value="La Cadenza di Fuoco aumenta continuamente finché non smetti di sparare." />
+
+    <String Key="ExtraEffect.EsayDescription.1005941" Value="&lt;color=#d77d3a&gt;&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Conferisce una breve &lt;color=#d6b85b&gt;invincibilità&lt;/color&gt;. Subire danni durante questo periodo completa istantaneamente la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006031" Value="I nemici colpiti dalla &lt;color=#f44f06&gt;Balestra Esplosiva&lt;/color&gt; attivano &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; dopo 4 secondi.\n·&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia:&lt;/color&gt; Attiva anticipatamente &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; e aumenta i danni di &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; del 150%." />
+
+    <String Key="ExtraEffect.EsayDescription.1006041" Value="I nemici colpiti dalla &lt;color=#f44f06&gt;Balestra Esplosiva&lt;/color&gt; attivano &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; dopo 5 secondi.\n·&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia:&lt;/color&gt; Attiva anticipatamente &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; e aumenta i danni di &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; del &lt;color=#d77d3a&gt;300%&lt;/color&gt;.\n·&lt;color=#d77d3a&gt;L'area di &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; aumenta del 50%.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006131" Value="Il numero di proiettili non è influenzato dai &lt;color=#d6b85b&gt;Proiettili&lt;/color&gt;. Ogni &lt;color=#d6b85b&gt;Proiettile&lt;/color&gt; aumenta l'Attacco dei Proiettili del 40%.\n·Con 3 o più Proiettili, Tempo di Carica -50%.\n·Con 5 o più Proiettili, si divide in &lt;color=#f44f06&gt;Piccole Sfere di Fuoco&lt;/color&gt; che infliggono il 150% dei danni." />
+
+    <String Key="ExtraEffect.EsayDescription.1006141" Value="Il numero di proiettili non è influenzato dai &lt;color=#d6b85b&gt;Proiettili&lt;/color&gt;. Ogni &lt;color=#d6b85b&gt;Proiettile&lt;/color&gt; aumenta l'Attacco dei Proiettili del &lt;color=#d77d3a&gt;60%&lt;/color&gt;.\n·Con 3 o più Proiettili, Tempo di Carica -50%.\n·Con 5 o più Proiettili, si divide in &lt;color=#f44f06&gt;Piccole Sfere di Fuoco&lt;/color&gt; che infliggono il &lt;color=#d77d3a&gt;200%&lt;/color&gt; dei danni.\n·&lt;color=#d77d3a&gt;Proiettili +4. Le &lt;color=#f44f06&gt;Piccole Sfere di Fuoco&lt;/color&gt; possono perforare i nemici.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006341" Value="&lt;color=#d77d3a&gt;Scaglia un'enorme &lt;color=#11f7ef&gt;Cometa Gelida&lt;/color&gt; che infligge periodicamente il 100% di &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; e applica &lt;color=#11f7ef&gt;Accumulo di Congelamento&lt;/color&gt; ai nemici lungo il suo percorso.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006431" Value="Può essere caricata due volte. \n·&lt;color=#d6b85b&gt;Caricata&lt;/color&gt;: Spara 3 &lt;color=#f7e301&gt;Frecce Divise&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 150% dell'Attacco dei Proiettili.\n·&lt;color=#d6b85b&gt;Super Caricata&lt;/color&gt;: Scaglia una &lt;color=#f7e301&gt;Pioggia di Frecce&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 300% dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1006441" Value="Può essere caricata due volte. \n·&lt;color=#d6b85b&gt; Prima Carica&lt;/color&gt;: Spara 3 &lt;color=#f7e301&gt;Frecce Divise&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 150% dell'Attacco dei Proiettili.\n·&lt;color=#d77d3a&gt;&lt;color=#d6b85b&gt; Seconda Carica&lt;/color&gt;: Scaglia una &lt;color=#f7e301&gt;Super Pioggia di Frecce&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 300% dell'Attacco dei Proiettili.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006631" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Genera sotto i tuoi piedi un numero di &lt;color=#3dda4f&gt;Boccioli&lt;/color&gt; pari al &lt;color=#d6b85b&gt;numero di Proiettili&lt;/color&gt;. Sparare li spinge in avanti, ed esplodono quando si avvicinano a un nemico, infliggendo il 500% di &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1006641" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Genera sotto i tuoi piedi un numero di &lt;color=#3dda4f&gt;Boccioli&lt;/color&gt; pari al &lt;color=#d6b85b&gt;numero di Proiettili&lt;/color&gt;. Sparare li spinge in avanti, ed esplodono quando si avvicinano a un nemico, infliggendo il 500% di &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt;. &lt;color=#d77d3a&gt;Quando i &lt;color=#3dda4f&gt;Boccioli&lt;/color&gt; esplodono, scagliano verso l'esterno 12 &lt;color=#3dda4f&gt;Aghi Velenosi Perforanti&lt;/color&gt;, infliggendo &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; pari al 500% dell'Attacco dei Proiettili.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006731" Value="&lt;color=#d6b85b&gt;Carica Completa&lt;/color&gt;: Spara una &lt;color=#3dda4f&gt;Freccia Arborea&lt;/color&gt; che perfora i nemici e applica &lt;color=#3dda4f&gt;Marchio del Cacciatore&lt;/color&gt;.\n·&lt;color=#d6b85b&gt;Durante il fuoco&lt;/color&gt;: Spara una &lt;color=#3dda4f&gt;Freccia Arborea Autoguidata&lt;/color&gt; aggiuntiva contro i nemici con &lt;color=#3dda4f&gt;Marchio del Cacciatore&lt;/color&gt; e rimuove il marchio." />
+
+    <String Key="ExtraEffect.EsayDescription.1006741" Value="&lt;color=#d6b85b&gt;Carica Completa&lt;/color&gt;: Spara una &lt;color=#3dda4f&gt;Freccia Arborea&lt;/color&gt; che perfora i nemici e applica &lt;color=#3dda4f&gt;Marchio del Cacciatore&lt;/color&gt;.\n·&lt;color=#d6b85b&gt;Durante il fuoco&lt;/color&gt;: Spara una &lt;color=#3dda4f&gt;Freccia Arborea Autoguidata&lt;/color&gt; aggiuntiva contro i nemici con &lt;color=#3dda4f&gt;Marchio del Cacciatore&lt;/color&gt;. &lt;color=#d77d3a&gt;Consuma il &lt;color=#3dda4f&gt;Marchio del Cacciatore&lt;/color&gt; per infliggere il 450% di &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt;, con una probabilità del 50% di applicarlo nuovamente.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006841" Value="&lt;color=#ffaecf&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo Finale]&lt;/link&gt;&lt;/color&gt;: Aumenta del 600% i danni della tua prossima &lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; che infligge danni.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006842" Value="&lt;color=#ffaecf&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo Finale]&lt;/link&gt;&lt;/color&gt;: Probabilità del 30% di azzerare il tempo di recupero dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1006931" Value="&lt;color=#d6b85b&gt;Quando usi la Suprema:&lt;/color&gt; Crea un &lt;color=#e92f2f&gt;Campo di Sterminio&lt;/color&gt;, marchiando continuamente tutti i nemici al suo interno. Dopo 1,5 secondi, infligge ai nemici marchiati &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; fino al 1000% dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1006941" Value="&lt;color=#d6b85b&gt;Quando usi la Suprema:&lt;/color&gt; Crea un &lt;color=#e92f2f&gt;Campo di Sterminio&lt;/color&gt;, marchiando continuamente tutti i nemici al suo interno. Dopo 1,5 secondi, infligge ai nemici marchiati &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; fino al &lt;color=#d77d3a&gt;3000%&lt;/color&gt; dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1007131" Value="Spara una &lt;color=#3dda4f&gt;Foglia Nuova&lt;/color&gt; che attacca i nemici e cade a terra. Durante la &lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;, recupera le &lt;color=#3dda4f&gt;Foglie Nuove&lt;/color&gt; per infliggere ai nemici &lt;color=#3dda4f&gt;Danni da Acido&lt;/color&gt; pari al 150% dell'Attacco dei Proiettili. Possono esistere contemporaneamente a terra fino a 7 &lt;color=#3dda4f&gt;Foglie Nuove&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007141" Value="Spara una &lt;color=#3dda4f&gt;Foglia Nuova&lt;/color&gt; che attacca i nemici e cade a terra. Durante la &lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;, recupera le &lt;color=#3dda4f&gt;Foglie Nuove&lt;/color&gt; per infliggere ai nemici &lt;color=#d77d3a&gt;Danni ad area&lt;/color&gt;&lt;color=#3dda4f&gt; da Acido&lt;/color&gt; pari al 150% dell'Attacco dei Proiettili. &lt;color=#d77d3a&gt;Le &lt;color=#3dda4f&gt;Foglie Nuove&lt;/color&gt; che superano il limite massimo di 7 vengono recuperate automaticamente&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007231" Value="Un'arma pervasa da un potere misterioso, capace di infrangere le leggi del tempo." />
+
+    <String Key="ExtraEffect.EsayDescription.1007331" Value="Sparare genera una &lt;color=#11f7ef&gt;Fenditura Gelida&lt;/color&gt;, infliggendo &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; pari al 100% dell'Attacco dei Proiettili. Per ogni punto di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, aumenta dell'1% i danni base della &lt;color=#11f7ef&gt;Fenditura Gelida&lt;/color&gt; durante questa battaglia.\n·&lt;color=#d6b85b&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;:&lt;/color&gt; Spara automaticamente una &lt;color=#11f7ef&gt;Fenditura Gelida&lt;/color&gt; contro il nemico più vicino." />
+
+    <String Key="ExtraEffect.EsayDescription.1007341" Value="Sparare genera una &lt;color=#11f7ef&gt;Fenditura Gelida&lt;/color&gt;, infliggendo &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; pari al 100% dell'Attacco dei Proiettili. Per ogni punto di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, aumenta dell'&lt;color=#d77d3a&gt;1,5%&lt;/color&gt; i danni base della &lt;color=#11f7ef&gt;Fenditura Gelida&lt;/color&gt; durante questa battaglia.\n·&lt;color=#d77d3a&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;: Spara &lt;color=#11f7ef&gt;Fenditure Gelide&lt;/color&gt; in tutte le direzioni&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007431" Value="&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia&lt;/color&gt;: Evoca un &lt;color=#f7e301&gt;Robot Magnetico&lt;/color&gt; che genera un &lt;color=#f7e301&gt;Campo Magnetico&lt;/color&gt;. Mentre il giocatore si trova all'interno del campo, spara con un &lt;color=#f7e301&gt;Cannone a Rotaia&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al 150% dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1007441" Value="&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia&lt;/color&gt;: Evoca un &lt;color=#f7e301&gt;Robot Magnetico&lt;/color&gt; che genera un &lt;color=#f7e301&gt;Campo Magnetico&lt;/color&gt; e &lt;color=#d77d3a&gt;ti segue&lt;/color&gt;. Mentre il giocatore si trova all'interno del campo, spara con un &lt;color=#f7e301&gt;Super Cannone a Rotaia&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; pari al &lt;color=#d77d3a&gt;300%&lt;/color&gt; dell'Attacco dei Proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1007531" Value="&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia:&lt;/color&gt; Lancia una &lt;color=#f7e301&gt;Rete Elettrica&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; pari al 250% dell'Attacco dei Proiettili.\n·Colpire un nemico aumenta i danni della successiva &lt;color=#f7e301&gt;Rete Elettrica&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007541" Value="&lt;color=#d6b85b&gt;Quando usi un'Abilità di Battaglia:&lt;/color&gt; Lancia una &lt;color=#f7e301&gt;Rete Elettrica Gigante&lt;/color&gt;, infliggendo &lt;color=#f7e301&gt;Danni da Fulmine&lt;/color&gt; dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; pari al &lt;color=#d77d3a&gt;400%&lt;/color&gt; dell'Attacco dei Proiettili e &lt;color=#d77d3a&gt;attivando&lt;/color&gt; &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;.\n·Colpire un nemico &lt;color=#d77d3a&gt;aumenta notevolmente&lt;/color&gt; i danni della successiva &lt;color=#f7e301&gt;Rete Elettrica Gigante&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007631" Value="Spara con un &lt;color=#e92f2f&gt;Cannone ad Aria&lt;/color&gt;. Ogni volta che percorre una determinata distanza, genera un &lt;color=#e92f2f&gt;Boom Sonico&lt;/color&gt; che infligge ai nemici &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; ad area pari al 200% dell'Attacco dei Proiettili. Maggiore è il tempo di carica, maggiore è la distanza percorsa dal proiettile." />
+
+    <String Key="ExtraEffect.EsayDescription.1007641" Value="Spara con un &lt;color=#e92f2f&gt;Cannone ad Aria&lt;/color&gt; &lt;color=#d77d3a&gt;che perfora i nemici&lt;/color&gt;. Ogni volta che percorre una determinata distanza, genera un &lt;color=#e92f2f&gt;Boom Sonico Gigante&lt;/color&gt; che infligge ai nemici &lt;color=#e92f2f&gt;Danni Fisici&lt;/color&gt; ad area pari al &lt;color=#d77d3a&gt;300%&lt;/color&gt; dell'Attacco dei Proiettili. Maggiore è il tempo di carica, maggiore è la distanza percorsa dal proiettile." />
+
+    <String Key="ExtraEffect.EsayDescription.1007731" Value="&lt;color=#d6b85b&gt;Caricare&lt;/color&gt; aumenta il numero di proiettili sparati in una raffica." />
+
+    <String Key="ExtraEffect.EsayDescription.1007741" Value="&lt;color=#d77d3a&gt;La &lt;color=#f44f06&gt;Balestra di Fuoco&lt;/color&gt; può sparare più proiettili e richiede un tempo di carica inferiore.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1007831" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Lascia un &lt;color=#11f7ef&gt;Pupazzo di Neve&lt;/color&gt; che lancia &lt;color=#11f7ef&gt;Palle di Neve&lt;/color&gt; verso gli altri &lt;color=#11f7ef&gt;Pupazzi di Neve&lt;/color&gt;, infliggendo ai nemici &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; pari al 200% dell'Attacco dei Proiettili con una probabilità di attivare &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;. Possono esistere contemporaneamente fino a 3 &lt;color=#11f7ef&gt;Pupazzi di Neve&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007841" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: Lascia un &lt;color=#11f7ef&gt;Pupazzo di Neve&lt;/color&gt; che lancia &lt;color=#11f7ef&gt;Palle di Neve&lt;/color&gt; verso gli altri &lt;color=#11f7ef&gt;Pupazzi di Neve&lt;/color&gt;, infliggendo ai nemici &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; pari al 200% dell'Attacco dei Proiettili &lt;color=#d77d3a&gt;e infliggendo ai nemici vicini &lt;color=#11f7ef&gt;Danni da Gelo&lt;/color&gt; pari al 100% dell'Attacco dei Proiettili al secondo. Tutti i danni hanno una probabilità di attivare &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;&lt;/color&gt;. Possono esistere contemporaneamente fino a 3 &lt;color=#11f7ef&gt;Pupazzi di Neve&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007931" Value="Ogni 5 colpi, spara con un &lt;color=#f44f06&gt;Lanciafiamme&lt;/color&gt; contro i nemici davanti a te, infliggendo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; pari al 250% dell'Attacco dei Proiettili e ampliando l'area del successivo &lt;color=#f44f06&gt;Lanciafiamme&lt;/color&gt;. Si azzera dopo la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1007941" Value="Ogni 5 colpi, spara con un &lt;color=#f44f06&gt;Lanciafiamme&lt;/color&gt; contro i nemici davanti a te, infliggendo &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; pari al 250% dell'Attacco dei Proiettili e ampliando l'area del successivo &lt;color=#f44f06&gt;Lanciafiamme&lt;/color&gt; mentre &lt;color=#d77d3a&gt;ne aumenta i danni&lt;/color&gt;. Si azzera dopo la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;.\n·&lt;color=#d77d3a&gt;Il &lt;color=#f44f06&gt;Lanciafiamme&lt;/color&gt; ricarica 1 proiettile per ogni nemico colpito.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1008051" Value="&lt;color=#ffaecf&gt;Concentra l'energia e si scaglia in avanti, infliggendo ai nemici lungo il percorso &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; pari al 200% dell'Attacco dei Proiettili. Durante questo periodo non subisci danni.\n·Maggiore è la Velocità di Movimento, maggiore è il numero di Proiettili e più elevati sono i danni.&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1101611" Value="Quando si attiva [Ignizione], c'è una probabilità del 15% di evocare una Bomba dell'Apocalisse, infliggendo il 100% di Danni da Fuoco a tutti i nemici entro 150 metri dal bersaglio. Se [Ignizione] viene attivata dal tuo [Colpo Finale], questa probabilità aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1101621" Value="Quando si attiva [Ignizione], c'è una probabilità del 25% di evocare una Bomba dell'Apocalisse, infliggendo il 150% di Danni da Fuoco a tutti i nemici entro 150 metri dal bersaglio. Se [Ignizione] viene attivata dal tuo [Colpo Finale], questa probabilità aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1101631" Value="Quando si attiva [Ignizione], c'è una probabilità del 35% di evocare una Bomba dell'Apocalisse, infliggendo il 200% di Danni da Fuoco a tutti i nemici entro 150 metri dal bersaglio. Se [Ignizione] viene attivata dal tuo [Colpo Finale], questa probabilità aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1101641" Value="Quando si attiva &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;, c'è una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;Probabilità Adattiva&lt;/link&gt;&lt;/color&gt; del 50% di evocare una &lt;color=#f44f06&gt;Bomba dell'Apocalisse&lt;/color&gt;, infliggendo il 1000% di &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; ad area dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt;. Se &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; viene attivata dal &lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo Finale]&lt;/link&gt;&lt;/color&gt;, garantisce una &lt;color=#f44f06&gt;Bomba dell'Apocalisse&lt;/color&gt; e lancia una &lt;color=#f44f06&gt;Testata dell'Apocalisse&lt;/color&gt; aggiuntiva, infliggendo il 2000% di &lt;color=#f44f06&gt;Danni da Fuoco&lt;/color&gt; dell'&lt;color=#a024ff&gt;Abilità di Battaglia&lt;/color&gt; ai nemici in un'ampia area." />
+
+    <String Key="ExtraEffect.EsayDescription.1101612" Value="Per 4 secondi, i danni di [Ignizione] aumentano del 25% e tutti i proiettili sono considerati [Colpo Finale]." />
+
+    <String Key="ExtraEffect.EsayDescription.1101622" Value="Per 4 secondi, danni di [Ignizione] +50% e tutti i proiettili sono considerati [Colpo finale]." />
+
+    <String Key="ExtraEffect.EsayDescription.1101632" Value="Per 4 secondi, danni di [Ignizione] +75% e tutti i proiettili sono considerati [Colpo finale]." />
+
+    <String Key="ExtraEffect.EsayDescription.1101642" Value="Per 8 secondi, danni di &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; +100% e tutti i proiettili sono considerati &lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1101711" Value="Mentre spari, hai il 15% di probabilità di ottenere +4 proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1101721" Value="Mentre spari, hai il 20% di probabilità di ottenere +4 proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1101731" Value="&lt;color=#3dda4f&gt;[Scissione multipla]&lt;/color&gt;: Mentre spari, 25% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere +4 proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1101741" Value="&lt;color=#3dda4f&gt;[Scissione selvaggia]&lt;/color&gt;: Mentre spari, 25% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere +8 proiettili. Se &lt;color=#3dda4f&gt;[Scissione selvaggia]&lt;/color&gt; non si attiva, la probabilità aumenta del 10% ogni volta finché non si attiva, quindi si azzera." />
+
+    <String Key="ExtraEffect.EsayDescription.1101712" Value="Aumenta del 25% i danni del prossimo proiettile e garantisce l'attivazione di &lt;color=#3dda4f&gt;[Divisione multipla]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1101722" Value="Aumenta del 50% i danni del prossimo proiettile e garantisce l'attivazione di &lt;color=#3dda4f&gt;[Divisione multipla]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1101732" Value="Aumenta del 75% i danni del prossimo proiettile e garantisce l'attivazione di &lt;color=#3dda4f&gt;[Divisione multipla]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1101742" Value="Aumenta del 100% i danni del prossimo proiettile e garantisce l'attivazione di &lt;color=#3dda4f&gt;[Divisione multipla]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1102911" Value="&lt;color=#f7e301&gt;Danni elettrici&lt;/color&gt; +15%" />
+
+    <String Key="ExtraEffect.EsayDescription.1102921" Value="&lt;color=#f7e301&gt;Danni elettrici&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1102931" Value="&lt;color=#f7e301&gt;Danni elettrici&lt;/color&gt; +50%" />
+
+    <String Key="ExtraEffect.EsayDescription.1102941" Value="&lt;color=#f7e301&gt;Danno da fulmine&lt;/color&gt; +70%\n·Danno inflitto ai nemici affetti da &lt;color=#f7e301&gt;&lt;link=&quot;9013&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; +50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1102912" Value="Spara in avanti un &lt;color=#f7e301&gt;Proiettile elettrico&lt;/color&gt;, infliggendo ai nemici in un'ampia area 300 &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1102922" Value="Spara in avanti un &lt;color=#f7e301&gt;Proiettile elettrico&lt;/color&gt;, infliggendo ai nemici in un'ampia area 360 &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1102932" Value="Spara in avanti un &lt;color=#f7e301&gt;Proiettile elettrico&lt;/color&gt;, infliggendo ai nemici in un'ampia area 420 &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1102942" Value="Spara in avanti un &lt;color=#f7e301&gt;Proiettile fulminante&lt;/color&gt;, infliggendo 540 di danno da &lt;color=#f7e301&gt;fulmine&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici in un'ampia area.\n·Il &lt;color=#f7e301&gt;Proiettile fulminante&lt;/color&gt; infligge +50% danni ai nemici affetti da &lt;color=#f7e301&gt;&lt;link=&quot;9013&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103011" Value="Ricarica automaticamente 1 proiettile ogni 4 colpi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103021" Value="Ricarica automaticamente 1 proiettile ogni 3 colpi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103031" Value="Ricarica automaticamente 1 proiettile ogni 2 colpi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103041" Value="Ricarica automaticamente 1 proiettile ogni 2 colpi e i proiettili infliggono un ulteriore 50% di &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt; ad area." />
+
+    <String Key="ExtraEffect.EsayDescription.1103012" Value="Sparare non consuma proiettili per 2 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103022" Value="Sparare non consuma proiettili per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103032" Value="Sparare non consuma proiettili per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103042" Value="Sparare non consuma proiettili e, se il caricatore non è pieno, danno finale +50% per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103111" Value="Deviazione angolare dei proiettili aggiuntivi -30%\n·Danni dei proiettili aggiuntivi +50%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103121" Value="Deviazione angolare dei proiettili aggiuntivi -40%\n·Danni dei proiettili aggiuntivi +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103131" Value="Deviazione angolare dei proiettili aggiuntivi -50%\n·Danni dei proiettili aggiuntivi +150%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103141" Value="Deviazione angolare dei proiettili aggiuntivi -50%\n·Danni dei proiettili aggiuntivi +250%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103112" Value="+2 proiettili per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103122" Value="+3 proiettili per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103132" Value="+4 proiettili per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103142" Value="+4 proiettili e tutti i &lt;color=#d6b85b&gt;proiettili aggiuntivi&lt;/color&gt; raddoppiano per 4 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103211" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 5% di probabilità di attivare direttamente &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103221" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 10% di probabilità di attivare direttamente &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103231" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 15% di probabilità di attivare direttamente &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103241" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 20% di probabilità di attivare direttamente &lt;color=#f7e301&gt;&lt;link=&quot;9013&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt;.\n·Limite di vulnerabilità di &lt;color=#f7e301&gt;&lt;link=&quot;9013&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; +50%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103212" Value="Lancia un &lt;color=#f7e301&gt;Proiettile elettrico a impatto&lt;/color&gt; nella direzione di tiro, infliggendo 30 &lt;color=#f7e301&gt;elettrici&lt;/color&gt; &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; ad area. I nemici affetti da &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; subiscono il 400% dei danni." />
+
+    <String Key="ExtraEffect.EsayDescription.1103222" Value="Lancia un &lt;color=#f7e301&gt;Proiettile elettrico a impatto&lt;/color&gt; nella direzione di tiro, infliggendo 40 &lt;color=#f7e301&gt;elettrici&lt;/color&gt; &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; ad area. I nemici affetti da &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; subiscono il 400% dei danni." />
+
+    <String Key="ExtraEffect.EsayDescription.1103232" Value="Lancia un &lt;color=#f7e301&gt;Proiettile elettrico a impatto&lt;/color&gt; nella direzione di tiro, infliggendo 50 &lt;color=#f7e301&gt;elettrici&lt;/color&gt; &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; ad area. I nemici affetti da &lt;color=#f7e301&gt;&lt;link=\&quot;9013\&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; subiscono il 400% dei danni." />
+
+    <String Key="ExtraEffect.EsayDescription.1103242" Value="Lancia una &lt;color=#f7e301&gt;Munizione d'impatto fulminante&lt;/color&gt; nella direzione di tiro, infliggendo 60 di danno da &lt;color=#f7e301&gt;fulmine&lt;/color&gt; ad area da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. I nemici affetti da &lt;color=#f7e301&gt;&lt;link=&quot;9013&quot;&gt;[Interferenza]&lt;/link&gt;&lt;/color&gt; subiscono il 400% dei danni. Se un nemico muore per questo effetto, il tempo di recupero dell'abilità di combattimento si azzera." />
+
+    <String Key="ExtraEffect.EsayDescription.1103311" Value="&lt;color=#d6b85b&gt;Ricarica: &lt;/color&gt;Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 2 secondi. \n·&lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;: Durante lo stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt;, i proiettili infliggono un ulteriore 30% di &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1103321" Value="&lt;color=#d6b85b&gt;Ricarica: &lt;/color&gt;Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 2 secondi. \n·&lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;: Durante lo stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt;, i proiettili infliggono un ulteriore 60% di &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1103331" Value="&lt;color=#d6b85b&gt;Ricarica: &lt;/color&gt;Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 2 secondi. \n·&lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;: Durante lo stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt;, i proiettili infliggono un ulteriore 90% di &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1103341" Value="&lt;color=#d6b85b&gt;Ricarica: &lt;/color&gt;Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 2 secondi. \n·&lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;: Durante lo stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt;, i proiettili infliggono un ulteriore 150% di &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt;" />
+
+    <String Key="ExtraEffect.EsayDescription.1103312" Value="Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 3 secondi.\n Aumenta del 100% l'effetto &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; di &lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103322" Value="Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 3 secondi.\n Aumenta del 100% l'effetto &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; di &lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103332" Value="Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 3 secondi.\n Aumenta del 100% l'effetto &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; di &lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103342" Value="Entri nello stato &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; per 3 secondi.\n Aumenta del 100% l'effetto &lt;color=#f7e301&gt;&lt;link=&quot;9021&quot;&gt;[Sovraccarico]&lt;/link&gt;&lt;/color&gt; di &lt;color=#f7e301&gt;[Richiamo del tuono]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103411" Value="Ogni 3 secondi, il prossimo colpo a segno libera &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt;. Rimbalza fino a 4 volte, infliggendo ogni volta &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; pari al limite dei danni dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1103421" Value="Ogni 3 secondi, il prossimo colpo a segno libera &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt;. Rimbalza fino a 5 volte, infliggendo ogni volta &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; pari al limite dei danni dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1103431" Value="Ogni 3 secondi, il prossimo colpo a segno libera &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt;. Rimbalza fino a 6 volte, infliggendo ogni volta &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; pari al limite dei danni dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1103441" Value="Ogni 3 secondi, il prossimo colpo a segno libera &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt;. Rimbalza fino a 7 volte, infliggendo ogni volta &lt;color=#f7e301&gt;elettrici &lt;/color&gt;&lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt; pari al limite dei danni dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1103412" Value="Il prossimo colpo attiva sicuramente &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt; e i tuoi danni aumentano del 500% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103422" Value="Il prossimo colpo attiva sicuramente &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt; e i tuoi danni aumentano del 600% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103432" Value="Il prossimo colpo attiva sicuramente &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt; e i tuoi danni aumentano del 700% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103442" Value="Il prossimo colpo attiva sicuramente &lt;color=#f7e301&gt;Fulmine a catena&lt;/color&gt; e i tuoi danni aumentano del 800% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103511" Value="Dopo aver attivato &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; su un nemico, questo subisce il 10% di danni aggiuntivi per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103521" Value="Dopo aver attivato &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; su un nemico, questo subisce il 20% di danni aggiuntivi per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103531" Value="Dopo aver attivato &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; su un nemico, questo subisce il 30% di danni aggiuntivi per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103541" Value="Dopo aver attivato &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; su un nemico, questo subisce il 100% di danni aggiuntivi per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103512" Value="Scaglia una &lt;color=#f44f06&gt;Fenice di fuoco&lt;/color&gt;, infliggendo ai nemici 200 &lt;color=#f44f06&gt;di fuoco&lt;/color&gt;&lt;color=#a024ff&gt; danni abilità di battaglia&lt;/color&gt; e attivando &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103522" Value="Scaglia una &lt;color=#f44f06&gt;Fenice di fuoco&lt;/color&gt;, infliggendo ai nemici 240 &lt;color=#f44f06&gt;di fuoco&lt;/color&gt;&lt;color=#a024ff&gt; danni abilità di battaglia&lt;/color&gt; e attivando &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103532" Value="Scaglia una &lt;color=#f44f06&gt;Fenice di fuoco&lt;/color&gt;, infliggendo ai nemici 280 &lt;color=#f44f06&gt;di fuoco&lt;/color&gt;&lt;color=#a024ff&gt; danni abilità di battaglia&lt;/color&gt; e attivando &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103542" Value="Scaglia una &lt;color=#f44f06&gt;Fenice di fuoco&lt;/color&gt;, infliggendo ai nemici 360 &lt;color=#f44f06&gt;di fuoco&lt;/color&gt;&lt;color=#a024ff&gt; danni abilità di battaglia&lt;/color&gt; e attivando &lt;color=#f44f06&gt;&lt;link=\&quot;9015\&quot;&gt;[Ignizione]&lt;/link&gt;&lt;/color&gt; twice." />
+
+    <String Key="ExtraEffect.EsayDescription.1103611" Value="&lt;color=#f44f06&gt;Fuoco intrecciato&lt;/color&gt;: mentre spari, infligge 5 &lt;color=#f44f06&gt;di fuoco &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;&lt;/color&gt; aggiuntivi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103621" Value="&lt;color=#f44f06&gt;Fuoco intrecciato&lt;/color&gt;: mentre spari, infligge 10 &lt;color=#f44f06&gt;di fuoco &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;&lt;/color&gt; aggiuntivi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103631" Value="&lt;color=#f44f06&gt;Fuoco intrecciato&lt;/color&gt;: mentre spari, infligge 15 &lt;color=#f44f06&gt;di fuoco &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;&lt;/color&gt; aggiuntivi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103641" Value="&lt;color=#f44f06&gt;Fuoco intrecciato&lt;/color&gt;: mentre spari, infligge 25 &lt;color=#f44f06&gt;di fuoco &lt;color=#a024ff&gt;danni abilità di battaglia&lt;/color&gt;&lt;/color&gt;, which can deal Critical Hit and &lt;link=\&quot;9034\&quot;&gt;Smite&lt;/link&gt; aggiuntivi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103612" Value="L'effetto di &lt;color=#f44f06&gt;Fuoco avviluppante&lt;/color&gt; aumenta di 50 per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103622" Value="L'effetto di &lt;color=#f44f06&gt;Fuoco avviluppante&lt;/color&gt; aumenta di 60 per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103632" Value="L'effetto di &lt;color=#f44f06&gt;Fuoco avviluppante&lt;/color&gt; aumenta di 75 per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103642" Value="L'effetto &lt;color=#f44f06&gt;Fuoco avviluppante&lt;/color&gt; aumenta di 100, più 1 per ogni accumulo di &lt;color=#f44f06&gt;&lt;link=&quot;9023&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;, per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1103711" Value="&lt;color=#d6b85b&gt;Mentre spari&lt;/color&gt;: conferisce 1 accumuli di &lt;color=#f44f06&gt;[Surriscaldamento]&lt;/color&gt;. Ogni accumulo aumenta dell'1% la probabilità di critico, fino a 20 accumuli." />
+
+    <String Key="ExtraEffect.EsayDescription.1103721" Value="&lt;color=#d6b85b&gt;Mentre spari&lt;/color&gt;: conferisce 1 accumuli di &lt;color=#f44f06&gt;[Surriscaldamento]&lt;/color&gt;. Ogni accumulo aumenta dell'1% la probabilità di critico, fino a 40 accumuli." />
+
+    <String Key="ExtraEffect.EsayDescription.1103731" Value="&lt;color=#d6b85b&gt;Mentre spari&lt;/color&gt;: conferisce 1 accumuli di &lt;color=#f44f06&gt;[Surriscaldamento]&lt;/color&gt;. Ogni accumulo aumenta dell'1% la probabilità di critico, fino a 60 accumuli." />
+
+    <String Key="ExtraEffect.EsayDescription.1103741" Value="&lt;color=#d6b85b&gt;Mentre spari&lt;/color&gt;: conferisce 2 accumuli di &lt;color=#f44f06&gt;[Surriscaldamento]&lt;/color&gt;. Ogni accumulo aumenta dell'1% la probabilità di critico, fino a 60 accumuli." />
+
+    <String Key="ExtraEffect.EsayDescription.1103712" Value="Rimuove tutti gli accumuli di &lt;color=#f44f06&gt;[Riscaldamento]&lt;/color&gt; e scaglia una &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; che infligge sempre un colpo critico, causando 300 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area. Per ogni accumulo rimosso, la &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; infligge +2% danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1103722" Value="Rimuove tutti gli accumuli di &lt;color=#f44f06&gt;[Riscaldamento]&lt;/color&gt; e scaglia una &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; che infligge sempre un colpo critico, causando 360 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area. Per ogni accumulo rimosso, la &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; infligge +2% danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1103732" Value="Rimuove tutti gli accumuli di &lt;color=#f44f06&gt;[Riscaldamento]&lt;/color&gt; e scaglia una &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; che infligge sempre un colpo critico, causando 420 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area. Per ogni accumulo rimosso, la &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; infligge +2% danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1103742" Value="Rimuove tutti gli accumuli di &lt;color=#f44f06&gt;[Riscaldamento]&lt;/color&gt; e scaglia una &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; che infligge sempre un colpo critico, causando 540 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area. Per ogni accumulo rimosso, la &lt;color=#f44f06&gt;Freccia di fuoco&lt;/color&gt; infligge +5% danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1103911" Value="&lt;color=#f44f06&gt;Danni da fuoco&lt;/color&gt; +15%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103921" Value="&lt;color=#f44f06&gt;Danni da fuoco&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103931" Value="&lt;color=#f44f06&gt;Danni da fuoco&lt;/color&gt; +45%" />
+
+    <String Key="ExtraEffect.EsayDescription.1103941" Value="&lt;color=#f44f06&gt;Danno da fuoco&lt;/color&gt; +75%\n·&lt;color=#f44f06&gt;&lt;link=&quot;9023&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt; +30" />
+
+    <String Key="ExtraEffect.EsayDescription.1103912" Value="Scaglia un &lt;color=#f44f06&gt;Dardo di fuoco&lt;/color&gt;, infliggendo 300 &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103922" Value="Scaglia un &lt;color=#f44f06&gt;Dardo di fuoco&lt;/color&gt;, infliggendo 360 &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103932" Value="Scaglia un &lt;color=#f44f06&gt;Dardo di fuoco&lt;/color&gt;, infliggendo 420 &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1103942" Value="Scaglia un &lt;color=#f44f06&gt;Dardo di fuoco&lt;/color&gt;, infliggendo 540 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Il &lt;color=#f44f06&gt;Dardo di fuoco&lt;/color&gt; attiva &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104031" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]&lt;/link&gt;&lt;/color&gt;: +2 proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104041" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]&lt;/link&gt;&lt;/color&gt;: +4 proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104012" Value="Il prossimo colpo è considerato un &lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]&lt;/link&gt;&lt;/color&gt;. Danni critici dei proiettili +10% per 4 secondi" />
+
+    <String Key="ExtraEffect.EsayDescription.1104022" Value="Il prossimo colpo è considerato un &lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]&lt;/link&gt;&lt;/color&gt;. Danni critici dei proiettili +20% per 4 secondi" />
+
+    <String Key="ExtraEffect.EsayDescription.1104032" Value="Per 3 secondi, il tuo &lt;color=#d6b85b&gt;&lt;link=&quot;9032&quot;&gt;[Ultimo colpo]&lt;/link&gt;&lt;/color&gt; spara una &lt;color=#f44f06&gt;Palla di fuoco&lt;/color&gt; perforante aggiuntiva, infliggendo 300 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104042" Value="Per 3 secondi, il tuo &lt;color=#d6b85b&gt;&lt;link=&quot;9032&quot;&gt;[Ultimo colpo]&lt;/link&gt;&lt;/color&gt; spara una &lt;color=#f44f06&gt;Palla di fuoco&lt;/color&gt; perforante aggiuntiva, infliggendo 300 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. L'effetto è influenzato dal bonus ai proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104211" Value="Danni critici +20%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104221" Value="Danni critici +40%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104231" Value="Danni critici +60%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104241" Value="Danno critico +100%\n·Per ogni 10 monete trasportate, danno critico +1%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104212" Value="Spara una &lt;color=#e92f2f&gt;moneta&lt;/color&gt;, infliggendo 440 &lt;color=#d6b85b&gt;danni puri&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;. \n·Se questo attacco uccide il bersaglio, vengono rilasciate 2 monete aggiuntive." />
+
+    <String Key="ExtraEffect.EsayDescription.1104222" Value="Spara una &lt;color=#e92f2f&gt;moneta&lt;/color&gt;, infliggendo 530 &lt;color=#d6b85b&gt;danni puri&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;. \n·Se questo attacco uccide il bersaglio, vengono rilasciate 4 monete aggiuntive." />
+
+    <String Key="ExtraEffect.EsayDescription.1104232" Value="Spara una &lt;color=#e92f2f&gt;moneta&lt;/color&gt;, infliggendo 620 &lt;color=#d6b85b&gt;danni puri&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;. \n·Se questo attacco uccide il bersaglio, vengono rilasciate 6 monete aggiuntive." />
+
+    <String Key="ExtraEffect.EsayDescription.1104242" Value="Scaglia una &lt;color=#e92f2f&gt;Moneta&lt;/color&gt;, infliggendo 800 di danno &lt;color=#d6b85b&gt;puro&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e uccidendo istantaneamente i nemici normali. \n·Se questo attacco uccide il bersaglio, lascia cadere 10 monete aggiuntive." />
+
+    <String Key="ExtraEffect.EsayDescription.1104311" Value="&lt;color=#e92f2f&gt;Danni fisici&lt;/color&gt; +15%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104321" Value="&lt;color=#e92f2f&gt;Danni fisici&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104331" Value="&lt;color=#e92f2f&gt;Danni fisici&lt;/color&gt; +45%" />
+
+    <String Key="ExtraEffect.EsayDescription.1104341" Value="&lt;color=#e92f2f&gt;Danno fisico&lt;/color&gt; +75%\n·Il danno inflitto ai nemici con meno del 50% di salute aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104312" Value="Lancia una &lt;color=#e92f2f&gt;granata&lt;/color&gt;, infliggendo ai nemici nell'area 300 &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104322" Value="Lancia una &lt;color=#e92f2f&gt;granata&lt;/color&gt;, infliggendo ai nemici nell'area 360 &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104332" Value="Lancia una &lt;color=#e92f2f&gt;granata&lt;/color&gt;, infliggendo ai nemici nell'area 420 &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104342" Value="Lancia una &lt;color=#e92f2f&gt;Granata&lt;/color&gt;, infliggendo 540 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area e aumentando del 50% il tuo &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1104611" Value="Danneggiare i nemici affetti da &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; rimuove immediatamente l'effetto e infligge il 50% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt;. Questi danni sono influenzati dai bonus ai danni da Trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1104621" Value="Danneggiare i nemici affetti da &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; rimuove immediatamente l'effetto e infligge il 100% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt;. Questi danni sono influenzati dai bonus ai danni da Trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1104631" Value="Danneggiare i nemici affetti da &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; rimuove immediatamente l'effetto e infligge il 150% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt;. Questi danni sono influenzati dai bonus ai danni da Trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1104641" Value="Danneggiare i nemici affetti da &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; rimuove immediatamente l'effetto e infligge il 250% di &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt;. Questo danno è influenzato dai bonus al danno da trasmutazione e al &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104612" Value="Scaglia 3 &lt;color=#11f7ef&gt;Spine di ghiaccio&lt;/color&gt;, infliggendo ai nemici 90 &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt; e attivando &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104622" Value="Scaglia 3 &lt;color=#11f7ef&gt;Spine di ghiaccio&lt;/color&gt;, infliggendo ai nemici 110 &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt; e attivando &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104632" Value="Scaglia 3 &lt;color=#11f7ef&gt;Spine di ghiaccio&lt;/color&gt;, infliggendo ai nemici 130 &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt; e attivando &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104642" Value="Scaglia 3 &lt;color=#11f7ef&gt;Spine di ghiaccio&lt;/color&gt;, infliggendo ai nemici 160 &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; &lt;color=#a024ff&gt;dell'abilità di battaglia&lt;/color&gt; e attivando &lt;color=#11f7ef&gt;&lt;link=\&quot;9012\&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104711" Value="Quando si attiva &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;: evoca uno &lt;color=#11f7ef&gt;Slime del gelo&lt;/color&gt; che infligge 20 di &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; ai nemici in una piccola area." />
+
+    <String Key="ExtraEffect.EsayDescription.1104721" Value="Quando si attiva &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;: evoca uno &lt;color=#11f7ef&gt;Slime del gelo&lt;/color&gt; che infligge 40 di &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; ai nemici in una piccola area." />
+
+    <String Key="ExtraEffect.EsayDescription.1104731" Value="Quando si attiva &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;: evoca uno &lt;color=#11f7ef&gt;Slime del gelo&lt;/color&gt; che infligge 60 di &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; ai nemici in una piccola area." />
+
+    <String Key="ExtraEffect.EsayDescription.1104741" Value="Quando si attiva &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;: evoca il &lt;color=#11f7ef&gt;Re degli slime del gelo&lt;/color&gt;, che infligge 100 di &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; ai nemici in una piccola area. \n·Quando il &lt;color=#11f7ef&gt;Re degli slime del gelo&lt;/color&gt; muore, evoca 4 &lt;color=#11f7ef&gt;Slime del gelo&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104712" Value="Scaglia una &lt;color=#11f7ef&gt;Grande palla di neve&lt;/color&gt;, infliggendo 100 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici lungo il percorso. Dopo un breve ritardo esplode, infliggendo 200 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area e applicando &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104722" Value="Scaglia una &lt;color=#11f7ef&gt;Grande palla di neve&lt;/color&gt;, infliggendo 120 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici lungo il percorso. Dopo un breve ritardo esplode, infliggendo 240 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area e applicando &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104732" Value="Scaglia una &lt;color=#11f7ef&gt;Grande palla di neve&lt;/color&gt;, infliggendo 140 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici lungo il percorso. Dopo un breve ritardo esplode, infliggendo 280 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area e applicando &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104742" Value="Scaglia una &lt;color=#11f7ef&gt;Grande palla di neve&lt;/color&gt;, infliggendo 200 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici lungo il percorso. Dopo un breve ritardo esplode, infliggendo 400 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area e applicando &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;; anche questo è considerato danno da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1104811" Value="Per ogni nemico o torretta nel tuo raggio d'azione, il danno inflitto aumenta del 5%, fino al 20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104821" Value="Per ogni nemico o torretta nel tuo raggio d'azione, il danno inflitto aumenta del 8%, fino al 40%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104831" Value="Per ogni nemico o torretta nel tuo raggio d'azione, il danno inflitto aumenta del 10%, fino al 60%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104841" Value="Per ogni nemico o torretta nel tuo raggio d'azione, il danno inflitto aumenta del 15%, fino al 120%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104812" Value="Piazza 4 &lt;color=#e92f2f&gt;Torrette di ferro ardente&lt;/color&gt; per 10 secondi. Ogni &lt;color=#e92f2f&gt;Torretta di ferro ardente&lt;/color&gt; spara ogni secondo una &lt;color=#e92f2f&gt;Munizione perforante&lt;/color&gt;, infliggendo 5 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e contando come attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104822" Value="Piazza 4 &lt;color=#e92f2f&gt;Torrette di ferro ardente&lt;/color&gt; per 10 secondi. Ogni &lt;color=#e92f2f&gt;Torretta di ferro ardente&lt;/color&gt; spara ogni secondo una &lt;color=#e92f2f&gt;Munizione perforante&lt;/color&gt;, infliggendo 10 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e contando come attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104832" Value="Piazza 4 &lt;color=#e92f2f&gt;Torrette di ferro ardente&lt;/color&gt; per 10 secondi. Ogni &lt;color=#e92f2f&gt;Torretta di ferro ardente&lt;/color&gt; spara ogni secondo una &lt;color=#e92f2f&gt;Munizione perforante&lt;/color&gt;, infliggendo 15 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e contando come attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104842" Value="Piazza 4 &lt;color=#e92f2f&gt;Torrette di ferro ardente&lt;/color&gt; per 10 secondi. Ogni &lt;color=#e92f2f&gt;Torretta di ferro ardente&lt;/color&gt; spara ogni secondo una &lt;color=#e92f2f&gt;Munizione perforante&lt;/color&gt;, infliggendo 20 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. L'ultimo proiettile è una &lt;color=#e92f2f&gt;Munizione perforante a spirale&lt;/color&gt;, che infligge 100 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e conta come attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1104911" Value="Quando i proiettili colpiscono i nemici: il danno aumenta con la distanza, fino a +20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104921" Value="Quando i proiettili colpiscono i nemici: il danno aumenta con la distanza, fino a +40%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104931" Value="Quando i proiettili colpiscono i nemici: il danno aumenta con la distanza, fino a +60%." />
+
+    <String Key="ExtraEffect.EsayDescription.1104941" Value="Quando i proiettili colpiscono i nemici: il danno aumenta con la distanza, fino a +120%.\n·I proiettili che colpiscono nemici lontani infliggono sempre un colpo critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1104912" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a spirale&lt;/color&gt; che perfora tutti i nemici lungo il percorso e infligge 550 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. \n·Questa abilità è considerata anche un colpo normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1104922" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a spirale&lt;/color&gt; che perfora tutti i nemici lungo il percorso e infligge 660 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. \n·Questa abilità è considerata anche un colpo normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1104932" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a spirale&lt;/color&gt; che perfora tutti i nemici lungo il percorso e infligge 770 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. \n·Questa abilità è considerata anche un colpo normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1104942" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a spirale&lt;/color&gt; che perfora tutti i nemici lungo il percorso e infligge 1000 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. \n·Questa abilità è considerata anche un colpo normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1105111" Value="Dopo aver colpito 3 volte lo stesso bersaglio, gli infliggi &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; aggiuntivo pari al 30% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105121" Value="Dopo aver colpito 3 volte lo stesso bersaglio, gli infliggi &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; aggiuntivo pari al 60% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105131" Value="Dopo aver colpito 3 volte lo stesso bersaglio, gli infliggi &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; aggiuntivo pari al 90% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105141" Value="Dopo aver colpito 3 volte lo stesso bersaglio, gli infliggi danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; aggiuntivo pari al 150% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105112" Value="Cadenza di fuoco +50%, velocità di ricarica +50% e raddoppia gli effetti passivi per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105122" Value="Cadenza di fuoco +60%, velocità di ricarica +60% e raddoppia gli effetti passivi per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105132" Value="Cadenza di fuoco +70%, velocità di ricarica +70% e raddoppia gli effetti passivi per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105142" Value="Cadenza di fuoco +100%, velocità di ricarica +100% e raddoppia gli effetti passivi per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105211" Value="&lt;color=#d6b85b&gt;Carica completa&lt;/color&gt;: probabilità di critico di questo colpo +20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105221" Value="&lt;color=#d6b85b&gt;Carica completa&lt;/color&gt;: probabilità di critico di questo colpo +40%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105231" Value="&lt;color=#d6b85b&gt;Carica completa&lt;/color&gt;: probabilità di critico di questo colpo +60%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105241" Value="&lt;color=#d6b85b&gt;Carica completa&lt;/color&gt;: questo colpo infligge un colpo critico" />
+
+    <String Key="ExtraEffect.EsayDescription.1105212" Value="Porta istantaneamente a &lt;color=#d6b85b&gt;carica completa&lt;/color&gt; il prossimo colpo caricato." />
+
+    <String Key="ExtraEffect.EsayDescription.1105222" Value="Porta istantaneamente a &lt;color=#d6b85b&gt;carica completa&lt;/color&gt; il prossimo colpo caricato." />
+
+    <String Key="ExtraEffect.EsayDescription.1105232" Value="Porta istantaneamente a &lt;color=#d6b85b&gt;carica completa&lt;/color&gt; il prossimo colpo caricato." />
+
+    <String Key="ExtraEffect.EsayDescription.1105242" Value="Porta istantaneamente a &lt;color=#d6b85b&gt;carica completa&lt;/color&gt; il prossimo colpo caricato e aumenta del 100% il danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1105311" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; Conferisce 1 accumulo di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;, aumentando la cadenza di fuoco del 2% per accumulo, fino a 10 accumuli. Tutti gli accumuli vengono rimossi dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1105321" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; Conferisce 1 accumulo di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;, aumentando la cadenza di fuoco del 3% per accumulo, fino a 10 accumuli. Tutti gli accumuli vengono rimossi dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1105331" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; Conferisce 1 accumulo di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;, aumentando la cadenza di fuoco del 4% per accumulo, fino a 10 accumuli. Tutti gli accumuli vengono rimossi dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1105341" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; Conferisce 1 accumulo di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;, aumentando la cadenza di fuoco del 5% per accumulo, fino a 10 accumuli. Tutti gli accumuli vengono rimossi dopo la ricarica. Al massimo degli accumuli di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;, danno finale +50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105312" Value="Ricarica istantaneamente tutti i proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105322" Value="Ricarica istantaneamente tutti i proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105332" Value="Ricarica istantaneamente tutti i proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105342" Value="Ricarica istantaneamente tutti i proiettili e conferisce il massimo degli accumuli di &lt;color=#d6b85b&gt;[Fuoco rapido]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105411" Value="&lt;color=#11f7ef&gt;Danno da gelo&lt;/color&gt; +15%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105421" Value="&lt;color=#11f7ef&gt;Danno da gelo&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105431" Value="&lt;color=#11f7ef&gt;Danno da gelo&lt;/color&gt; +45%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105441" Value="&lt;color=#11f7ef&gt;Danno da gelo&lt;/color&gt; +75% \n·Ogni volta che possiedi 30 accumuli di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;, &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; +50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105412" Value="Lancia una &lt;color=#11f7ef&gt;Granata glaciale&lt;/color&gt;, infliggendo 300 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area bersaglio." />
+
+    <String Key="ExtraEffect.EsayDescription.1105422" Value="Lancia una &lt;color=#11f7ef&gt;Granata glaciale&lt;/color&gt;, infliggendo 360 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area bersaglio." />
+
+    <String Key="ExtraEffect.EsayDescription.1105432" Value="Lancia una &lt;color=#11f7ef&gt;Granata glaciale&lt;/color&gt;, infliggendo 420 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area bersaglio." />
+
+    <String Key="ExtraEffect.EsayDescription.1105442" Value="Lancia una &lt;color=#11f7ef&gt;Granata glaciale&lt;/color&gt;, infliggendo 540 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area bersaglio e applicando immediatamente &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105511" Value="Danno finale +15%, velocità dei proiettili -20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105521" Value="Danno finale +30%, velocità dei proiettili -30%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105531" Value="Danno finale +60%, velocità dei proiettili -40%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105541" Value="Danno finale +100%, velocità dei proiettili -50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105512" Value="Dimensione dei proiettili +50%, attacco dei proiettili +50% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105522" Value="Dimensione dei proiettili +60%, attacco dei proiettili +60% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105532" Value="Dimensione dei proiettili +70%, attacco dei proiettili +70% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105542" Value="Dimensione dei proiettili +100%, attacco dei proiettili +100% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1105611" Value="&lt;color=#3dda4f&gt;Danno da acido&lt;/color&gt; +15%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105621" Value="&lt;color=#3dda4f&gt;Danno da acido&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105631" Value="&lt;color=#3dda4f&gt;Danno da acido&lt;/color&gt; +45%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105641" Value="&lt;color=#3dda4f&gt;Danno da acido&lt;/color&gt; +75% \n·Il danno inflitto ai nemici affetti da &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt; aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105612" Value="Spara un &lt;color=#3dda4f&gt;Colpo di erosione acida&lt;/color&gt;, infliggendo 300 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area." />
+
+    <String Key="ExtraEffect.EsayDescription.1105622" Value="Spara un &lt;color=#3dda4f&gt;Colpo di erosione acida&lt;/color&gt;, infliggendo 360 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area." />
+
+    <String Key="ExtraEffect.EsayDescription.1105632" Value="Spara un &lt;color=#3dda4f&gt;Colpo di erosione acida&lt;/color&gt;, infliggendo 420 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area." />
+
+    <String Key="ExtraEffect.EsayDescription.1105642" Value="Spara un &lt;color=#3dda4f&gt;Colpo di erosione acida&lt;/color&gt;, infliggendo 540 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area. Il danno inflitto ai nemici affetti da &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt; aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105711" Value="Ogni secondo, il danno del prossimo proiettile aumenta del 100%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105721" Value="Ogni secondo, il danno del prossimo proiettile aumenta del 200%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105731" Value="Ogni secondo, il danno del prossimo proiettile aumenta del 300%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105741" Value="Ogni secondo, il danno del prossimo proiettile aumenta del 500%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105712" Value="Il prossimo colpo infligge sempre una &lt;link=&quot;9034&quot;&gt;punizione&lt;/link&gt; e un colpo critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1105722" Value="Il prossimo colpo infligge sempre una &lt;link=&quot;9034&quot;&gt;punizione&lt;/link&gt; e un colpo critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1105732" Value="Il prossimo colpo infligge sempre una &lt;link=&quot;9034&quot;&gt;punizione&lt;/link&gt; e un colpo critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1105742" Value="Il prossimo colpo infligge sempre una &lt;link=&quot;9034&quot;&gt;punizione&lt;/link&gt; e un colpo critico. Limite del danno dei proiettili +50%, danno critico +50%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105811" Value="&lt;color=#d6b85b&gt;Quando si attiva la &lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;:&lt;/color&gt; Infligge un ulteriore 33% di danno da trasmutazione da &lt;color=#3dda4f&gt;acido&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105821" Value="&lt;color=#d6b85b&gt;Quando si attiva la &lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;:&lt;/color&gt; Infligge un ulteriore 66% di danno da trasmutazione da &lt;color=#3dda4f&gt;acido&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105831" Value="&lt;color=#d6b85b&gt;Quando si attiva la &lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;:&lt;/color&gt; Infligge un ulteriore 100% di danno da trasmutazione da &lt;color=#3dda4f&gt;acido&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105841" Value="&lt;color=#d6b85b&gt;Quando si attiva la &lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;:&lt;/color&gt; Infligge un ulteriore 150% di danno da trasmutazione da &lt;color=#3dda4f&gt;acido&lt;/color&gt;.\n·Se la &lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt; è &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;, questo danno aumenta del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1105812" Value="Il prossimo colpo corrode il nemico per 3 secondi, infliggendo ogni secondo 100 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni istanza di danno ha il 25% di probabilità di attivare direttamente &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105822" Value="Il prossimo colpo corrode il nemico per 3 secondi, infliggendo ogni secondo 120 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni istanza di danno ha il 30% di probabilità di attivare direttamente &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105832" Value="Il prossimo colpo corrode il nemico per 3 secondi, infliggendo ogni secondo 140 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni istanza di danno ha il 50% di probabilità di attivare direttamente &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105842" Value="Il prossimo colpo corrode il nemico per 3 secondi, infliggendo ogni secondo 160 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni istanza di danno attiva direttamente &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1105911" Value="Attacco dei proiettili +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105921" Value="Attacco dei proiettili +60%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105931" Value="Attacco dei proiettili +90%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105941" Value="Attacco dei proiettili +200%" />
+
+    <String Key="ExtraEffect.EsayDescription.1105912" Value="Scaglia 6 &lt;color=#3dda4f&gt;Spine&lt;/color&gt; contro i nemici, ciascuna delle quali infligge 100 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Le &lt;color=#3dda4f&gt;Spine&lt;/color&gt; sono considerate anche attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105922" Value="Scaglia 6 &lt;color=#3dda4f&gt;Spine&lt;/color&gt; contro i nemici, ciascuna delle quali infligge 120 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Le &lt;color=#3dda4f&gt;Spine&lt;/color&gt; sono considerate anche attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105932" Value="Scaglia 6 &lt;color=#3dda4f&gt;Spine&lt;/color&gt; contro i nemici, ciascuna delle quali infligge 140 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Le &lt;color=#3dda4f&gt;Spine&lt;/color&gt; sono considerate anche attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1105942" Value="Scaglia 6 &lt;color=#3dda4f&gt;Spine&lt;/color&gt; contro i nemici, ciascuna delle quali infligge 200 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e attiva &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;. Le &lt;color=#3dda4f&gt;Spine&lt;/color&gt; sono considerate anche attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1106011" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: ogni 0,2 secondi, scaglia un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; contro il nemico più vicino, infliggendo il 5% di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1106021" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: ogni 0,2 secondi, scaglia un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; contro il nemico più vicino, infliggendo il 10% di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1106031" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: ogni 0,2 secondi, scaglia un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; contro il nemico più vicino, infliggendo il 15% di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1106041" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: ogni 0,2 secondi, scaglia un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; contro il nemico più vicino, infliggendo il 25% di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e attivando 1 &lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt; casuale." />
+
+    <String Key="ExtraEffect.EsayDescription.1106012" Value="Scaglia automaticamente un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; ogni 0,2 secondi e ne aumenta il danno del 300% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1106022" Value="Scaglia automaticamente un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; ogni 0,2 secondi e ne aumenta il danno del 400% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1106032" Value="Scaglia automaticamente un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; ogni 0,2 secondi e ne aumenta il danno del 500% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1106042" Value="Scaglia automaticamente un &lt;color=#3dda4f&gt;Pungiglione di scorpione&lt;/color&gt; ogni 0,2 secondi e ne aumenta il danno del 600% per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1106141" Value="L'arma non può più sparare proiettili normali. \n·I proiettili fanno vibrare la lama, generando un'&lt;color=#d6b85b&gt;Onda di forza della spada&lt;/color&gt; che perfora i nemici e infligge a tutti quelli colpiti il 666% dell'attacco dei proiettili. Il tipo di danno corrisponde all'&lt;color=#d6b85b&gt;elemento attuale dell'arma&lt;/color&gt; ed è considerato &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1106142" Value="Scatena &lt;color=#d6b85b&gt;[Cuore della terminazione]&lt;/color&gt;, infliggendo 9999 di danno &lt;color=#d6b85b&gt;puro&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nell'area a croce centrata su di te." />
+
+    <String Key="ExtraEffect.EsayDescription.1106511" Value="Capacità del caricatore +20%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106521" Value="Capacità del caricatore +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106531" Value="Capacità del caricatore +40%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106541" Value="Capacità del caricatore +50%\n·&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; Ogni proiettile consumato aumenta del 2% la cadenza di fuoco." />
+
+    <String Key="ExtraEffect.EsayDescription.1106512" Value="Carica di energia il caricatore, ripristina tutti i proiettili e fa sì che infliggano &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt; aggiuntivo pari al 50% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1106522" Value="Carica di energia il caricatore, ripristina tutti i proiettili e fa sì che infliggano &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt; aggiuntivo pari al 75% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1106532" Value="Carica di energia il caricatore, ripristina tutti i proiettili e fa sì che infliggano &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt; aggiuntivo pari al 100% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1106542" Value="Carica di energia il caricatore, ripristina tutti i proiettili e fa sì che infliggano &lt;color=#f7e301&gt;danno da fulmine&lt;/color&gt; aggiuntivo pari al 120% dell'attacco dei proiettili. Ogni proiettile consumato aumenta questo danno del 3%." />
+
+    <String Key="ExtraEffect.EsayDescription.1106611" Value="&lt;color=#a024ff&gt;Danno da abilità di combattimento&lt;/color&gt; +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106621" Value="&lt;color=#a024ff&gt;Danno da abilità di combattimento&lt;/color&gt; +60%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106631" Value="&lt;color=#a024ff&gt;Danno da abilità di combattimento&lt;/color&gt; +90%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106641" Value="&lt;color=#a024ff&gt;Danno da abilità di combattimento&lt;/color&gt; +150%\n·Il tempo di recupero di &lt;color=#f44f06&gt;[Ferro forgiato]&lt;/color&gt; si riduce di 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1106612" Value="Rende incandescenti i proiettili, aumentando il danno inflitto del 30% più il bonus al &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;. L'effetto termina dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1106622" Value="Rende incandescenti i proiettili, aumentando il danno inflitto del 45% più il bonus al &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;. L'effetto termina dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1106632" Value="Rende incandescenti i proiettili, aumentando il danno inflitto del 60% più il bonus al &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;. L'effetto termina dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1106642" Value="Rende incandescenti i proiettili, aumentando il danno inflitto del 100% più il doppio del bonus al &lt;color=#a024ff&gt;danno da abilità di combattimento&lt;/color&gt;. L'effetto termina dopo la ricarica." />
+
+    <String Key="ExtraEffect.EsayDescription.1106711" Value="Quando &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt; infligge danni, ha il 15% di probabilità di attivare un'altra trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1106721" Value="Quando &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt; infligge danni, ha il 30% di probabilità di attivare un'altra trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1106731" Value="Quando &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt; infligge danni, ha il 60% di probabilità di attivare un'altra trasmutazione." />
+
+    <String Key="ExtraEffect.EsayDescription.1106741" Value="Quando &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt; infligge danni, attiva sempre altre due trasmutazioni." />
+
+    <String Key="ExtraEffect.EsayDescription.1106712" Value="Brucia tutti i nemici affetti da trasmutazione, infliggendo 150 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni diverso stato di trasmutazione può attivarsi una volta." />
+
+    <String Key="ExtraEffect.EsayDescription.1106722" Value="Brucia tutti i nemici affetti da trasmutazione, infliggendo 180 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni diverso stato di trasmutazione può attivarsi una volta." />
+
+    <String Key="ExtraEffect.EsayDescription.1106732" Value="Brucia tutti i nemici affetti da trasmutazione, infliggendo 210 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni diverso stato di trasmutazione può attivarsi una volta." />
+
+    <String Key="ExtraEffect.EsayDescription.1106742" Value="Brucia tutti i nemici affetti da trasmutazione, infliggendo 270 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e con una probabilità del 50% di attivare &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt;. Ogni diverso stato di trasmutazione può attivarsi una volta." />
+
+    <String Key="ExtraEffect.EsayDescription.1106811" Value="&lt;color=#d6b85b&gt;[Primo colpo]&lt;/color&gt;: danno +30%\n·&lt;color=#d6b85b&gt;[Ultimo colpo]&lt;/color&gt;: danno +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106821" Value="&lt;color=#d6b85b&gt;[Primo colpo]&lt;/color&gt;: danno +60%\n·&lt;color=#d6b85b&gt;[Ultimo colpo]&lt;/color&gt;: danno +60%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106831" Value="&lt;color=#d6b85b&gt;[Primo colpo]&lt;/color&gt;: danno +90%\n·&lt;color=#d6b85b&gt;[Ultimo colpo]&lt;/color&gt;: danno +90%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106841" Value="&lt;color=#d6b85b&gt;[Primo colpo]&lt;/color&gt;: danno +150%\n·&lt;color=#d6b85b&gt;[Ultimo colpo]&lt;/color&gt;: danno +150%\n·Velocità di ricarica +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1106812" Value="Scaglia 3 &lt;color=#f44f06&gt;Frecce ripetute&lt;/color&gt; consecutive, infliggendo 200 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;; è considerato un attacco base.\n·Il danno della &lt;color=#f44f06&gt;Freccia a raffica&lt;/color&gt; aumenta con il numero di frecce scagliate." />
+
+    <String Key="ExtraEffect.EsayDescription.1106822" Value="Scaglia 3 &lt;color=#f44f06&gt;Frecce ripetute&lt;/color&gt; consecutive, infliggendo 240 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;; è considerato un attacco base.\n·Il danno della &lt;color=#f44f06&gt;Freccia a raffica&lt;/color&gt; aumenta con il numero di frecce scagliate." />
+
+    <String Key="ExtraEffect.EsayDescription.1106832" Value="Scaglia 3 &lt;color=#f44f06&gt;Frecce ripetute&lt;/color&gt; consecutive, infliggendo 280 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;; è considerato un attacco base.\n·Il danno della &lt;color=#f44f06&gt;Freccia a raffica&lt;/color&gt; aumenta con il numero di frecce scagliate." />
+
+    <String Key="ExtraEffect.EsayDescription.1106842" Value="Scaglia 5 &lt;color=#f44f06&gt;Frecce ripetute&lt;/color&gt; consecutive, infliggendo 360 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;; è considerato un attacco base.\n·Il danno della &lt;color=#f44f06&gt;Freccia a raffica&lt;/color&gt; aumenta con il numero di frecce scagliate." />
+
+    <String Key="ExtraEffect.EsayDescription.1106911" Value="&lt;color=#d6b85b&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;:&lt;/color&gt; Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; +1%. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106921" Value="&lt;color=#d6b85b&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;:&lt;/color&gt; Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; +1,5%. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106931" Value="&lt;color=#d6b85b&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;:&lt;/color&gt; Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; +2%. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106941" Value="&lt;color=#d6b85b&gt;Quando perdi &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;:&lt;/color&gt; Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, &lt;color=#11f7ef&gt;danno da gelo&lt;/color&gt; +2,5%. L'effetto viene rimosso al termine del combattimento.\n·&lt;color=#d6b85b&gt;Al termine del combattimento&lt;/color&gt;: Conferisce il 50% dell'&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; persa durante questa fase." />
+
+    <String Key="ExtraEffect.EsayDescription.1106912" Value="Evoca &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; che attaccano i 3 nemici più vicini, infliggendo danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari a 50 più l'&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; attuale. Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, il danno delle &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; aumenta di 2. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106922" Value="Evoca &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; che attaccano i 3 nemici più vicini, infliggendo danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari a 60 più l'&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; attuale. Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, il danno delle &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; aumenta di 2. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106932" Value="Evoca &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; che attaccano i 3 nemici più vicini, infliggendo danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari a 80 più l'&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; attuale. Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, il danno delle &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; aumenta di 2. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1106942" Value="Evoca &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; che attaccano i 3 nemici più vicini, infliggendo danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari a 100 più il doppio dell'&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; attuale. Per ogni accumulo di &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt; perso, il danno delle &lt;color=#11f7ef&gt;Schegge di ghiaccio&lt;/color&gt; aumenta dell'1%. L'effetto viene rimosso al termine del combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1107011" Value="Danno da trasmutazione +30%" />
+
+    <String Key="ExtraEffect.EsayDescription.1107021" Value="Danno da trasmutazione +60%" />
+
+    <String Key="ExtraEffect.EsayDescription.1107031" Value="Danno da trasmutazione +90%" />
+
+    <String Key="ExtraEffect.EsayDescription.1107041" Value="Danno da trasmutazione +150%\n·&lt;color=#d6b85b&gt;Quando si attiva la trasmutazione:&lt;/color&gt; Aumenta del 10% il danno dell'elemento corrispondente per 5 secondi, fino al 100%." />
+
+    <String Key="ExtraEffect.EsayDescription.1107012" Value="Benedice te e le tue evocazioni con la benedizione del Re delle nevi. Dopo 2 secondi, sprigiona energia e infligge &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; ai nemici in un'ampia area." />
+
+    <String Key="ExtraEffect.EsayDescription.1107022" Value="Benedice te e le tue evocazioni con la benedizione del Re delle nevi. Dopo 2 secondi, sprigiona energia e infligge &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; ai nemici in un'ampia area." />
+
+    <String Key="ExtraEffect.EsayDescription.1107032" Value="Benedice tutte le unità alleate con la benedizione del Re delle nevi. Dopo 2 secondi, sprigiona energia e infligge &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; ai nemici in un'ampia area." />
+
+    <String Key="ExtraEffect.EsayDescription.1107042" Value="Benedice tutte le unità alleate con la benedizione del Re delle nevi. Dopo 2 secondi, sprigiona energia e infligge &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; ai nemici in un'ampia area. Danno di &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; +150%" />
+
+    <String Key="ExtraEffect.EsayDescription.1107111" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: lascia sul posto una &lt;color=#e92f2f&gt;Pietra stellare&lt;/color&gt;. Esplode al contatto con un nemico o dopo 5 secondi, infliggendo 40 di &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; ai nemici vicini." />
+
+    <String Key="ExtraEffect.EsayDescription.1107121" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: lascia sul posto una &lt;color=#e92f2f&gt;Pietra stellare&lt;/color&gt;. Esplode al contatto con un nemico o dopo 5 secondi, infliggendo 80 di &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; ai nemici vicini." />
+
+    <String Key="ExtraEffect.EsayDescription.1107131" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: lascia sul posto una &lt;color=#e92f2f&gt;Pietra stellare&lt;/color&gt;. Esplode al contatto con un nemico o dopo 5 secondi, infliggendo 120 di &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; ai nemici vicini." />
+
+    <String Key="ExtraEffect.EsayDescription.1107141" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: lascia sul posto una &lt;color=#e92f2f&gt;Pietra stellare&lt;/color&gt;. Esplode al contatto con un nemico o dopo 5 secondi, infliggendo 200 di &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; ai nemici vicini e aumentando del 15% i danni che subiscono per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1107112" Value="Scaglia una &lt;color=#e92f2f&gt;Meteora&lt;/color&gt;. Quando colpisce un nemico o percorre una certa distanza, collassa in un &lt;color=#e92f2f&gt;Buco nero&lt;/color&gt;, attirando con forza i nemici vicini verso il centro e infliggendo 150 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; al secondo per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1107122" Value="Scaglia una &lt;color=#e92f2f&gt;Meteora&lt;/color&gt;. Quando colpisce un nemico o percorre una certa distanza, collassa in un &lt;color=#e92f2f&gt;Buco nero&lt;/color&gt;, attirando con forza i nemici vicini verso il centro e infliggendo 180 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; al secondo per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1107132" Value="Scaglia una &lt;color=#e92f2f&gt;Meteora&lt;/color&gt;. Quando colpisce un nemico o percorre una certa distanza, collassa in un &lt;color=#e92f2f&gt;Buco nero&lt;/color&gt;, attirando con forza i nemici vicini verso il centro e infliggendo 210 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; al secondo per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1107142" Value="Scaglia una &lt;color=#e92f2f&gt;Meteora&lt;/color&gt;. Quando colpisce un nemico o percorre una certa distanza, collassa in un &lt;color=#e92f2f&gt;Buco nero&lt;/color&gt;, attirando con forza i nemici vicini verso il centro, infliggendo 240 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; al secondo e applicando &lt;color=#e92f2f&gt;&lt;link=&quot;9011&quot;&gt;[Emorragia]&lt;/link&gt;&lt;/color&gt; per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1107211" Value="Dopo aver ucciso 25 nemici, passa al grado &lt;color=#05B2EA&gt;raro&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107221" Value="Dopo aver ucciso 50 nemici, passa al grado &lt;color=#bd30e7&gt;epico&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107231" Value="Dopo aver ucciso 100 nemici, passa al grado &lt;color=#D77D3A&gt;leggendario&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107241" Value="Per ogni nemico ucciso mentre trasporti &lt;color=#e92f2f&gt;Leggendario&lt;/color&gt;, &lt;color=#e92f2f&gt;danno fisico&lt;/color&gt; +1% permanente." />
+
+    <String Key="ExtraEffect.EsayDescription.1107212" Value="Spara un &lt;color=#e92f2f&gt;Piccolo proiettile&lt;/color&gt; contro un nemico, infliggendo 500 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Questa abilità è considerata un tiro normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1107222" Value="Spara un &lt;color=#e92f2f&gt;Piccolo proiettile&lt;/color&gt; contro un nemico, infliggendo 600 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Questa abilità è considerata un tiro normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1107232" Value="Spara un &lt;color=#e92f2f&gt;Piccolo proiettile&lt;/color&gt; contro un nemico, infliggendo 700 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Questa abilità è considerata un tiro normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1107242" Value="Spara un &lt;color=#e92f2f&gt;Piccolo proiettile&lt;/color&gt; contro un nemico, infliggendo 888 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Se uccide un nemico, il &lt;color=#e92f2f&gt;Piccolo proiettile&lt;/color&gt; insegue automaticamente il nemico più vicino. Questa abilità è considerata un tiro normale." />
+
+    <String Key="ExtraEffect.EsayDescription.1107311" Value="&lt;color=#d6b85b&gt;Colpo a carica completa&lt;/color&gt;: proiettili +2 e riduce di 1 secondo il tempo di recupero dell'abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1107321" Value="&lt;color=#d6b85b&gt;Colpo a carica completa&lt;/color&gt;: proiettili +3 e riduce di 1 secondo il tempo di recupero dell'abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1107331" Value="&lt;color=#d6b85b&gt;Colpo a carica completa&lt;/color&gt;: proiettili +4 e riduce di 1 secondo il tempo di recupero dell'abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1107341" Value="&lt;color=#d6b85b&gt;Colpo a carica completa&lt;/color&gt;: proiettili +4, danno dei proiettili aggiuntivi +100% e riduce di 1 secondo il tempo di recupero dell'abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.1107312" Value="Spara un &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; in tutte le direzioni attorno a te, infliggendo 200 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni volta che un effetto passivo riduce il tempo di recupero, il &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; viene potenziato." />
+
+    <String Key="ExtraEffect.EsayDescription.1107322" Value="Spara un &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; in tutte le direzioni attorno a te, infliggendo 240 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni volta che un effetto passivo riduce il tempo di recupero, il &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; viene potenziato." />
+
+    <String Key="ExtraEffect.EsayDescription.1107332" Value="Spara un &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; in tutte le direzioni attorno a te, infliggendo 280 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni volta che un effetto passivo riduce il tempo di recupero, il &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; viene potenziato." />
+
+    <String Key="ExtraEffect.EsayDescription.1107342" Value="Spara un &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; in tutte le direzioni attorno a te, infliggendo 360 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;. Ogni volta che un effetto passivo riduce il tempo di recupero, il &lt;color=#e92f2f&gt;Cannone ad aria&lt;/color&gt; viene potenziato ulteriormente." />
+
+    <String Key="ExtraEffect.EsayDescription.1107411" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 70% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere 1 &lt;color=#3dda4f&gt;Foglia spirituale&lt;/color&gt;. Raggiunte 7 Foglie spirituali, lancia immediatamente l'&lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;, quindi tutte le foglie svaniscono." />
+
+    <String Key="ExtraEffect.EsayDescription.1107421" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 75% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere 1 &lt;color=#3dda4f&gt;Foglia spirituale&lt;/color&gt;. Raggiunte 7 Foglie spirituali, lancia immediatamente l'&lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;, quindi tutte le foglie svaniscono." />
+
+    <String Key="ExtraEffect.EsayDescription.1107431" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 80% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere 1 &lt;color=#3dda4f&gt;Foglia spirituale&lt;/color&gt;. Raggiunte 7 Foglie spirituali, lancia immediatamente l'&lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;, quindi tutte le foglie svaniscono." />
+
+    <String Key="ExtraEffect.EsayDescription.1107441" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 80% di &lt;color=#99b7bb&gt;&lt;link=&quot;9035&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; di ottenere 1 &lt;color=#3dda4f&gt;Foglia spirituale&lt;/color&gt;. Raggiunte 7 Foglie spirituali, lancia immediatamente due volte l'&lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;, quindi tutte le foglie svaniscono." />
+
+    <String Key="ExtraEffect.EsayDescription.1107412" Value="Scaglia una &lt;color=#3dda4f&gt;Spada spirituale gigante&lt;/color&gt; che perfora i nemici, infliggendo 300 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107422" Value="Scaglia una &lt;color=#3dda4f&gt;Spada spirituale gigante&lt;/color&gt; che perfora i nemici, infliggendo 360 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107432" Value="Scaglia una &lt;color=#3dda4f&gt;Spada spirituale gigante&lt;/color&gt; che perfora i nemici, infliggendo 420 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107442" Value="Scaglia una &lt;color=#3dda4f&gt;Spada spirituale gigante&lt;/color&gt; che perfora i nemici, infliggendo 540 di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;, e ha il 25% di probabilità di attivare &lt;color=#3dda4f&gt;Squarciacielo&lt;/color&gt;, infliggendo rispettivamente 540 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt;, &lt;color=#11f7ef&gt;gelo&lt;/color&gt; e &lt;color=#f7e301&gt;fulmine&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; a tutti i nemici." />
+
+    <String Key="ExtraEffect.EsayDescription.1107541" Value="Quando si attiva &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;: infligge inoltre il 500% di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; con &lt;color=#11f7ef&gt;Perforazione glaciale&lt;/color&gt;.\n·Lancia &lt;color=#11f7ef&gt;Perforazione glaciale&lt;/color&gt; una volta al secondo contro i nemici affetti da &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107542" Value="Sprigiona lo &lt;color=#11f7ef&gt;Spuntone di ghiaccio distruttivo&lt;/color&gt;, infliggendo 1800 di danno da &lt;color=#11f7ef&gt;gelo&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e applicando permanentemente &lt;color=#11f7ef&gt;&lt;link=&quot;9012&quot;&gt;[Congelamento]&lt;/link&gt;&lt;/color&gt; ai nemici." />
+
+    <String Key="ExtraEffect.EsayDescription.1107641" Value="Quando si attiva &lt;color=#3dda4f&gt;&lt;link=&quot;9014&quot;&gt;[Corrosione]&lt;/link&gt;&lt;/color&gt;: infetta permanentemente i nemici con &lt;color=#3dda4f&gt;[Peste nera]&lt;/color&gt;, infliggendo il 50% di danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; al secondo. Si accumula senza limiti.\n·Quando muoiono i nemici infetti da &lt;color=#3dda4f&gt;[Peste nera]&lt;/color&gt;, si attiva l'&lt;color=#3dda4f&gt;Esplosione della peste nera&lt;/color&gt;, che infligge danno da &lt;color=#3dda4f&gt;acido&lt;/color&gt; ad area da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari al 500% × il numero di accumuli di &lt;color=#3dda4f&gt;[Peste nera]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107642" Value="Tutti i nemici infetti da &lt;color=#3dda4f&gt;[Peste nera]&lt;/color&gt; attivano immediatamente una volta l'&lt;color=#3dda4f&gt;Esplosione della peste nera&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107741" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; consuma 1 proiettile aggiuntivo, aumentando del 300% il danno di questo colpo.\n·&lt;color=#d6b85b&gt;Dopo aver consumato 10 proiettili in totale:&lt;/color&gt; sprigiona le &lt;color=#e92f2f&gt;Fauci voraci&lt;/color&gt;, infliggendo danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; pari al 3000% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1107742" Value="Evoca la &lt;color=#e92f2f&gt;Fenditura della gola&lt;/color&gt;, infliggendo 5400 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1107841" Value="&lt;color=#f44f06&gt;Danno da fuoco&lt;/color&gt; +100%\n·&lt;color=#d6b85b&gt;Durante il movimento:&lt;/color&gt; lascia una &lt;color=#f44f06&gt;Scia di loto cremisi&lt;/color&gt; per 4 secondi, infliggendo ogni secondo il 300% di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici al suo interno." />
+
+    <String Key="ExtraEffect.EsayDescription.1107842" Value="Infligge immediatamente 1500 di danno da &lt;color=#f44f06&gt;fuoco&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; ai nemici nella &lt;color=#f44f06&gt;Scia di loto cremisi&lt;/color&gt; e applica &lt;color=#f44f06&gt;&lt;link=&quot;9015&quot;&gt;[Combustione]&lt;/link&gt;&lt;/color&gt;. Per ogni nemico colpito, riduce di 1 secondo il tempo di recupero dell'abilità." />
+
+    <String Key="ExtraEffect.EsayDescription.1107941" Value="&lt;color=#d6b85b&gt;Schivata&lt;/color&gt;: completa istantaneamente la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;.\n·&lt;color=#d6b85b&gt;Ricarica con caricatore pieno&lt;/color&gt;: il prossimo colpo spara un proiettile aggiuntivo e ne aumenta il danno del 100%, fino a 2 accumuli." />
+
+    <String Key="ExtraEffect.EsayDescription.1107942" Value="Completa immediatamente due volte la &lt;color=#d6b85b&gt;ricarica&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.1108111" Value="&lt;color=#d6b85b&gt;All'uso dell'abilità suprema:&lt;/color&gt; Attacco dei proiettili +200% per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1108121" Value="&lt;color=#d6b85b&gt;All'uso dell'abilità suprema:&lt;/color&gt; Attacco dei proiettili +300% per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1108131" Value="&lt;color=#d6b85b&gt;All'uso dell'abilità suprema:&lt;/color&gt; Attacco dei proiettili +400% per 5 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.1108141" Value="&lt;color=#d6b85b&gt;All'uso dell'abilità suprema:&lt;/color&gt; Attacco dei proiettili +500% per 5 secondi.\n·&lt;color=#d6b85b&gt;All'uso dell'abilità suprema:&lt;/color&gt; Azzera istantaneamente il tempo di recupero dell'abilità di combattimento. La prossima abilità di combattimento non entra in recupero." />
+
+    <String Key="ExtraEffect.EsayDescription.1108112" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a punta cava&lt;/color&gt;, infliggendo 300 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e ripristinando il 10% della barra dell'abilità suprema." />
+
+    <String Key="ExtraEffect.EsayDescription.1108122" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a punta cava&lt;/color&gt;, infliggendo 360 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e ripristinando il 10% della barra dell'abilità suprema." />
+
+    <String Key="ExtraEffect.EsayDescription.1108132" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a punta cava&lt;/color&gt;, infliggendo 420 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e ripristinando il 10% della barra dell'abilità suprema." />
+
+    <String Key="ExtraEffect.EsayDescription.1108142" Value="Spara un &lt;color=#e92f2f&gt;Proiettile a punta cava&lt;/color&gt;, infliggendo 540 di danno &lt;color=#e92f2f&gt;fisico&lt;/color&gt; da &lt;color=#a024ff&gt;abilità di combattimento&lt;/color&gt; e ripristinando il 10% della barra dell'abilità suprema; è considerato anche attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1501001" Value="Velocità di movimento +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501002" Value="Probabilità di critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501003" Value="Danno critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501004" Value="&lt;link=&quot;9034&quot;&gt;Punizione&lt;/link&gt;: probabilità +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501005" Value="Danno finale +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501006" Value="Capacità del caricatore +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501007" Value="Velocità di ricarica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501008" Value="Tempo di recupero dell'abilità di combattimento -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501009" Value="Cadenza di fuoco +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501010" Value="Velocità di carica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501011" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501012" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501013" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501014" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501015" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501016" Value="Dispersione dell'arma -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501017" Value="Accumulo dell'abilità suprema +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501018" Value="I proiettili infliggono il {0}% di danno fisico" />
+
+    <String Key="ExtraEffect.EsayDescription.1501019" Value="I proiettili infliggono il {0}% di danno da gelo" />
+
+    <String Key="ExtraEffect.EsayDescription.1501020" Value="I proiettili infliggono il {0}% di danno da fulmine" />
+
+    <String Key="ExtraEffect.EsayDescription.1501021" Value="I proiettili infliggono il {0}% di danno da acido" />
+
+    <String Key="ExtraEffect.EsayDescription.1501022" Value="I proiettili infliggono il {0}% di danno da fuoco" />
+
+    <String Key="ExtraEffect.EsayDescription.1501023" Value="&lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;: accumulo +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501024" Value="Danno ai nemici élite +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1501025" Value="Rimbalzi +1" />
+
+    <String Key="ExtraEffect.EsayDescription.1501026" Value="Perforazione +1" />
+
+    <String Key="ExtraEffect.EsayDescription.1501027" Value="Proiettili +1" />
+
+    <String Key="ExtraEffect.EsayDescription.1501028" Value="Primo colpo: {0}% di probabilità di attivare [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501029" Value="Primo colpo: {0}% di probabilità di attivare [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501030" Value="Primo colpo: {0}% di probabilità di attivare [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501031" Value="Primo colpo: {0}% di probabilità di attivare [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1501032" Value="Primo colpo: {0}% di probabilità di attivare [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502001" Value="Velocità di movimento +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502002" Value="Probabilità di critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502003" Value="Danno critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502004" Value="&lt;link=&quot;9034&quot;&gt;Punizione&lt;/link&gt;: probabilità +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502005" Value="Danno finale +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502006" Value="Capacità del caricatore +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502007" Value="Velocità di ricarica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502008" Value="Tempo di recupero dell'abilità di combattimento -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502009" Value="Cadenza di fuoco +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502010" Value="Velocità di carica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502011" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502012" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502013" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502014" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502015" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502016" Value="Dispersione dell'arma -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502017" Value="Accumulo dell'abilità suprema +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502018" Value="I proiettili infliggono il {0}% di danno fisico" />
+
+    <String Key="ExtraEffect.EsayDescription.1502019" Value="I proiettili infliggono il {0}% di danno da gelo" />
+
+    <String Key="ExtraEffect.EsayDescription.1502020" Value="I proiettili infliggono il {0}% di danno da fulmine" />
+
+    <String Key="ExtraEffect.EsayDescription.1502021" Value="I proiettili infliggono il {0}% di danno da acido" />
+
+    <String Key="ExtraEffect.EsayDescription.1502022" Value="I proiettili infliggono il {0}% di danno da fuoco" />
+
+    <String Key="ExtraEffect.EsayDescription.1502023" Value="&lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;: accumulo +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502024" Value="Danno ai nemici élite +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1502025" Value="Rimbalzi +1" />
+
+    <String Key="ExtraEffect.EsayDescription.1502026" Value="Perforazione +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1502027" Value="Proiettili +1" />
+
+    <String Key="ExtraEffect.EsayDescription.1502028" Value="Primo colpo: {0}% di probabilità di attivare [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502029" Value="Primo colpo: {0}% di probabilità di attivare [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502030" Value="Primo colpo: {0}% di probabilità di attivare [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502031" Value="Primo colpo: {0}% di probabilità di attivare [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1502032" Value="Primo colpo: {0}% di probabilità di attivare [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503001" Value="Velocità di movimento +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503002" Value="Probabilità di critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503003" Value="Danno critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503004" Value="&lt;link=&quot;9034&quot;&gt;Punizione&lt;/link&gt;: probabilità +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503005" Value="Danno finale +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503006" Value="Capacità del caricatore +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503007" Value="Velocità di ricarica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503008" Value="Tempo di recupero dell'abilità di combattimento -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503009" Value="Cadenza di fuoco +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503010" Value="Velocità di carica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503011" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503012" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503013" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503014" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503015" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503016" Value="Dispersione dell'arma -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503017" Value="Accumulo dell'abilità suprema +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503018" Value="I proiettili infliggono il {0}% di danno fisico" />
+
+    <String Key="ExtraEffect.EsayDescription.1503019" Value="I proiettili infliggono il {0}% di danno da gelo" />
+
+    <String Key="ExtraEffect.EsayDescription.1503020" Value="I proiettili infliggono il {0}% di danno da fulmine" />
+
+    <String Key="ExtraEffect.EsayDescription.1503021" Value="I proiettili infliggono il {0}% di danno da acido" />
+
+    <String Key="ExtraEffect.EsayDescription.1503022" Value="I proiettili infliggono il {0}% di danno da fuoco" />
+
+    <String Key="ExtraEffect.EsayDescription.1503023" Value="&lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;: accumulo +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503024" Value="Danno ai nemici élite +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1503025" Value="Rimbalzi +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1503026" Value="Perforazione +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1503027" Value="Proiettili +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1503028" Value="Primo colpo: {0}% di probabilità di attivare [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503029" Value="Primo colpo: {0}% di probabilità di attivare [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503030" Value="Primo colpo: {0}% di probabilità di attivare [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503031" Value="Primo colpo: {0}% di probabilità di attivare [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1503032" Value="Primo colpo: {0}% di probabilità di attivare [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504001" Value="Velocità di movimento +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504002" Value="Probabilità di critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504003" Value="Danno critico +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504004" Value="&lt;link=&quot;9034&quot;&gt;Punizione&lt;/link&gt;: probabilità +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504005" Value="Danno finale +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504006" Value="Capacità del caricatore +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504007" Value="Velocità di ricarica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504008" Value="Tempo di recupero dell'abilità di combattimento -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504009" Value="Cadenza di fuoco +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504010" Value="Velocità di carica +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504011" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504012" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504013" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504014" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504015" Value="I proiettili hanno il {0}% di probabilità di attivare direttamente [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504016" Value="Dispersione dell'arma -{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504017" Value="Accumulo dell'abilità suprema +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504018" Value="I proiettili infliggono il {0}% di danno fisico" />
+
+    <String Key="ExtraEffect.EsayDescription.1504019" Value="I proiettili infliggono il {0}% di danno da gelo" />
+
+    <String Key="ExtraEffect.EsayDescription.1504020" Value="I proiettili infliggono il {0}% di danno da fulmine" />
+
+    <String Key="ExtraEffect.EsayDescription.1504021" Value="I proiettili infliggono il {0}% di danno da acido" />
+
+    <String Key="ExtraEffect.EsayDescription.1504022" Value="I proiettili infliggono il {0}% di danno da fuoco" />
+
+    <String Key="ExtraEffect.EsayDescription.1504023" Value="&lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;: accumulo +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504024" Value="Danno ai nemici élite +{0}%" />
+
+    <String Key="ExtraEffect.EsayDescription.1504025" Value="Rimbalzi +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1504026" Value="Perforazione +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1504027" Value="Proiettili +{0}" />
+
+    <String Key="ExtraEffect.EsayDescription.1504028" Value="Primo colpo: {0}% di probabilità di attivare [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504029" Value="Primo colpo: {0}% di probabilità di attivare [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504030" Value="Primo colpo: {0}% di probabilità di attivare [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504031" Value="Primo colpo: {0}% di probabilità di attivare [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1504032" Value="Primo colpo: {0}% di probabilità di attivare [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505031" Value="20% di probabilità di sparare senza consumare un proiettile." />
+
+    <String Key="ExtraEffect.EsayDescription.1505041" Value="Danno +50%, dispersione dell'arma +50%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505071" Value="Cadenza di fuoco e velocità di ricarica +20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1505081" Value="Danno +20%. Aumenta notevolmente l'impatto dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1505082" Value="-" />
+
+    <String Key="ExtraEffect.EsayDescription.1505091" Value="Proiettili +2. Danno dei proiettili aggiuntivi +20%." />
+
+    <String Key="ExtraEffect.EsayDescription.1505092" Value="-" />
+
+    <String Key="ExtraEffect.EsayDescription.1505111" Value="Perfora tutti i nemici." />
+
+    <String Key="ExtraEffect.EsayDescription.1505131" Value="Rimbalzi +2. Può rimbalzare su di te." />
+
+    <String Key="ExtraEffect.EsayDescription.1505161" Value="Danno finale +100%, danni subiti +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505171" Value="I proiettili infliggono un ulteriore 20% di danno puro." />
+
+    <String Key="ExtraEffect.EsayDescription.1505191" Value="I proiettili hanno il 5% di probabilità di attivare direttamente [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505201" Value="I proiettili hanno il 5% di probabilità di attivare direttamente [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505211" Value="I proiettili hanno il 5% di probabilità di attivare direttamente [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505221" Value="I proiettili hanno il 5% di probabilità di attivare direttamente [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505231" Value="I proiettili hanno il 5% di probabilità di attivare direttamente [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505241" Value="Primo colpo: 15% di probabilità di attivare [Emorragia]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505251" Value="Primo colpo: 15% di probabilità di attivare [Congelamento]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505261" Value="Primo colpo: 15% di probabilità di attivare [Interferenza]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505271" Value="Primo colpo: 15% di probabilità di attivare [Corrosione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505281" Value="Primo colpo: 15% di probabilità di attivare [Combustione]." />
+
+    <String Key="ExtraEffect.EsayDescription.1505511" Value="Mentre spari: 30% di probabilità di attivare Colpo geminato." />
+
+    <String Key="ExtraEffect.EsayDescription.1505521" Value="All'uso dell'abilità suprema: l'eroe ti presta la sua fortuna." />
+
+    <String Key="ExtraEffect.EsayDescription.1505531" Value="Tutte le velocità aumentano del 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.1505541" Value="Ogni reliquia leggendaria aumenta del 20% il danno finale." />
+
+    <String Key="ExtraEffect.EsayDescription.1505551" Value="La sorella minore di Amber viene a giocare con te." />
+
+    <String Key="ExtraEffect.EsayDescription.1505561" Value="I proiettili aggiungono dardi da balestra che infliggono il 150% dell'attacco dei proiettili." />
+
+    <String Key="ExtraEffect.EsayDescription.1505571" Value="La probabilità di critico in eccesso viene convertita nel 300% di danno critico." />
+
+    <String Key="ExtraEffect.EsayDescription.1505581" Value="Appena uscita dalla produzione: DPS dell'arma +100%." />
+
+    <String Key="ExtraEffect.EsayDescription.1505591" Value="Gli effetti degli affissi comuni raddoppiano." />
+
+    <String Key="ExtraEffect.EsayDescription.1505601" Value="Danno da trasmutazione +300%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505611" Value="Danno da abilità di combattimento +300%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505621" Value="Rat-a-tat-tat... Caos totale!!!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505631" Value="Pistola demoniaca vampirica" />
+
+    <String Key="ExtraEffect.EsayDescription.1505641" Value="Potenza di fuoco illimitata" />
+
+    <String Key="ExtraEffect.EsayDescription.1505651" Value="Danno da fuoco +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505661" Value="Danno da gelo +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505671" Value="Danno da acido +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505681" Value="Danno da fulmine +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505691" Value="Danno fisico +100%" />
+
+    <String Key="ExtraEffect.EsayDescription.1505701" Value="Sole dell'ira" />
+
+    <String Key="ExtraEffect.EsayDescription.1505711" Value="Fiume gelido" />
+
+    <String Key="ExtraEffect.EsayDescription.1505721" Value="Nova velenosa" />
+
+    <String Key="ExtraEffect.EsayDescription.1505731" Value="Stella della distruzione" />
+
+    <String Key="ExtraEffect.EsayDescription.1505741" Value="Lancia spezzadraghi" />
+
+    <String Key="ExtraEffect.EsayDescription.1505751" Value="Raggio mortale del caos" />
+
+    <String Key="ExtraEffect.EsayDescription.1505761" Value="[Frantumazione]: la prossima fase condurrà al Reame segreto!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505762" Value="[Frantumazione]: la prossima fase condurrà al Reame segreto!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505763" Value="[Frantumazione]: la prossima fase condurrà al Reame segreto!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505771" Value="Il denaro parla!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505781" Value="Guerriero del limite" />
+
+    <String Key="ExtraEffect.EsayDescription.1505791" Value="Cannone di vetro" />
+
+    <String Key="ExtraEffect.EsayDescription.1505801" Value="L'effetto [Partenza] si attiva 1 volta aggiuntiva." />
+
+    <String Key="ExtraEffect.EsayDescription.1505811" Value="L'effetto [Destinazione] si attiva 1 volta aggiuntiva." />
+
+    <String Key="ExtraEffect.EsayDescription.1505821" Value="L'effetto [Frantumazione] si attiva 1 volta aggiuntiva." />
+
+    <String Key="ExtraEffect.EsayDescription.1505831" Value="Ira del programmatore!" />
+
+    <String Key="ExtraEffect.EsayDescription.1505841" Value="Affisso arma rosso 34" />
+
+    <String Key="ExtraEffect.EsayDescription.1505851" Value="Affisso arma rosso 35" />
+
+    <String Key="ExtraEffect.EsayDescription.1505861" Value="Affisso arma rosso 36" />
+
+    <String Key="ExtraEffect.EsayDescription.1505871" Value="Affisso arma rosso 37" />
+
+    <String Key="ExtraEffect.EsayDescription.1505881" Value="Affisso arma rosso 38" />
+
+    <String Key="ExtraEffect.EsayDescription.1505891" Value="Affisso arma rosso 39" />
+
+    <String Key="ExtraEffect.EsayDescription.1505901" Value="Affisso arma rosso 40" />
+
+    <String Key="ExtraEffect.EsayDescription.1500001" Value="Questa è un'arma iniziale." />
+
+    <String Key="ExtraEffect.EsayDescription.90101" Value="Danno finale +5%." />
+
+    <String Key="ExtraEffect.EsayDescription.90102" Value="Salute base +5%." />
+
+    <String Key="ExtraEffect.EsayDescription.90201" Value="Puoi acquistare gratuitamente 1 pozione in ogni negozio." />
+
+    <String Key="ExtraEffect.EsayDescription.90202" Value="Quando apri un forziere per la prima volta, ottieni 15 monete." />
+
+    <String Key="ExtraEffect.EsayDescription.90203" Value="Quando entri in un negozio, recuperi il 25% della salute perduta." />
+
+    <String Key="ExtraEffect.EsayDescription.90301" Value="Danno critico +20%." />
+
+    <String Key="ExtraEffect.EsayDescription.90302" Value="Probabilità di critico +5%, probabilità di &lt;link=&quot;9034&quot;&gt;punizione&lt;/link&gt; +5%." />
+
+    <String Key="ExtraEffect.EsayDescription.90303" Value="Velocità di movimento +8%." />
+
+    <String Key="ExtraEffect.EsayDescription.90304" Value="Riduce del 5% tutti i danni subiti." />
+
+    <String Key="ExtraEffect.EsayDescription.90401" Value="Accumulo della barra dell'abilità suprema +15%." />
+
+    <String Key="ExtraEffect.EsayDescription.90402" Value="+1 spazio per reliquie nei negozi." />
+
+    <String Key="ExtraEffect.EsayDescription.90403" Value="Conferisce 10 accumuli di &lt;color=#d6b85b&gt;[Armatura]&lt;/color&gt; quando entri in un negozio." />
+
+    <String Key="ExtraEffect.EsayDescription.90501" Value="&lt;color=#d6b85b&gt;All'uso della suprema:&lt;/color&gt; aumenta del 25% la probabilità di critico per 8 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.90502" Value="Danno da abilità di combattimento +15%." />
+
+    <String Key="ExtraEffect.EsayDescription.90503" Value="Attacco dei proiettili +15%." />
+
+    <String Key="ExtraEffect.EsayDescription.90504" Value="Quando sconfiggi un boss, hai il 10% di probabilità che venga rilasciata una reliquia non identificata aggiuntiva." />
+
+    <String Key="ExtraEffect.EsayDescription.90505" Value="Se non subisci danni per 5 secondi, velocità di movimento +15%." />
+
+    <String Key="ExtraEffect.EsayDescription.90506" Value="[Riequipaggiamento] Conferisce 5 accumuli aggiuntivi di &lt;color=#d6b85b&gt;[Armatura]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.90507" Value="Prima di subire danni: se la salute è inferiore al 50%, crea una bolla protettiva che dura 3 secondi. I giocatori al suo interno sono immuni a tutti i danni. Una volta per fase." />
+
+    <String Key="ExtraEffect.EsayDescription.905021" Value="Danno da abilità di combattimento +30%." />
+
+    <String Key="ExtraEffect.EsayDescription.905031" Value="Danno da tiro +30%." />
+
+    <String Key="ExtraEffect.EsayDescription.905041" Value="Quando sconfiggi un boss, hai il 20% di probabilità che venga rilasciata una reliquia non identificata aggiuntiva." />
+
+    <String Key="ExtraEffect.EsayDescription.905051" Value="Se non subisci danni per 5 secondi, velocità di movimento +30%." />
+
+    <String Key="ExtraEffect.EsayDescription.905061" Value="[Riequipaggiamento] Conferisce 10 accumuli aggiuntivi di &lt;color=#d6b85b&gt;[Armatura]&lt;/color&gt;." />
+
+    <String Key="ExtraEffect.EsayDescription.90601" Value="&lt;color=#d6b85b&gt;Quando si attiva la &lt;color=#d6b85b&gt;&lt;link=&quot;9033&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;,&lt;/color&gt; 10% di probabilità di infliggere ai nemici il 260% del danno elementale dell'arma attuale. Questo danno è influenzato dai bonus al danno da abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.90602" Value="Probabilità di trovare oggetti &lt;color=#b41cf4&gt;epici&lt;/color&gt; +10%." />
+
+    <String Key="ExtraEffect.EsayDescription.90603" Value="Conferisce l'effetto [Lotta per sopravvivere] quando la salute è inferiore al 30%: colpire i nemici con i proiettili ripristina l'1% della salute massima. Può attivarsi al massimo una volta al secondo." />
+
+    <String Key="ExtraEffect.EsayDescription.90701" Value="Tempo di recupero dell'abilità di combattimento -10%." />
+
+    <String Key="ExtraEffect.EsayDescription.90702" Value="Cadenza di fuoco e velocità di ricarica +15%." />
+
+    <String Key="ExtraEffect.EsayDescription.90703" Value="25% di probabilità di ottenere 1 arma o componente d'arma non identificato quando entri in un hub." />
+
+    <String Key="ExtraEffect.EsayDescription.90704" Value="25% di probabilità di ottenere 1 reliquia non identificata quando entri in un hub." />
+
+    <String Key="ExtraEffect.EsayDescription.90705" Value="Sconfiggere un boss ripristina il 10% della salute perduta." />
+
+    <String Key="ExtraEffect.EsayDescription.90706" Value="Durante lo stato [Lotta per sopravvivere], i danni subiti si riducono del 10%." />
+
+    <String Key="ExtraEffect.EsayDescription.907011" Value="Tempo di recupero dell'abilità di combattimento -20%." />
+
+    <String Key="ExtraEffect.EsayDescription.907021" Value="Cadenza di fuoco e velocità di ricarica +30%." />
+
+    <String Key="ExtraEffect.EsayDescription.907031" Value="Quando entri in un crocevia, hai il 50% di probabilità di ottenere 1 arma o componente d'arma non identificati." />
+
+    <String Key="ExtraEffect.EsayDescription.907041" Value="Quando entri in un crocevia, hai il 50% di probabilità di ottenere 1 reliquia non identificata." />
+
+    <String Key="ExtraEffect.EsayDescription.907051" Value="Sconfiggere un boss ripristina il 20% della salute perduta." />
+
+    <String Key="ExtraEffect.EsayDescription.907061" Value="Durante lo stato [Lotta per sopravvivere], i danni subiti si riducono del 20%." />
+
+    <String Key="ExtraEffect.EsayDescription.90801" Value="Quando si attiva [Colpo al punto debole], riduce del 20% il tempo di recupero attuale dell'abilità di combattimento." />
+
+    <String Key="ExtraEffect.EsayDescription.90802" Value="Quando si attiva [Colpo al punto debole], il bonus di [Estrazione rapida] raddoppia per 3 secondi." />
+
+    <String Key="ExtraEffect.EsayDescription.90803" Value="Quando apri i forzieri nelle stanze di armi e componenti d'arma, puoi rinunciare alla ricompensa per aggiornare invece l'affisso dell'arma principale." />
+
+    <String Key="ExtraEffect.EsayDescription.90804" Value="Puoi aggiornare una volta la selezione delle reliquie." />
+
+    <String Key="ExtraEffect.EsayDescription.90805" Value="Aumenta del 50% l'effetto di [Cacciatore del bagno di sangue]." />
+
+    <String Key="ExtraEffect.EsayDescription.90806" Value="[Lotta per sopravvivere] ora si attiva quando la salute è inferiore al 50%." />
+
+    <String Key="ExtraEffect.EsayDescription.90901" Value="Aumenta del 10% la probabilità di attivazione di [Colpo al punto debole]." />
+
+    <String Key="ExtraEffect.EsayDescription.90902" Value="Conferisce 1 Pozione dei desideri all'inizio della partita." />
+
+    <String Key="ExtraEffect.EsayDescription.90903" Value="Dopo essere stato abbattuto, risorgi con il 30% della salute massima. (Disponibile una volta per partita)" />
+
+    <String Key="ExtraEffect.EsayDescription.91001" Value="Danno finale +30%. (Può essere potenziato all'infinito, ma i potenziamenti successivi conferiscono solo +1% per livello)" />
+
+    <String Key="ExtraEffect.EsayDescription.91002" Value="Salute base +30%. (Può essere potenziata all'infinito, ma i potenziamenti successivi conferiscono solo +1% per livello)" />
+
+  </Dictionary>
+
+</Dictionaries>

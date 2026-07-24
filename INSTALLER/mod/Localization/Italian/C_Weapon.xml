@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Weapon.Name.100204" Value="Superamento del limite" />
+
+    <String Key="Weapon.Name.100211" Value="Tempesta cremisi" />
+
+    <String Key="Weapon.Name.100212" Value="Tempesta cremisi" />
+
+    <String Key="Weapon.Name.100213" Value="Tempesta cremisi" />
+
+    <String Key="Weapon.Name.100214" Value="Tempesta cremisi" />
+
+    <String Key="Weapon.Name.100221" Value="Dominatore della Guerra" />
+
+    <String Key="Weapon.Name.100222" Value="Dominatore della Guerra" />
+
+    <String Key="Weapon.Name.100223" Value="Dominatore della Guerra" />
+
+    <String Key="Weapon.Name.100224" Value="Dominatore della Guerra" />
+
+    <String Key="Weapon.Name.100231" Value="Ghiacciaio" />
+
+    <String Key="Weapon.Name.100232" Value="Ghiacciaio" />
+
+    <String Key="Weapon.Name.100233" Value="Ghiacciaio" />
+
+    <String Key="Weapon.Name.100234" Value="Ghiacciaio" />
+
+    <String Key="Weapon.Name.100241" Value="Celle infinite" />
+
+    <String Key="Weapon.Name.100242" Value="Celle infinite" />
+
+    <String Key="Weapon.Name.100243" Value="Celle infinite" />
+
+    <String Key="Weapon.Name.100244" Value="Celle infinite" />
+
+    <String Key="Weapon.Name.100251" Value="Dominatore della Conquista" />
+
+    <String Key="Weapon.Name.100252" Value="Dominatore della Conquista" />
+
+    <String Key="Weapon.Name.100253" Value="Dominatore della Conquista" />
+
+    <String Key="Weapon.Name.100254" Value="Dominatore della Conquista" />
+
+    <String Key="Weapon.Name.100261" Value="Oblio" />
+
+    <String Key="Weapon.Name.100262" Value="Oblio" />
+
+    <String Key="Weapon.Name.100263" Value="Oblio" />
+
+    <String Key="Weapon.Name.100264" Value="Oblio" />
+
+    <String Key="Weapon.Name.100281" Value="Dominatore della Carestia" />
+
+    <String Key="Weapon.Name.100282" Value="Dominatore della Carestia" />
+
+    <String Key="Weapon.Name.100283" Value="Dominatore della Carestia" />
+
+    <String Key="Weapon.Name.100284" Value="Dominatore della Carestia" />
+
+    <String Key="Weapon.Name.100311" Value="Dominatore della Morte" />
+
+    <String Key="Weapon.Name.100312" Value="Dominatore della Morte" />
+
+    <String Key="Weapon.Name.100313" Value="Dominatore della Morte" />
+
+    <String Key="Weapon.Name.100314" Value="Dominatore della Morte" />
+
+    <String Key="Weapon.Name.100325" Value="Lampo" />
+
+    <String Key="Weapon.Name.100335" Value="Ordinario" />
+
+    <String Key="Weapon.Name.100341" Value="Cavaliere dello Scatto" />
+
+    <String Key="Weapon.Name.100342" Value="Cavaliere dello Scatto" />
+
+    <String Key="Weapon.Name.100343" Value="Cavaliere dello Scatto" />
+
+    <String Key="Weapon.Name.100344" Value="Cavaliere dello Scatto" />
+
+    <String Key="Weapon.Name.100351" Value="Osso di coda di scorpione" />
+
+    <String Key="Weapon.Name.100352" Value="Osso di coda di scorpione" />
+
+    <String Key="Weapon.Name.100353" Value="Osso di coda di scorpione" />
+
+    <String Key="Weapon.Name.100354" Value="Osso di coda di scorpione" />
+
+    <String Key="Weapon.Name.100361" Value="Ghiaccio oscuro" />
+
+    <String Key="Weapon.Name.100362" Value="Ghiaccio oscuro" />
+
+    <String Key="Weapon.Name.100363" Value="Ghiaccio oscuro" />
+
+    <String Key="Weapon.Name.100364" Value="Ghiaccio oscuro" />
+
+    <String Key="Weapon.Name.100371" Value="Moschetto d'epoca" />
+
+    <String Key="Weapon.Name.100372" Value="Moschetto d'epoca" />
+
+    <String Key="Weapon.Name.100373" Value="Moschetto d'epoca" />
+
+    <String Key="Weapon.Name.100374" Value="Moschetto d'epoca" />
+
+    <String Key="Weapon.Name.100381" Value="Moschetto Miao" />
+
+    <String Key="Weapon.Name.100382" Value="Moschetto Miao" />
+
+    <String Key="Weapon.Name.100383" Value="Moschetto Miao" />
+
+    <String Key="Weapon.Name.100384" Value="Moschetto Miao" />
+
+    <String Key="Weapon.Name.100391" Value="Balestra cacciademoni" />
+
+    <String Key="Weapon.Name.100392" Value="Balestra cacciademoni" />
+
+    <String Key="Weapon.Name.100393" Value="Balestra cacciademoni" />
+
+    <String Key="Weapon.Name.100394" Value="Balestra cacciademoni" />
+
+    <String Key="Weapon.Name.100401" Value="Scintilla di Brace" />
+
+    <String Key="Weapon.Name.100402" Value="Scintilla di Brace" />
+
+    <String Key="Weapon.Name.100403" Value="Scintilla di Brace" />
+
+    <String Key="Weapon.Name.100404" Value="Scintilla di Brace" />
+
+    <String Key="Weapon.Name.100411" Value="Pistola lanciarazzi" />
+
+    <String Key="Weapon.Name.100412" Value="Pistola lanciarazzi" />
+
+    <String Key="Weapon.Name.100413" Value="Pistola lanciarazzi" />
+
+    <String Key="Weapon.Name.100414" Value="Pistola lanciarazzi" />
+
+    <String Key="Weapon.Name.100421" Value="Frantumaghiaccio" />
+
+    <String Key="Weapon.Name.100422" Value="Frantumaghiaccio" />
+
+    <String Key="Weapon.Name.100423" Value="Frantumaghiaccio" />
+
+    <String Key="Weapon.Name.100424" Value="Frantumaghiaccio" />
+
+    <String Key="Weapon.Name.100431" Value="Spina di gelo" />
+
+    <String Key="Weapon.Name.100432" Value="Spina di gelo" />
+
+    <String Key="Weapon.Name.100433" Value="Spina di gelo" />
+
+    <String Key="Weapon.Name.100434" Value="Spina di gelo" />
+
+    <String Key="Weapon.Name.100441" Value="Fucile elettrico" />
+
+    <String Key="Weapon.Name.100442" Value="Fucile elettrico" />
+
+    <String Key="Weapon.Name.100443" Value="Fucile elettrico" />
+
+    <String Key="Weapon.Name.100444" Value="Fucile elettrico" />
+
+    <String Key="Weapon.Name.100451" Value="Fulmine sovraccarico" />
+
+    <String Key="Weapon.Name.100452" Value="Fulmine sovraccarico" />
+
+    <String Key="Weapon.Name.100453" Value="Fulmine sovraccarico" />
+
+    <String Key="Weapon.Name.100454" Value="Fulmine sovraccarico" />
+
+    <String Key="Weapon.Name.100471" Value="Nebbia" />
+
+    <String Key="Weapon.Name.100472" Value="Nebbia" />
+
+    <String Key="Weapon.Name.100473" Value="Nebbia" />
+
+    <String Key="Weapon.Name.100474" Value="Nebbia" />
+
+    <String Key="Weapon.Name.100481" Value="Cannone portatile d'acciaio" />
+
+    <String Key="Weapon.Name.100482" Value="Cannone portatile d'acciaio" />
+
+    <String Key="Weapon.Name.100483" Value="Cannone portatile d'acciaio" />
+
+    <String Key="Weapon.Name.100484" Value="Cannone portatile d'acciaio" />
+
+    <String Key="Weapon.Name.100491" Value="Occhio d'aquila" />
+
+    <String Key="Weapon.Name.100492" Value="Occhio d'aquila" />
+
+    <String Key="Weapon.Name.100493" Value="Occhio d'aquila" />
+
+    <String Key="Weapon.Name.100494" Value="Occhio d'aquila" />
+
+    <String Key="Weapon.Name.100501" Value="Soffio del drago" />
+
+    <String Key="Weapon.Name.100502" Value="Soffio del drago" />
+
+    <String Key="Weapon.Name.100503" Value="Soffio del drago" />
+
+    <String Key="Weapon.Name.100504" Value="Soffio del drago" />
+
+    <String Key="Weapon.Name.100511" Value="Maledizione di fuoco" />
+
+    <String Key="Weapon.Name.100512" Value="Maledizione di fuoco" />
+
+    <String Key="Weapon.Name.100513" Value="Maledizione di fuoco" />
+
+    <String Key="Weapon.Name.100514" Value="Maledizione di fuoco" />
+
+    <String Key="Weapon.Name.100521" Value="Frenesia vivente" />
+
+    <String Key="Weapon.Name.100522" Value="Frenesia vivente" />
+
+    <String Key="Weapon.Name.100523" Value="Frenesia vivente" />
+
+    <String Key="Weapon.Name.100524" Value="Frenesia vivente" />
+
+    <String Key="Weapon.Name.100531" Value="Valanga" />
+
+    <String Key="Weapon.Name.100532" Value="Valanga" />
+
+    <String Key="Weapon.Name.100533" Value="Valanga" />
+
+    <String Key="Weapon.Name.100534" Value="Valanga" />
+
+    <String Key="Weapon.Name.100541" Value="Giavellotto elettrico" />
+
+    <String Key="Weapon.Name.100542" Value="Giavellotto elettrico" />
+
+    <String Key="Weapon.Name.100543" Value="Giavellotto elettrico" />
+
+    <String Key="Weapon.Name.100544" Value="Giavellotto elettrico" />
+
+    <String Key="Weapon.Name.100551" Value="Spina del tuono" />
+
+    <String Key="Weapon.Name.100552" Value="Spina del tuono" />
+
+    <String Key="Weapon.Name.100553" Value="Spina del tuono" />
+
+    <String Key="Weapon.Name.100554" Value="Spina del tuono" />
+
+    <String Key="Weapon.Name.100561" Value="Vischioso" />
+
+    <String Key="Weapon.Name.100562" Value="Vischioso" />
+
+    <String Key="Weapon.Name.100563" Value="Vischioso" />
+
+    <String Key="Weapon.Name.100564" Value="Vischioso" />
+
+    <String Key="Weapon.Name.100581" Value="Spezzassedio" />
+
+    <String Key="Weapon.Name.100582" Value="Spezzassedio" />
+
+    <String Key="Weapon.Name.100583" Value="Spezzassedio" />
+
+    <String Key="Weapon.Name.100584" Value="Spezzassedio" />
+
+    <String Key="Weapon.Name.100591" Value="Balestra pesante" />
+
+    <String Key="Weapon.Name.100592" Value="Balestra pesante" />
+
+    <String Key="Weapon.Name.100593" Value="Balestra pesante" />
+
+    <String Key="Weapon.Name.100594" Value="Balestra pesante" />
+
+    <String Key="Weapon.Name.100601" Value="Balestra esplosiva" />
+
+    <String Key="Weapon.Name.100602" Value="Balestra esplosiva" />
+
+    <String Key="Weapon.Name.100603" Value="Balestra esplosiva" />
+
+    <String Key="Weapon.Name.100604" Value="Balestra esplosiva" />
+
+    <String Key="Weapon.Name.100611" Value="Cannone a frammentazione" />
+
+    <String Key="Weapon.Name.100612" Value="Cannone a frammentazione" />
+
+    <String Key="Weapon.Name.100613" Value="Cannone a frammentazione" />
+
+    <String Key="Weapon.Name.100614" Value="Cannone a frammentazione" />
+
+    <String Key="Weapon.Name.100631" Value="Cometa" />
+
+    <String Key="Weapon.Name.100632" Value="Cometa" />
+
+    <String Key="Weapon.Name.100633" Value="Cometa" />
+
+    <String Key="Weapon.Name.100634" Value="Cometa" />
+
+    <String Key="Weapon.Name.100641" Value="Arco del tuono" />
+
+    <String Key="Weapon.Name.100642" Value="Arco del tuono" />
+
+    <String Key="Weapon.Name.100643" Value="Arco del tuono" />
+
+    <String Key="Weapon.Name.100644" Value="Arco del tuono" />
+
+    <String Key="Weapon.Name.100651" Value="Fulmine ad arco" />
+
+    <String Key="Weapon.Name.100652" Value="Fulmine ad arco" />
+
+    <String Key="Weapon.Name.100653" Value="Fulmine ad arco" />
+
+    <String Key="Weapon.Name.100654" Value="Fulmine ad arco" />
+
+    <String Key="Weapon.Name.100661" Value="Cannone floreale" />
+
+    <String Key="Weapon.Name.100662" Value="Cannone floreale" />
+
+    <String Key="Weapon.Name.100663" Value="Cannone floreale" />
+
+    <String Key="Weapon.Name.100664" Value="Cannone floreale" />
+
+    <String Key="Weapon.Name.100671" Value="Arco cacciadei" />
+
+    <String Key="Weapon.Name.100672" Value="Arco cacciadei" />
+
+    <String Key="Weapon.Name.100673" Value="Arco cacciadei" />
+
+    <String Key="Weapon.Name.100674" Value="Arco cacciadei" />
+
+    <String Key="Weapon.Name.100684" Value="Cuor di leone" />
+
+    <String Key="Weapon.Name.100691" Value="Pacificatore" />
+
+    <String Key="Weapon.Name.100692" Value="Pacificatore" />
+
+    <String Key="Weapon.Name.100693" Value="Pacificatore" />
+
+    <String Key="Weapon.Name.100694" Value="Pacificatore" />
+
+    <String Key="Weapon.Name.100711" Value="Sette foglie" />
+
+    <String Key="Weapon.Name.100712" Value="Sette foglie" />
+
+    <String Key="Weapon.Name.100713" Value="Sette foglie" />
+
+    <String Key="Weapon.Name.100714" Value="Sette foglie" />
+
+    <String Key="Weapon.Name.100715" Value="Sette foglie" />
+
+    <String Key="Weapon.Name.100721" Value="Credo" />
+
+    <String Key="Weapon.Name.100722" Value="Credo" />
+
+    <String Key="Weapon.Name.100723" Value="Credo" />
+
+    <String Key="Weapon.Name.100724" Value="Credo" />
+
+    <String Key="Weapon.Name.100725" Value="Credo" />
+
+    <String Key="Weapon.Name.100731" Value="Baluardo" />
+
+    <String Key="Weapon.Name.100732" Value="Baluardo" />
+
+    <String Key="Weapon.Name.100733" Value="Baluardo" />
+
+    <String Key="Weapon.Name.100734" Value="Baluardo" />
+
+    <String Key="Weapon.Name.100735" Value="Baluardo" />
+
+    <String Key="Weapon.Name.100741" Value="Cannone a rotaia" />
+
+    <String Key="Weapon.Name.100742" Value="Cannone a rotaia" />
+
+    <String Key="Weapon.Name.100743" Value="Cannone a rotaia" />
+
+    <String Key="Weapon.Name.100744" Value="Cannone a rotaia" />
+
+    <String Key="Weapon.Name.100745" Value="Cannone a rotaia" />
+
+    <String Key="Weapon.Name.100751" Value="Batteria" />
+
+    <String Key="Weapon.Name.100752" Value="Batteria" />
+
+    <String Key="Weapon.Name.100753" Value="Batteria" />
+
+    <String Key="Weapon.Name.100754" Value="Batteria" />
+
+    <String Key="Weapon.Name.100755" Value="Batteria" />
+
+    <String Key="Weapon.Name.100761" Value="Fucile ad aria" />
+
+    <String Key="Weapon.Name.100762" Value="Fucile ad aria" />
+
+    <String Key="Weapon.Name.100763" Value="Fucile ad aria" />
+
+    <String Key="Weapon.Name.100764" Value="Fucile ad aria" />
+
+    <String Key="Weapon.Name.100765" Value="Fucile ad aria" />
+
+    <String Key="Weapon.Name.100771" Value="Balestra di fuoco" />
+
+    <String Key="Weapon.Name.100772" Value="Balestra di fuoco" />
+
+    <String Key="Weapon.Name.100773" Value="Balestra di fuoco" />
+
+    <String Key="Weapon.Name.100774" Value="Balestra di fuoco" />
+
+    <String Key="Weapon.Name.100775" Value="Balestra di fuoco" />
+
+    <String Key="Weapon.Name.100781" Value="Cucciolo di ghiaccio" />
+
+    <String Key="Weapon.Name.100782" Value="Cucciolo di ghiaccio" />
+
+    <String Key="Weapon.Name.100783" Value="Cucciolo di ghiaccio" />
+
+    <String Key="Weapon.Name.100784" Value="Cucciolo di ghiaccio" />
+
+    <String Key="Weapon.Name.100785" Value="Cucciolo di ghiaccio" />
+
+    <String Key="Weapon.Name.100791" Value="Ceneri" />
+
+    <String Key="Weapon.Name.100792" Value="Ceneri" />
+
+    <String Key="Weapon.Name.100793" Value="Ceneri" />
+
+    <String Key="Weapon.Name.100794" Value="Ceneri" />
+
+    <String Key="Weapon.Name.100795" Value="Ceneri" />
+
+    <String Key="Weapon.Name.100805" Value="Trafiggicieli" />
+
+  </Dictionary>
+
+</Dictionaries>

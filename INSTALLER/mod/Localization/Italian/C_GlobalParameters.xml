@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="GlobalParameters.Parameter.10001" Value="Tieni premuto" />
+
+    <String Key="GlobalParameters.Parameter.10002" Value="Raccogli" />
+
+    <String Key="GlobalParameters.Parameter.10003" Value="Smantella in" />
+
+    <String Key="GlobalParameters.Parameter.10004" Value="Acquista" />
+
+    <String Key="GlobalParameters.Parameter.10005" Value="Interagisci" />
+
+    <String Key="GlobalParameters.Parameter.10006" Value="Apri" />
+
+    <String Key="GlobalParameters.Parameter.9001" Value="&lt;color=#d6b85b&gt;[Partenza]&lt;/color&gt;: si attiva quando entri in una nuova fase." />
+
+    <String Key="GlobalParameters.Parameter.9002" Value="&lt;color=#d6b85b&gt;[Destinazione]&lt;/color&gt;: si attiva al termine della battaglia." />
+
+    <String Key="GlobalParameters.Parameter.9011" Value="I colpi delle armi fisiche fanno accumulare Emorragia ai nemici.\n&lt;color=#e92f2f&gt;[Emorragia]&lt;/color&gt;: infligge il 300% di &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt;." />
+
+    <String Key="GlobalParameters.Parameter.9012" Value="I colpi delle armi di gelo fanno accumulare Congelamento ai nemici.\n&lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;: infligge il 150% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; e &lt;color=#11f7ef&gt;congela&lt;/color&gt; i nemici per 2 secondi." />
+
+    <String Key="GlobalParameters.Parameter.9013" Value="I colpi delle armi elettriche fanno accumulare Interferenza ai nemici.\n&lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;: quando infligge danni, infligge inoltre &lt;color=#f7e301&gt;danni elettrici&lt;/color&gt; pari al 10%-40% dei danni inflitti per 5 secondi." />
+
+    <String Key="GlobalParameters.Parameter.9014" Value="I colpi delle armi acide fanno accumulare Corrosione ai nemici.\n&lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt;: infligge il 100% di &lt;color=#3dda4f&gt;danni da acido&lt;/color&gt; e riduce del 30% tutte le resistenze del nemico per 5 secondi." />
+
+    <String Key="GlobalParameters.Parameter.9015" Value="I colpi delle armi di fuoco fanno accumulare Ignizione ai nemici.\n&lt;color=#f44f06&gt;[Ignizione]&lt;/color&gt;: infligge il 150% di &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; ad area." />
+
+    <String Key="GlobalParameters.Parameter.9021" Value="&lt;color=#f7e301&gt;[Sovraccarico]&lt;/color&gt;: mentre &lt;color=#f7e301&gt;[Sovraccarico]&lt;/color&gt; è attivo, vengono applicati tutti i suoi effetti." />
+
+    <String Key="GlobalParameters.Parameter.9022" Value="&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;: effetto attivato quando questo oggetto viene &lt;color=#d6b85b&gt;smantellato&lt;/color&gt;." />
+
+    <String Key="GlobalParameters.Parameter.9023" Value="&lt;color=#f44f06&gt;[Brace]&lt;/color&gt;: ogni accumulo di &lt;color=#f44f06&gt;[Brace]&lt;/color&gt; aumenta i danni finali dell'1%." />
+
+    <String Key="GlobalParameters.Parameter.9024" Value="&lt;color=#3dda4f&gt;[Crescita]&lt;/color&gt;: ogni accumulo di &lt;color=#3dda4f&gt;[Crescita]&lt;/color&gt; aumenta di 1 la salute massima." />
+
+    <String Key="GlobalParameters.Parameter.9025" Value="&lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;: quando subisci danni, viene consumata prima l'armatura." />
+
+    <String Key="GlobalParameters.Parameter.9026" Value="&lt;color=#d6b85b&gt;[Livello di risonanza]&lt;/color&gt;: ogni punto del livello di risonanza potenzia gli effetti della maestria dell'arma." />
+
+    <String Key="GlobalParameters.Parameter.9031" Value="&lt;color=#d6b85b&gt;[Primo colpo]&lt;/color&gt;: il primo proiettile nel caricatore." />
+
+    <String Key="GlobalParameters.Parameter.9032" Value="&lt;color=#d6b85b&gt;[Colpo finale]&lt;/color&gt;: l'ultimo proiettile nel caricatore." />
+
+    <String Key="GlobalParameters.Parameter.9033" Value="&lt;color=#d6b86b&gt;[Trasmutazione]&lt;/color&gt;: comprende &lt;color=#e92f2f&gt;[Emorragia]&lt;/color&gt;, &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;, &lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;, &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; e &lt;color=#f44f06&gt;[Ignizione]&lt;/color&gt;." />
+
+    <String Key="GlobalParameters.Parameter.9034" Value="&lt;color=#d6b86b&gt;[Punizione]&lt;/color&gt;: i proiettili infliggono danni variabili. Un colpo che ottiene il danno massimo è considerato una Punizione." />
+
+    <String Key="GlobalParameters.Parameter.9035" Value="&lt;color=#99b7bb&gt;[Probabilità adattiva]&lt;/color&gt;: la probabilità di attivazione viene regolata in base al bilanciamento attuale dell'arma." />
+
+    <String Key="GlobalParameters.Parameter.9036" Value="&lt;color=#ffaecf&gt;Ti presto la fortuna&lt;/color&gt;: ottieni &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; ed eviti la prossima istanza di danno che subiresti." />
+
+    <String Key="GlobalParameters.Parameter.9037" Value="&lt;color=#ffaecf&gt;Vieni a giocare&lt;/color&gt;: evoca la sorella di Amber, che soffia &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; sui nemici, infliggendo l'80% dei danni elementali dell'arma principale e applicando &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt;." />
+
+    <String Key="GlobalParameters.Parameter.9038" Value="&lt;color=#ffaecf&gt;Rat-a-tat&lt;/color&gt;: cadenza di fuoco e velocità di ricarica +150%." />
+
+    <String Key="GlobalParameters.Parameter.9039" Value="&lt;color=#ffaecf&gt;Arma demoniaca vampirica&lt;/color&gt;: danni dei proiettili +100%. I colpi a segno ripristinano il 2% della salute, al massimo una volta al secondo." />
+
+    <String Key="GlobalParameters.Parameter.9040" Value="&lt;color=#ffaecf&gt;Potenza di fuoco illimitata&lt;/color&gt;: quando spari l'ultimo proiettile, ricarichi completamente le munizioni." />
+
+    <String Key="GlobalParameters.Parameter.9041" Value="&lt;color=#ffaecf&gt;Sole furioso&lt;/color&gt;: quando un colpo centra un nemico, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di evocare un &lt;color=#f44f06&gt;Sole caduto&lt;/color&gt;, che infligge ogni secondo il 200% di &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; ad area. Dopo 5 secondi precipita e attiva un'&lt;color=#f44f06&gt;esplosione di supernova&lt;/color&gt;, liberando un'&lt;color=#f44f06&gt;onda d'urto di fuoco&lt;/color&gt; che applica &lt;color=#f44f06&gt;[Ignizione]&lt;/color&gt; ai nemici. (Può attivarsi al massimo una volta ogni 20 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9042" Value="&lt;color=#ffaecf&gt;Fiume gelido&lt;/color&gt;: quando un colpo centra un nemico, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di evocare un &lt;color=#11f7ef&gt;Fiume gelido&lt;/color&gt; che si espande gradualmente, infliggendo ogni secondo il 150% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt;. Al primo contatto i nemici vengono &lt;color=#11f7ef&gt;[Congelati]&lt;/color&gt;. Dura 10 secondi. (Può attivarsi al massimo una volta ogni 15 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9043" Value="&lt;color=#ffaecf&gt;Nova tossica&lt;/color&gt;: mentre spari, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di liberare una &lt;color=#3dda4f&gt;Nova tossica&lt;/color&gt;, che applica &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt; ai nemici colpiti e infligge ogni secondo il 300% di &lt;color=#3dda4f&gt;danni da acido&lt;/color&gt; per 10 secondi. (Può attivarsi al massimo una volta ogni 20 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9044" Value="&lt;color=#ffaecf&gt;Stella della rovina&lt;/color&gt;: quando un colpo centra un nemico, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di evocare 3 &lt;color=#f7e301&gt;Stelle della rovina&lt;/color&gt; che bombardano i nemici, infliggendo il 180% di &lt;color=#f7e301&gt;danni elettrici&lt;/color&gt; ad area e applicando &lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;. (Può attivarsi al massimo una volta ogni 5 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9045" Value="&lt;color=#ffaecf&gt;Lancia spezzadraghi&lt;/color&gt;: mentre spari, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di scagliare una &lt;color=#e92f2f&gt;Lancia spezzadraghi&lt;/color&gt;, che trafigge i nemici infliggendo il 2000% di &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt; e applicando &lt;color=#e92f2f&gt;[Emorragia]&lt;/color&gt;. (Può attivarsi al massimo una volta ogni 20 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9046" Value="&lt;color=#ffaecf&gt;Raggio mortale del caos&lt;/color&gt;: mentre spari, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 20% di emettere un &lt;color=#fff8cb&gt;Raggio mortale del caos&lt;/color&gt;, che trafigge i nemici infliggendo il 1000% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt;. È influenzato da tutti i bonus ai danni elementali. (Può attivarsi al massimo una volta ogni 10 secondi)" />
+
+    <String Key="GlobalParameters.Parameter.9047" Value="&lt;color=#ffaecf&gt;Apri il Gran Caveau&lt;/color&gt;: dopo aver usato [Frammento] su quest'arma, entrando nella fase successiva raggiungerai il Gran Caveau per una sorpresa." />
+
+    <String Key="GlobalParameters.Parameter.9048" Value="&lt;color=#ffaecf&gt;Forza nell'oro&lt;/color&gt;: monete ottenute +100%. Per ogni 10 monete possedute, danni finali +1%." />
+
+    <String Key="GlobalParameters.Parameter.9049" Value="&lt;color=#ffaecf&gt;Spezza-limiti&lt;/color&gt;: danni finali, cadenza di fuoco e velocità di ricarica +50%. Velocità di movimento +20%. Danni subiti -20%." />
+
+    <String Key="GlobalParameters.Parameter.9050" Value="&lt;color=#ffaecf&gt;Cannone di vetro&lt;/color&gt;: danni finali +225%. Danni subiti +100%." />
+
+    <String Key="GlobalParameters.Parameter.9051" Value="&lt;color=#ffaecf&gt;Ira del programmatore&lt;/color&gt;: quando un colpo centra un nemico, hai una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; dell'1% di infliggere 999999999 &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; a tutti i nemici e una &lt;color=#99b7bb&gt;probabilità adattiva&lt;/color&gt; del 10% di infliggere il 1000% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; ai nemici in una piccola area." />
+
+  </Dictionary>
+
+</Dictionaries>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="KeyMapping.Name.132" Value="Clic sinistro" />
+
+    <String Key="KeyMapping.Name.133" Value="Clic destro" />
+
+    <String Key="KeyMapping.Name.134" Value="Rotellina del mouse" />
+
+  </Dictionary>
+
+</Dictionaries>

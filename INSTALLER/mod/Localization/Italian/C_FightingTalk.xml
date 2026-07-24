@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="FightingTalk.Manual.1" Value="Eretici, andate incontro alla morte!" />
+
+    <String Key="FightingTalk.Manual.2" Value="Un buon eretico brucia fino a ridursi in cenere!" />
+
+    <String Key="FightingTalk.Manual.3" Value="Bruciate, bruciate, bruciate, bruciate... eretici!" />
+
+    <String Key="FightingTalk.Manual.4" Value="Questa è la volontà di Dio! Questa è purificazione! Questo è amore!" />
+
+    <String Key="FightingTalk.Manual.5" Value="Sole Sacro... concedimi... la rinascita…" />
+
+    <String Key="FightingTalk.Manual.6" Value="Fiamme... purificate... il peccato." />
+
+    <String Key="FightingTalk.Manual.7" Value="Gli eretici... devono essere... epurati." />
+
+    <String Key="FightingTalk.Manual.8" Value="Ah... l'abbraccio di Dio... perché... vedo soltanto... oscurità..." />
+
+    <String Key="FightingTalk.Manual.9" Value="Signore e signori! Gli attori sono pronti! Che lo spettacolo abbia inizio!" />
+
+    <String Key="FightingTalk.Manual.10" Value="Prendete di mira un solo sciocco!" />
+
+    <String Key="FightingTalk.Manual.11" Value="E ora: una lama attraverso la gola!" />
+
+    <String Key="FightingTalk.Manual.12" Value="Bersaglio! Uno sciocco che non può fuggire!" />
+
+    <String Key="FightingTalk.Manual.13" Value="È l'ora dell'indovinello!" />
+
+    <String Key="FightingTalk.Manual.14" Value="Dannazione!!!" />
+
+    <String Key="FightingTalk.Manual.15" Value="E ora: attraversate la linea di fuoco!" />
+
+    <String Key="FightingTalk.Manual.16" Value="Saltate! Fatevi prendere dal panico!" />
+
+    <String Key="FightingTalk.Manual.17" Value="Correte, piccoletti!" />
+
+    <String Key="FightingTalk.Manual.18" Value="Non avvicinatevi... la sua voce... vi si insinuerà nella mente..." />
+
+    <String Key="FightingTalk.Manual.19" Value="State lontani, mostri!!!!" />
+
+    <String Key="FightingTalk.Manual.20" Value="Registratelo! Registratelo subito! Il cielo è stato squarciato!" />
+
+    <String Key="FightingTalk.Manual.21" Value="Niente navi, niente strade, non se ne va nessuno!" />
+
+    <String Key="FightingTalk.Manual.22" Value="Se... esiste ancora un'altra imbarcazione... forse..." />
+
+    <String Key="FightingTalk.Manual.23" Value="Difendete la Fortezza di Wavelock fino alla morte." />
+
+    <String Key="FightingTalk.Manual.24" Value="Feccia!" />
+
+    <String Key="FightingTalk.Manual.25" Value="Non passerete!" />
+
+    <String Key="FightingTalk.Manual.26" Value="Wavelock, unita come un sol uomo!" />
+
+    <String Key="FightingTalk.Manual.27" Value="Passaggio vietato!" />
+
+    <String Key="FightingTalk.Manual.28" Value="Annientate ogni cosa!" />
+
+    <String Key="FightingTalk.Manual.29" Value="Missione compiuta!" />
+
+    <String Key="FightingTalk.Manual.30" Value="Per... Wavelock..." />
+
+    <String Key="FightingTalk.Manual.31" Value="Per... Alicia..." />
+
+    <String Key="FightingTalk.Manual.32" Value="Fino alla morte." />
+
+    <String Key="FightingTalk.Manual.33" Value="Ah... il karma sta arrivando..." />
+
+    <String Key="FightingTalk.Manual.34" Value="Non guardate i loro volti... non ricordate i loro numeri... o le vostre mani si fermeranno." />
+
+    <String Key="FightingTalk.Manual.35" Value="Lotto 184... il numero 3 respira ancora... L'ho sentito. Giuro di averlo sentito!" />
+
+    <String Key="FightingTalk.Manual.36" Value="Ne ho salvato uno. Ma gli altri? E gli altri bambini?!" />
+
+    <String Key="FightingTalk.Manual.37" Value="Non perdonatemi... non perdonatemi mai..." />
+
+    <String Key="FightingTalk.Manual.38" Value="Perché lei ha un nome... mentre noi abbiamo soltanto dei numeri?" />
+
+    <String Key="FightingTalk.Manual.39" Value="(Pianto)" />
+
+    <String Key="FightingTalk.Manual.40" Value="Volete giocare con noi?" />
+
+    <String Key="FightingTalk.Manual.41" Value="Tre, due, uno, via! Non fatevi prendere!" />
+
+    <String Key="FightingTalk.Manual.42" Value="Bravi bambini, svelti, trovate il vostro posto!" />
+
+    <String Key="FightingTalk.Manual.43" Value="Indovinate dov'è la risposta giusta?" />
+
+    <String Key="FightingTalk.Manual.44" Value="Forza, saltiamo tutti insieme la corda!" />
+
+    <String Key="FightingTalk.Manual.45" Value="Attenti a dove mettete i piedi!" />
+
+    <String Key="FightingTalk.Manual.46" Value="La prossima volta... potrete ancora... giocare con me?" />
+
+    <String Key="FightingTalk.Manual.47" Value="Nel nome della Cavaliera della Dea, esaudirò il suo ultimo desiderio." />
+
+    <String Key="FightingTalk.Manual.48" Value="Non sono riuscita a proteggere l'istante in cui la Dea discese... allora proteggerò la sua collera." />
+
+    <String Key="FightingTalk.Manual.49" Value="Questo peccato sarà giudicato dalla spada!" />
+
+    <String Key="FightingTalk.Manual.50" Value="Fermatevi. Questa strada è sbarrata dai miei peccati." />
+
+    <String Key="FightingTalk.Manual.51" Value="Questo corpo diventerà la lama della Dea!" />
+
+    <String Key="FightingTalk.Manual.52" Value="Mia Dea... Lorelei ti ha delusa…" />
+
+    <String Key="FightingTalk.Manual.53" Value="Grazie a tutti per essere venuti alla mia...? Festa di compleanno? Cerimonia? Farò del mio meglio. Non lascerò che il vostro amore vada sprecato..." />
+
+    <String Key="FightingTalk.Manual.54" Value="Ah, che applausi meravigliosi... Ma perché avete le mani coperte di sangue?" />
+
+    <String Key="FightingTalk.Manual.55" Value="Papà diceva che ogni verso va cantato con il sorriso fino alla fine…" />
+
+    <String Key="FightingTalk.Manual.56" Value="Tutti dicono di amarmi... allora restate qui e amatemi per sempre." />
+
+    <String Key="FightingTalk.Manual.57" Value="La festa non è ancora finita, vero?" />
+
+    <String Key="FightingTalk.Manual.58" Value="Ora vi presento la seconda canzone. Ballate con me!" />
+
+    <String Key="FightingTalk.Manual.59" Value="Papà, prometto che porterò la pace in questo mondo…" />
+
+    <String Key="FightingTalk.Manual.60" Value="Sono riuscita a portare felicità a tutti? Papà..." />
+
+    <String Key="FightingTalk.Manual.61" Value="Posso chiedere a tutti di fermarsi ad ascoltare la mia canzone?" />
+
+    <String Key="FightingTalk.Manual.62" Value="Non... può ancora finire..." />
+
+    <String Key="FightingTalk.Manual.63" Value="Se ci sarà una prossima volta... vi prego, salvatemi... prima che io canti..." />
+
+    <String Key="FightingTalk.Manual.64" Value="Siete tutti inutili! Bene. Me ne occuperò personalmente!" />
+
+    <String Key="FightingTalk.Manual.65" Value="Dio, fa' discendere il fuoco sacro e purifica tutti i nemici invasori!" />
+
+    <String Key="FightingTalk.Manual.66" Value="Il fuoco sacro discende e purifica tutti i falsi peccati di questo mondo. Gli eretici saranno bruciati!" />
+
+    <String Key="FightingTalk.Manual.67" Value="Gli ostinati saranno sepolti nelle fiamme sacre!" />
+
+    <String Key="FightingTalk.Manual.68" Value="Non potete sfuggire... l'Ordine vi... troverà..." />
+
+    <String Key="FightingTalk.Manual.69" Value="Per supremo decreto della Chiesa del Sole Sacro: epurate ogni corruzione, reclamate il potere della Dea e non lasciate in vita nessuno!" />
+
+    <String Key="FightingTalk.Manual.310824" Value="Alicia, smetti di lottare. Lascia questo fardello a tua sorella..." />
+
+  </Dictionary>
+
+</Dictionaries>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="StoryFra.Name.10100" Value="La fornaia più devota" />
+
+    <String Key="StoryFra.Name.10101" Value="Collare danneggiato" />
+
+    <String Key="StoryFra.Name.10102" Value="Bottiglia di cristallo del Sole Sacro" />
+
+    <String Key="StoryFra.Name.10103" Value="Pagina strappata del diario di Ella" />
+
+    <String Key="StoryFra.Name.10200" Value="Celebrazione viola" />
+
+    <String Key="StoryFra.Name.10201" Value="Manifesto della festa di compleanno" />
+
+    <String Key="StoryFra.Name.10202" Value="Nota del proprietario del negozio di fiori" />
+
+    <String Key="StoryFra.Name.10203" Value="Cristallo inquietante" />
+
+    <String Key="StoryFra.Name.10300" Value="L'ombra del Sole Sacro" />
+
+    <String Key="StoryFra.Name.10301" Value="Ordine segreto del Sole Sacro I" />
+
+    <String Key="StoryFra.Name.10302" Value="Ordine segreto del Sole Sacro II" />
+
+    <String Key="StoryFra.Name.10303" Value="Ordine segreto del Sole Sacro III" />
+
+    <String Key="StoryFra.Name.10400" Value="Inizia il Progetto Dea" />
+
+    <String Key="StoryFra.Name.10401" Value="Proposta del Progetto Dea" />
+
+    <String Key="StoryFra.Name.10402" Value="Richiesta di ricerca dei Wavelock" />
+
+    <String Key="StoryFra.Name.10403" Value="Registro di trasferimento delle spoglie sacre" />
+
+    <String Key="StoryFra.Name.10500" Value="Porre fine alla guerra con il peccato" />
+
+    <String Key="StoryFra.Name.10501" Value="La scintilla della Guerra delle Sette Nazioni" />
+
+    <String Key="StoryFra.Name.10502" Value="Vecchio rapporto di ricerca" />
+
+    <String Key="StoryFra.Name.10503" Value="Risoluzione finale" />
+
+    <String Key="StoryFra.Name.10600" Value="La diva amata" />
+
+    <String Key="StoryFra.Name.10601" Value="Rapporto di ricerca sulla discesa della Dea" />
+
+    <String Key="StoryFra.Name.10602" Value="Vecchia lettera segreta" />
+
+    <String Key="StoryFra.Name.10603" Value="Piano della celebrazione" />
+
+    <String Key="StoryFra.Name.10700" Value="Peccato innegabile" />
+
+    <String Key="StoryFra.Name.10701" Value="Rapporto sul soggetto sperimentale del lotto 184" />
+
+    <String Key="StoryFra.Name.10702" Value="La confessione del Raccoglitore di Cadaveri" />
+
+    <String Key="StoryFra.Name.10703" Value="Cristallo del rancore" />
+
+    <String Key="StoryFra.Name.10800" Value="Amore inconfutabile" />
+
+    <String Key="StoryFra.Name.10801" Value="Ordine segreto della famiglia Wavelock" />
+
+    <String Key="StoryFra.Name.10802" Value="Appunti del ricercatore" />
+
+    <String Key="StoryFra.Name.10803" Value="Pagina strappata del diario di Leon Wavelock" />
+
+    <String Key="StoryFra.Name.10900" Value="Che la tempesta vi seppellisca" />
+
+    <String Key="StoryFra.Name.10901" Value="Ultime parole dello studioso Raven" />
+
+    <String Key="StoryFra.Name.10902" Value="Ultime parole di Lorelei" />
+
+    <String Key="StoryFra.Name.10903" Value="Eco dei ricordi di Alicia" />
+
+    <String Key="StoryFra.Name.11000" Value="Linea di convergenza del destino" />
+
+    <String Key="StoryFra.Name.11001" Value="Frammento di memoria ciclica" />
+
+    <String Key="StoryFra.Name.11002" Value="Sussurro della Dea" />
+
+    <String Key="StoryFra.Name.11003" Value="Sussurro misterioso" />
+
+    <String Key="StoryFra.Description.10100" Value="La fornaia Ella era conosciuta in tutta la città per la sua straordinaria abilità e la sua fede devota nella Chiesa del Sole Sacro. Durante i preparativi per la celebrazione della principessa, alcuni membri della Chiesa ispezionarono il procedimento con cui preparava le torte, lo elogiarono molto e le donarono una bottiglia di «Acqua Santa» per proteggerla, dicendole di berla qualora si fosse trovata in pericolo. Dopo aver bevuto quel liquido, però, Ella subì una mutazione e si trasformò in una strega distruttrice." />
+
+    <String Key="StoryFra.Description.10101" Value="Il collare è bruciato. Le parole incise sopra sono appena visibili: «Hotty, l'adorato cucciolo di Ella. Se trovate il mio cucciolo, vi prego di portarlo alla panetteria di Ella. Grazie di cuore. Che il Sole Sacro guidi il vostro cammino.»" />
+
+    <String Key="StoryFra.Description.10102" Value="Una bottiglia di cristallo su cui è inciso il sigillo della Chiesa del Sole Sacro. Sembra molto delicata. Osservandola da vicino, all'interno rimane ancora un po' di liquido viola..." />
+
+    <String Key="StoryFra.Description.10103" Value="«Oggi, mentre ero impegnata a preparare la torta per la celebrazione della principessa Alicia, alcuni sacerdoti della Chiesa sono venuti personalmente alla panetteria e hanno elogiato la mia torta, definendola una dimostrazione di lealtà verso il Sole Sacro. Prima di andarsene mi hanno donato una boccetta di acqua santa, dicendo che conteneva il puro potere della luce e che, bevendola in caso di pericolo, avrei ricevuto la protezione del Sole Sacro.»" />
+
+    <String Key="StoryFra.Description.10200" Value="Il Regno di Wavelock organizzò una grandiosa celebrazione nella Piazza del Porto per festeggiare il compleanno della principessa ereditaria Alicia. Durante l'evento molti forestieri entrarono nel paese e l'atmosfera festosa era vivace. Al tramonto, tuttavia, una misteriosa esplosione di magia caotica eruppe improvvisamente al centro della piazza. L'impulso di energia viola scuro che sprigionò provocò la mutazione immediata di molte persone presenti, deformandone i corpi e accrescendone drasticamente l'aggressività. In seguito, la magia caotica iniziò a diffondersi per la città..." />
+
+    <String Key="StoryFra.Description.10201" Value="Questo manifesto ufficiale della celebrazione, finemente stampato, presenta angoli leggermente sgualciti e varie macchie sconosciute lungo i bordi. L'immagine principale è un ritratto della principessa Alicia, accompagnato dal seguente testo solenne e sincero: «Congratulazioni per il compleanno del tesoro del mondo, la perla di Wavelock, la principessa Alicia. Domani si terrà nella Piazza del Porto una grandiosa celebrazione che coinvolgerà l'intera città. Tutti sono cordialmente invitati a partecipare e a offrire a Sua Altezza la principessa i più sentiti auguri.» In fondo al manifesto, la data è stampata in piccole lettere dorate: Calendario del Sole Sacro, 16 luglio 1246." />
+
+    <String Key="StoryFra.Description.10202" Value="«Gli ordini sono aumentati vertiginosamente prima del giorno della celebrazione. Avrebbe dovuto essere una buona notizia... ma alcuni clienti erano davvero strani. Insistevano perché ogni mazzo comprendesse come decorazione uno speciale cristallo viola. Quel cristallo... era freddo al tatto e, guardandolo più da vicino, sembrava che al suo interno ruotasse lentamente una luce oscura e fluida. Fissarlo troppo a lungo mi metteva i brividi. Il compenso era generoso, ma questa serie di ordini mi ha sempre dato un brutto presentimento. Che gli dèi benedicano la celebrazione di domani e facciano sì che tutto proceda senza intoppi...»" />
+
+    <String Key="StoryFra.Description.10203" Value="Questo cristallo viola in frantumi si è ormai spento. Il suo interno è ricoperto di crepe simili a una ragnatela e conserva soltanto debolissime fluttuazioni magiche. Sembra legato in innumerevoli modi a tutto ciò che è accaduto stanotte..." />
+
+    <String Key="StoryFra.Description.10300" Value="Prima della celebrazione, l'Ordine del Sole Sacro aveva già seminato segretamente il caos. Intendeva farlo esplodere al completamento del rituale, provocando una catastrofe che avrebbe travolto l'intera città. In questo modo avrebbe distrutto completamente la famiglia Wavelock, ostacolato le azioni dei Cavalieri della Dea e, infine, costretto la Dea appena nata a tornare nel Santuario Eterno." />
+
+    <String Key="StoryFra.Description.10301" Value="«Quando avrà inizio il rituale di stanotte nella fortezza, fate detonare il Cristallo del Caos, scatenate la calamità e trattenete i Cavalieri della Dea.»" />
+
+    <String Key="StoryFra.Description.10302" Value="«Il giorno della celebrazione, distribuite acqua santa a tutti i mercanti e i civili dell'isola, così da garantire che la mutazione avvenga simultaneamente durante il rituale.»" />
+
+    <String Key="StoryFra.Description.10303" Value="«Questo è l'ordine supremo. Tutto ciò che facciamo oggi serve al più nobile degli scopi. A qualunque costo, la Dea deve essere ricondotta al Santuario Eterno...»" />
+
+    <String Key="StoryFra.Description.10400" Value="Nelle fasi finali della Guerra contro i Demoni, la comandante Lily Aurelian invocò la discesa della Dea con la sua ultima preghiera e riuscì a sconfiggere la Strega della Calamità. Da allora la Dea non rispose mai più ad alcuna preghiera nel mondo. Con la graduale scomparsa dei mostri e la ripresa della civiltà e dell'economia, l'umanità dimenticò la fede di un tempo e tornò a scatenare guerre per desideri egoistici. Neppure la mediazione della Chiesa del Sole Sacro riuscì ad arrestarne la diffusione. Il quattordicesimo arcivescovo, Vespera Wardenhall, decise infine di collaborare con la famiglia di studiosi Wavelock e di avviare formalmente il Progetto Dea, creando un ricettacolo per la Dea nella speranza che tornasse nel mondo e ponesse fine a quella catastrofe." />
+
+    <String Key="StoryFra.Description.10401" Value="Il mondo ha dimenticato da tempo gli anni della Guerra contro i Demoni, quando collaboravamo per resistere ai mostri. Ora le nazioni hanno scatenato la guerra per desideri egoistici, portando sofferenza a ogni essere vivente. Dobbiamo invocare la discesa della Dea, porre fine a tutto questo caos e riportare nel mondo la fede e la pace..." />
+
+    <String Key="StoryFra.Description.10402" Value="Da quando la comandante Lily Aurelian si sacrificò per la fede nella Guerra contro i Demoni, la Dea non ha più risposto alle nostre preghiere. E lei, il corpo mortale che un tempo permise alla Dea di discendere brevemente, è ormai il nostro unico indizio. Chiediamo umilmente che l'Ordine ci affidi le sue spoglie sacre per poterle studiare..." />
+
+    <String Key="StoryFra.Description.10403" Value="Nel nome del Sole Sacro, le spoglie sacre di Lily vengono affidate alla famiglia Wavelock e ne viene estratto il sangue sacro per gli esperimenti di coltivazione del ricettacolo della Dea.\n-- Arcivescovo Vespera Wardenhall\nCalendario del Sole Sacro, 21 novembre 1187" />
+
+    <String Key="StoryFra.Description.10500" Value="Nell'anno 1198 del Calendario del Sole Sacro, la Guerra delle Sette Nazioni, iniziata dal Principato di Farus, durava ormai da 14 anni. Mentre studiava la resurrezione della Dea alla ricerca della salvezza, la famiglia Wavelock scoprì accidentalmente un metodo per creare artificialmente catastrofi mostruose. Alla fine, i Cavalieri della Dea, la Chiesa del Sole Sacro e la famiglia Wavelock decisero congiuntamente di porre fine alla guerra nel nome della «Punizione divina» e di ricostruire, dopo il conflitto, un sistema economico incentrato sulla caccia ai mostri, così da mantenere un governo stabile e duraturo." />
+
+    <String Key="StoryFra.Description.10501" Value="All'inizio del 1184, con la graduale diminuzione dei mostri, la frenesia della caccia che durava da quasi mezzo secolo cominciò a volgere al termine. Il Principato di Farus ospitava il maggior numero di gilde di cacciatori di mostri del continente, e quella attività rappresentava da tempo il principale pilastro economico del paese e la sua maggiore fonte di entrate fiscali. Quando il declino del settore provocò una depressione economica, nel principato scoppiarono disordini civili. Per deviare il conflitto interno, il Principato di Farus accusò la vicina Custer di aver occupato le sue risorse e i suoi territori e dichiarò apertamente guerra." />
+
+    <String Key="StoryFra.Description.10502" Value="«Quando abbiamo estratto il sangue sacro dalle spoglie di Lily, abbiamo scoperto con sorpresa che l'essenza del potere del Sole Sacro è estremamente simile a quella del caos. Le due forze agiscono sugli esseri viventi del mondo in forme che differiscono soltanto per purezza. Una è più stabile, ma priva di possibilità e cambiamento; l'altra è colma di infinite possibilità e variabili, ma rimane sempre instabile. In base a questa scoperta riteniamo del tutto possibile creare artificialmente dei mostri e persino coltivare delle streghe.»" />
+
+    <String Key="StoryFra.Description.10503" Value="«Sono trascorsi quattordici anni da quando il Principato di Farus dichiarò guerra a Custer. Le fiamme del conflitto hanno travolto sette nazioni e condannato ogni essere vivente alla sofferenza, mentre la speranza di resuscitare la Dea resta lontana. Con la testimonianza congiunta della famiglia Wavelock, dei Cavalieri della Dea e dell'Ordine del Sole Sacro, si delibera ora di dare priorità all'avvio del [Progetto Punizione divina], schierando Cristalli del Caos contro le principali nazioni belligeranti per porre fine a questa lunga guerra...» In calce alla risoluzione compaiono le firme della famiglia Wavelock, dei Cavalieri della Dea e dell'Ordine del Sole Sacro. La parte finale del documento include inoltre un'appendice in cui si annota sommariamente che, dopo la fine della guerra, sarà necessario continuare a provocare a lungo catastrofi su piccola scala per mantenere un sistema economico incentrato sulla caccia ai mostri." />
+
+    <String Key="StoryFra.Description.10600" Value="La principessa Alicia era amata da tutti e la sua voce possedeva un potere magico. Dall'età di otto anni viaggiò per l'intero continente su disposizione della famiglia Wavelock e della Chiesa del Sole Sacro, raccogliendo il potere dell'«amore» dell'umanità. Tutto questo serviva a preparare il rituale del risveglio della divinità." />
+
+    <String Key="StoryFra.Description.10601" Value="I risultati della ricerca dimostrano che l'amore e la fede sono estremamente simili nella loro essenza. Il rituale di discesa della Dea richiede un aumento esplosivo del potere della fede in un breve arco di tempo. Nel mondo attuale, anziché convincere le persone a credere nuovamente nella Dea, sarebbe più facile creare una diva amata da tutti..." />
+
+    <String Key="StoryFra.Description.10602" Value="Una vecchia lettera segreta recante lo stemma della famiglia Wavelock. La scrittura è ormai sbiadita, ma alcune parole sono ancora leggibili: «Dedicate ogni sforzo a crescere Alicia come una diva. Tentate di estrarre la magia delle sirene e di modificare la voce della principessa; l'Ordine vi assisterà, affinché tutto l'amore del mondo venga raccolto.» Nell'area della firma in fondo alla lettera compare una data: maggio 1235." />
+
+    <String Key="StoryFra.Description.10603" Value="Per garantire il successo del rituale, l'amore deve raggiungere il suo apice. La principessa Alicia inizierà una tournée continentale della durata di un anno e, durante ogni esibizione, inviterà pubblicamente tutti alla celebrazione. Questa festa di compleanno si terrà su una scala grandiosa senza precedenti..." />
+
+    <String Key="StoryFra.Description.10700" Value="Dall'inizio del Progetto Dea artificiale, nell'anno 1186 del Calendario del Sole Sacro, la famiglia Wavelock ha prodotto ogni trimestre un lotto di soggetti sperimentali destinati a diventare ricettacoli della Dea. Tutti vengono sottoposti a rigorosi addestramenti ed esami; i soggetti non idonei e i prodotti difettosi vengono infine distrutti insieme. Nessuno sa, però, che in quella notte di pioggia di dodici anni fa Thomas, il Raccoglitore di Cadaveri oppresso dal peccato, fece uscire di nascosto una bambina da quell'inferno..." />
+
+    <String Key="StoryFra.Description.10701" Value="Una pagina strappata dei registri sperimentali, nascosta tra i fascicoli e redatta con una grafia ordinata e gelida: soggetti sperimentali del lotto 184. In seguito agli esami, il n. 7 presenta un tasso di stabilità del 99%; i restanti 9 casi sono tutti fallimenti e saranno distrutti periodicamente secondo la procedura. Il capofamiglia ha dato personalmente al soggetto 184-7 il nome Alicia; benché il n. 184-3 sia sopravvissuto, i suoi parametri vitali sono deboli ed è stato contrassegnato come scarto. Data: 16 luglio 1234." />
+
+    <String Key="StoryFra.Description.10702" Value="Una pagina di diario ingiallita, scritta con mano tremante: «Ero responsabile della distruzione dei ricettacoli della Dea falliti dei Wavelock. Tutto ciò che potevo fare era permettere a quei bambini di andarsene con dignità. In una notte piovosa del 1234 udii un debole pianto provenire dal mucchio di cadaveri. Era il n. 184-3, ancora a malapena vivo. Lo affidai di nascosto a mio cugino perché lo crescesse. Per la sua sicurezza non lo rividi mai più. Conoscevo soltanto il suo nome, scelto in onore della più grande comandante dei Cavalieri della Dea. Ne ho salvato uno, eppure ho guardato innumerevoli bambini ridursi in cenere. Sono colpevole.»" />
+
+    <String Key="StoryFra.Description.10703" Value="Un cristallo perfettamente trasparente, al cui interno vortica senza sosta una densa nebbia viola. Avvicinandoti puoi udire accanto all'orecchio i deboli pianti e singhiozzi di innumerevoli bambini. È la manifestazione del rancore di generazioni di soggetti sperimentali falliti del ricettacolo della Dea, nonché la prova più innegabile del peccato della famiglia Wavelock..." />
+
+    <String Key="StoryFra.Description.10800" Value="La famiglia Wavelock sapeva bene che Alicia era al tempo stesso l'unico ricettacolo riuscito del Progetto Dea e la loro ultima carta per liberarsi dal controllo della Chiesa del Sole Sacro. Inizialmente Leon e i vertici della famiglia le offrirono attenzioni minuziose in nome del piano, tentando di plasmare, attraverso l'affetto familiare, l'onore e l'amore dell'intera città, una divinità che appartenesse soltanto a Wavelock. Nel corso dei lunghi anni, tuttavia, la finzione si intrecciò gradualmente con la sincerità. Alicia crebbe davvero circondata dall'amore e, proprio per questo, anche quando scoprì che sarebbe stata condotta all'altare, riuscì ad accettarlo di sua volontà..." />
+
+    <String Key="StoryFra.Description.10801" Value="«Proteggete Alicia con tutte le nostre forze. Donatele tutto l'amore del mondo. Usate l'amore come una catena per controllare questa futura divinità e liberarci dal dominio della Chiesa del Sole Sacro.»" />
+
+    <String Key="StoryFra.Description.10802" Value="«Porteremo davvero la principessa all'altare? Sorride e saluta ogni ricercatore, ricorda i compleanni delle domestiche e condivide con le guardie i dolci che riporta dalle tournée. All'inizio pensavo che questa gentilezza fosse soltanto un effetto collaterale necessario al piano. Ma se persino noi abbiamo iniziato a esitare, significa forse che da tempo non è più soltanto un ricettacolo? Che il Sole Sacro ci perdoni.»" />
+
+    <String Key="StoryFra.Description.10803" Value="«Le ho dato tutto quell'amore soltanto per il piano. Ma dopo più di dieci anni non riesco più a distinguere ciò che era recitato da ciò che era sincero. E ora, davanti a una simile conclusione, forse questa è la punizione che gli dèi hanno riservato per me...»" />
+
+    <String Key="StoryFra.Description.10900" Value="Nell'istante in cui la divinità di Alicia si risvegliò, l'Ordine tradì improvvisamente la famiglia Wavelock e i Cavalieri della Dea. Per imprigionare la Dea appena nata, levò le lame contro gli indifesi Wavelock. Vedendo morire davanti ai propri occhi i familiari più cari, l'amore estremo e il dolore straziante infransero in un attimo la volontà di Alicia. Il caos ne approfittò e divorò completamente la sua mente, facendo crollare fragorosamente la sua divinità. Alla fine, nella sua anima rimase un solo folle desiderio: che tutti i presenti venissero sepolti insieme a Wavelock. Quando l'unico ricettacolo della Dea collassò, la magia caotica formò un'imponente muraglia di nubi tempestose che circondò completamente l'isola. Nessuno poteva più andarsene..." />
+
+    <String Key="StoryFra.Description.10901" Value="«Il rituale è fallito... sta urlando dentro la mia testa! Quella magia potentissima che sgorga dalla Fortezza di Wavelock... è lei! Ha squarciato il cielo! La tempesta è il suo respiro e i mostri sono i suoi incubi! Siamo condannati... nessuno può fuggire da quest'isola... a meno che qualcuno non riesca a darle pace... a meno che non esista ancora un ricettacolo capace di contenere questa magia caotica...»" />
+
+    <String Key="StoryFra.Description.10902" Value="«L'Ordine ci ha traditi. Quando la Dea è discesa, hanno tentato di imprigionarla e hanno massacrato la famiglia Wavelock. La Dea appena nata è stata consumata dalla rabbia. Questo è il mio imperdonabile fallimento. Esaudirò il suo ultimo desiderio per espiare il mio peccato, fino alla morte.»" />
+
+    <String Key="StoryFra.Description.10903" Value="In questo cristallo baluginano i ricordi di Alicia: la gioia della prima esibizione sul palco, la felicità di sentirsi amata dai genitori, lo smarrimento provato davanti al destino che l'attendeva e, più intensa di ogni altra cosa, l'ira travolgente di aver visto l'Ordine assassinare i familiari a lei più cari! Quando tutte le emozioni si ritirarono come la marea, rimase soltanto la sua determinazione a distruggere ogni cosa..." />
+
+    <String Key="StoryFra.Description.11000" Value="Dopo che la tempesta ebbe sigillato l'isola, i sopravvissuti dell'accampamento rivissero la stessa mezzanotte ancora e ancora. La morte, il fallimento e l'epilogo del collasso venivano ricondotti all'inizio da una forza misteriosa, mentre soltanto frammenti di memoria si depositavano gradualmente all'interno del ciclo. La vera conclusione non consiste nel fuggire dalla tempesta, bensì nel far sì che un altro ricettacolo riconosca le proprie origini, accetti il destino intessuto di sangue sacro, caos e innumerevoli morti, e compia ciò a cui è destinato..." />
+
+    <String Key="StoryFra.Description.11001" Value="«Sono di nuovo all'accampamento. Tutto ricomincia. Quanti cicli ho già vissuto?»" />
+
+    <String Key="StoryFra.Description.11002" Value="«Mia cara compagna, ti prego: aiuta la me del passato ad accettare il destino e rimetti ogni cosa sul giusto cammino...»" />
+
+    <String Key="StoryFra.Description.11003" Value="«Continua a ripetere il ciclo, diventa più forte, salva me, salva quest'isola e salva te stessa.»" />
+
+    <String Key="StoryFra.Reward.10100" Value="Salute base +5%" />
+
+    <String Key="StoryFra.Reward.10200" Value="Salute base +5%" />
+
+    <String Key="StoryFra.Reward.10300" Value="Salute base +5%" />
+
+    <String Key="StoryFra.Reward.10400" Value="Sblocca l'arma &quot;Dominatore della Guerra&quot;" />
+
+    <String Key="StoryFra.Reward.10500" Value="Sblocca l'arma &quot;Dominatore della Morte&quot;" />
+
+    <String Key="StoryFra.Reward.10600" Value="Sblocca l'arma &quot;Dominatore della Conquista&quot;" />
+
+    <String Key="StoryFra.Reward.10700" Value="Sblocca l'arma &quot;Dominatore della Carestia&quot;" />
+
+    <String Key="StoryFra.Reward.10800" Value="Sblocca l'arma &quot;Cavaliere dello Scatto&quot;" />
+
+    <String Key="StoryFra.Reward.10900" Value="Sblocca le reliquie a doppio elemento" />
+
+    <String Key="StoryFra.Reward.11000" Value="Sblocca il componente d'arma &quot;Cuore della Fine&quot;" />
+
+  </Dictionary>
+
+</Dictionaries>

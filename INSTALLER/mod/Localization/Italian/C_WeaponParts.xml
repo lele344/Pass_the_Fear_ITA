@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="WeaponParts.Name.110141" Value="Esplosione del Loto cremisi" />
+
+    <String Key="WeaponParts.Name.110142" Value="Esplosione del Loto cremisi" />
+
+    <String Key="WeaponParts.Name.110143" Value="Esplosione del Loto cremisi" />
+
+    <String Key="WeaponParts.Name.110144" Value="Esplosione del Loto cremisi" />
+
+    <String Key="WeaponParts.Name.110151" Value="Propulsore d'ignizione" />
+
+    <String Key="WeaponParts.Name.110152" Value="Propulsore d'ignizione" />
+
+    <String Key="WeaponParts.Name.110153" Value="Propulsore d'ignizione" />
+
+    <String Key="WeaponParts.Name.110154" Value="Propulsore d'ignizione" />
+
+    <String Key="WeaponParts.Name.110161" Value="Devastazione" />
+
+    <String Key="WeaponParts.Name.110162" Value="Devastazione" />
+
+    <String Key="WeaponParts.Name.110163" Value="Devastazione" />
+
+    <String Key="WeaponParts.Name.110164" Value="Devastazione" />
+
+    <String Key="WeaponParts.Name.110171" Value="Divisione filamentosa" />
+
+    <String Key="WeaponParts.Name.110172" Value="Divisione filamentosa" />
+
+    <String Key="WeaponParts.Name.110173" Value="Divisione filamentosa" />
+
+    <String Key="WeaponParts.Name.110174" Value="Divisione filamentosa" />
+
+    <String Key="WeaponParts.Name.110181" Value="Crescita selvaggia" />
+
+    <String Key="WeaponParts.Name.110182" Value="Crescita selvaggia" />
+
+    <String Key="WeaponParts.Name.110183" Value="Crescita selvaggia" />
+
+    <String Key="WeaponParts.Name.110184" Value="Crescita selvaggia" />
+
+    <String Key="WeaponParts.Name.110191" Value="Piaga furiosa" />
+
+    <String Key="WeaponParts.Name.110192" Value="Piaga furiosa" />
+
+    <String Key="WeaponParts.Name.110193" Value="Piaga furiosa" />
+
+    <String Key="WeaponParts.Name.110194" Value="Piaga furiosa" />
+
+    <String Key="WeaponParts.Name.110201" Value="Silenzio di morte" />
+
+    <String Key="WeaponParts.Name.110202" Value="Silenzio di morte" />
+
+    <String Key="WeaponParts.Name.110203" Value="Silenzio di morte" />
+
+    <String Key="WeaponParts.Name.110204" Value="Silenzio di morte" />
+
+    <String Key="WeaponParts.Name.110251" Value="Morte imminente" />
+
+    <String Key="WeaponParts.Name.110252" Value="Morte imminente" />
+
+    <String Key="WeaponParts.Name.110253" Value="Morte imminente" />
+
+    <String Key="WeaponParts.Name.110254" Value="Morte imminente" />
+
+    <String Key="WeaponParts.Name.110261" Value="Desolazione" />
+
+    <String Key="WeaponParts.Name.110262" Value="Desolazione" />
+
+    <String Key="WeaponParts.Name.110263" Value="Desolazione" />
+
+    <String Key="WeaponParts.Name.110264" Value="Desolazione" />
+
+    <String Key="WeaponParts.Name.110281" Value="Sovraccarico" />
+
+    <String Key="WeaponParts.Name.110282" Value="Sovraccarico" />
+
+    <String Key="WeaponParts.Name.110283" Value="Sovraccarico" />
+
+    <String Key="WeaponParts.Name.110284" Value="Sovraccarico" />
+
+    <String Key="WeaponParts.Name.110291" Value="Sparatore elettrico" />
+
+    <String Key="WeaponParts.Name.110292" Value="Sparatore elettrico" />
+
+    <String Key="WeaponParts.Name.110293" Value="Sparatore elettrico" />
+
+    <String Key="WeaponParts.Name.110294" Value="Sparatore elettrico" />
+
+    <String Key="WeaponParts.Name.110301" Value="Scintilla rapida" />
+
+    <String Key="WeaponParts.Name.110302" Value="Scintilla rapida" />
+
+    <String Key="WeaponParts.Name.110303" Value="Scintilla rapida" />
+
+    <String Key="WeaponParts.Name.110304" Value="Scintilla rapida" />
+
+    <String Key="WeaponParts.Name.110311" Value="Fusione elettrificata" />
+
+    <String Key="WeaponParts.Name.110312" Value="Fusione elettrificata" />
+
+    <String Key="WeaponParts.Name.110313" Value="Fusione elettrificata" />
+
+    <String Key="WeaponParts.Name.110314" Value="Fusione elettrificata" />
+
+    <String Key="WeaponParts.Name.110321" Value="Punta della Spina del tuono" />
+
+    <String Key="WeaponParts.Name.110322" Value="Punta della Spina del tuono" />
+
+    <String Key="WeaponParts.Name.110323" Value="Punta della Spina del tuono" />
+
+    <String Key="WeaponParts.Name.110324" Value="Punta della Spina del tuono" />
+
+    <String Key="WeaponParts.Name.110331" Value="Punta di freccia elettrificata" />
+
+    <String Key="WeaponParts.Name.110332" Value="Punta di freccia elettrificata" />
+
+    <String Key="WeaponParts.Name.110333" Value="Punta di freccia elettrificata" />
+
+    <String Key="WeaponParts.Name.110334" Value="Punta di freccia elettrificata" />
+
+    <String Key="WeaponParts.Name.110341" Value="Canna caricata" />
+
+    <String Key="WeaponParts.Name.110342" Value="Canna caricata" />
+
+    <String Key="WeaponParts.Name.110343" Value="Canna caricata" />
+
+    <String Key="WeaponParts.Name.110344" Value="Canna caricata" />
+
+    <String Key="WeaponParts.Name.110351" Value="Fenice" />
+
+    <String Key="WeaponParts.Name.110352" Value="Fenice" />
+
+    <String Key="WeaponParts.Name.110353" Value="Fenice" />
+
+    <String Key="WeaponParts.Name.110354" Value="Fenice" />
+
+    <String Key="WeaponParts.Name.110361" Value="Impulso ardente" />
+
+    <String Key="WeaponParts.Name.110362" Value="Impulso ardente" />
+
+    <String Key="WeaponParts.Name.110363" Value="Impulso ardente" />
+
+    <String Key="WeaponParts.Name.110364" Value="Impulso ardente" />
+
+    <String Key="WeaponParts.Name.110371" Value="Riscaldatore rapido" />
+
+    <String Key="WeaponParts.Name.110372" Value="Riscaldatore rapido" />
+
+    <String Key="WeaponParts.Name.110373" Value="Riscaldatore rapido" />
+
+    <String Key="WeaponParts.Name.110374" Value="Riscaldatore rapido" />
+
+    <String Key="WeaponParts.Name.110381" Value="Sfera di fuoco" />
+
+    <String Key="WeaponParts.Name.110382" Value="Sfera di fuoco" />
+
+    <String Key="WeaponParts.Name.110383" Value="Sfera di fuoco" />
+
+    <String Key="WeaponParts.Name.110384" Value="Sfera di fuoco" />
+
+    <String Key="WeaponParts.Name.110391" Value="Dardo di fuoco" />
+
+    <String Key="WeaponParts.Name.110392" Value="Dardo di fuoco" />
+
+    <String Key="WeaponParts.Name.110393" Value="Dardo di fuoco" />
+
+    <String Key="WeaponParts.Name.110394" Value="Dardo di fuoco" />
+
+    <String Key="WeaponParts.Name.110401" Value="Fuoco del caos" />
+
+    <String Key="WeaponParts.Name.110402" Value="Fuoco del caos" />
+
+    <String Key="WeaponParts.Name.110403" Value="Fuoco del caos" />
+
+    <String Key="WeaponParts.Name.110404" Value="Fuoco del caos" />
+
+    <String Key="WeaponParts.Name.110411" Value="Replica del Signore Oscuro" />
+
+    <String Key="WeaponParts.Name.110412" Value="Replica del Signore Oscuro" />
+
+    <String Key="WeaponParts.Name.110413" Value="Replica del Signore Oscuro" />
+
+    <String Key="WeaponParts.Name.110414" Value="Replica del Signore Oscuro" />
+
+    <String Key="WeaponParts.Name.110421" Value="Cercatore di tesori" />
+
+    <String Key="WeaponParts.Name.110422" Value="Cercatore di tesori" />
+
+    <String Key="WeaponParts.Name.110423" Value="Cercatore di tesori" />
+
+    <String Key="WeaponParts.Name.110424" Value="Cercatore di tesori" />
+
+    <String Key="WeaponParts.Name.110431" Value="Canna d'epoca" />
+
+    <String Key="WeaponParts.Name.110432" Value="Canna d'epoca" />
+
+    <String Key="WeaponParts.Name.110433" Value="Canna d'epoca" />
+
+    <String Key="WeaponParts.Name.110434" Value="Canna d'epoca" />
+
+    <String Key="WeaponParts.Name.110441" Value="Ornamento a zampa di gatto" />
+
+    <String Key="WeaponParts.Name.110442" Value="Ornamento a zampa di gatto" />
+
+    <String Key="WeaponParts.Name.110443" Value="Ornamento a zampa di gatto" />
+
+    <String Key="WeaponParts.Name.110444" Value="Ornamento a zampa di gatto" />
+
+    <String Key="WeaponParts.Name.110451" Value="Cacciademoni" />
+
+    <String Key="WeaponParts.Name.110452" Value="Cacciademoni" />
+
+    <String Key="WeaponParts.Name.110453" Value="Cacciademoni" />
+
+    <String Key="WeaponParts.Name.110454" Value="Cacciademoni" />
+
+    <String Key="WeaponParts.Name.110461" Value="Rompighiaccio" />
+
+    <String Key="WeaponParts.Name.110462" Value="Rompighiaccio" />
+
+    <String Key="WeaponParts.Name.110463" Value="Rompighiaccio" />
+
+    <String Key="WeaponParts.Name.110464" Value="Rompighiaccio" />
+
+    <String Key="WeaponParts.Name.110471" Value="Giada di neve" />
+
+    <String Key="WeaponParts.Name.110472" Value="Giada di neve" />
+
+    <String Key="WeaponParts.Name.110473" Value="Giada di neve" />
+
+    <String Key="WeaponParts.Name.110474" Value="Giada di neve" />
+
+    <String Key="WeaponParts.Name.110481" Value="Guardia d'acciaio ardente" />
+
+    <String Key="WeaponParts.Name.110482" Value="Guardia d'acciaio ardente" />
+
+    <String Key="WeaponParts.Name.110483" Value="Guardia d'acciaio ardente" />
+
+    <String Key="WeaponParts.Name.110484" Value="Guardia d'acciaio ardente" />
+
+    <String Key="WeaponParts.Name.110491" Value="Occhio infallibile" />
+
+    <String Key="WeaponParts.Name.110492" Value="Occhio infallibile" />
+
+    <String Key="WeaponParts.Name.110493" Value="Occhio infallibile" />
+
+    <String Key="WeaponParts.Name.110494" Value="Occhio infallibile" />
+
+    <String Key="WeaponParts.Name.110501" Value="Emissario del gelo" />
+
+    <String Key="WeaponParts.Name.110502" Value="Emissario del gelo" />
+
+    <String Key="WeaponParts.Name.110503" Value="Emissario del gelo" />
+
+    <String Key="WeaponParts.Name.110504" Value="Emissario del gelo" />
+
+    <String Key="WeaponParts.Name.110511" Value="Gelo fulmineo" />
+
+    <String Key="WeaponParts.Name.110512" Value="Gelo fulmineo" />
+
+    <String Key="WeaponParts.Name.110513" Value="Gelo fulmineo" />
+
+    <String Key="WeaponParts.Name.110514" Value="Gelo fulmineo" />
+
+    <String Key="WeaponParts.Name.110521" Value="Spezzabaluardo" />
+
+    <String Key="WeaponParts.Name.110522" Value="Spezzabaluardo" />
+
+    <String Key="WeaponParts.Name.110523" Value="Spezzabaluardo" />
+
+    <String Key="WeaponParts.Name.110524" Value="Spezzabaluardo" />
+
+    <String Key="WeaponParts.Name.110531" Value="Caricatore pesante" />
+
+    <String Key="WeaponParts.Name.110532" Value="Caricatore pesante" />
+
+    <String Key="WeaponParts.Name.110533" Value="Caricatore pesante" />
+
+    <String Key="WeaponParts.Name.110534" Value="Caricatore pesante" />
+
+    <String Key="WeaponParts.Name.110541" Value="Inverno profondo" />
+
+    <String Key="WeaponParts.Name.110542" Value="Inverno profondo" />
+
+    <String Key="WeaponParts.Name.110543" Value="Inverno profondo" />
+
+    <String Key="WeaponParts.Name.110544" Value="Inverno profondo" />
+
+    <String Key="WeaponParts.Name.110551" Value="Megameteora" />
+
+    <String Key="WeaponParts.Name.110552" Value="Megameteora" />
+
+    <String Key="WeaponParts.Name.110553" Value="Megameteora" />
+
+    <String Key="WeaponParts.Name.110554" Value="Megameteora" />
+
+    <String Key="WeaponParts.Name.110561" Value="Shock dell'anima" />
+
+    <String Key="WeaponParts.Name.110562" Value="Shock dell'anima" />
+
+    <String Key="WeaponParts.Name.110563" Value="Shock dell'anima" />
+
+    <String Key="WeaponParts.Name.110564" Value="Shock dell'anima" />
+
+    <String Key="WeaponParts.Name.110571" Value="Dispersione" />
+
+    <String Key="WeaponParts.Name.110572" Value="Dispersione" />
+
+    <String Key="WeaponParts.Name.110573" Value="Dispersione" />
+
+    <String Key="WeaponParts.Name.110574" Value="Dispersione" />
+
+    <String Key="WeaponParts.Name.110581" Value="Pastoso" />
+
+    <String Key="WeaponParts.Name.110582" Value="Pastoso" />
+
+    <String Key="WeaponParts.Name.110583" Value="Pastoso" />
+
+    <String Key="WeaponParts.Name.110584" Value="Pastoso" />
+
+    <String Key="WeaponParts.Name.110591" Value="Rinascita" />
+
+    <String Key="WeaponParts.Name.110592" Value="Rinascita" />
+
+    <String Key="WeaponParts.Name.110593" Value="Rinascita" />
+
+    <String Key="WeaponParts.Name.110594" Value="Rinascita" />
+
+    <String Key="WeaponParts.Name.110601" Value="Cicatrice corrosiva" />
+
+    <String Key="WeaponParts.Name.110602" Value="Cicatrice corrosiva" />
+
+    <String Key="WeaponParts.Name.110603" Value="Cicatrice corrosiva" />
+
+    <String Key="WeaponParts.Name.110604" Value="Cicatrice corrosiva" />
+
+    <String Key="WeaponParts.Name.110611" Value="Cuore della Fine" />
+
+    <String Key="WeaponParts.Name.110612" Value="Cuore della Fine" />
+
+    <String Key="WeaponParts.Name.110613" Value="Cuore della Fine" />
+
+    <String Key="WeaponParts.Name.110614" Value="Cuore della Fine" />
+
+    <String Key="WeaponParts.Name.110651" Value="Bobina magnetica" />
+
+    <String Key="WeaponParts.Name.110652" Value="Bobina magnetica" />
+
+    <String Key="WeaponParts.Name.110653" Value="Bobina magnetica" />
+
+    <String Key="WeaponParts.Name.110654" Value="Bobina magnetica" />
+
+    <String Key="WeaponParts.Name.110661" Value="Ferro forgiato" />
+
+    <String Key="WeaponParts.Name.110662" Value="Ferro forgiato" />
+
+    <String Key="WeaponParts.Name.110663" Value="Ferro forgiato" />
+
+    <String Key="WeaponParts.Name.110664" Value="Ferro forgiato" />
+
+    <String Key="WeaponParts.Name.110671" Value="Fiamma della calamità" />
+
+    <String Key="WeaponParts.Name.110672" Value="Fiamma della calamità" />
+
+    <String Key="WeaponParts.Name.110673" Value="Fiamma della calamità" />
+
+    <String Key="WeaponParts.Name.110674" Value="Fiamma della calamità" />
+
+    <String Key="WeaponParts.Name.110681" Value="Raffica" />
+
+    <String Key="WeaponParts.Name.110682" Value="Raffica" />
+
+    <String Key="WeaponParts.Name.110683" Value="Raffica" />
+
+    <String Key="WeaponParts.Name.110684" Value="Raffica" />
+
+    <String Key="WeaponParts.Name.110691" Value="Ghiaccio solido" />
+
+    <String Key="WeaponParts.Name.110692" Value="Ghiaccio solido" />
+
+    <String Key="WeaponParts.Name.110693" Value="Ghiaccio solido" />
+
+    <String Key="WeaponParts.Name.110694" Value="Ghiaccio solido" />
+
+    <String Key="WeaponParts.Name.110701" Value="Re delle nevi" />
+
+    <String Key="WeaponParts.Name.110702" Value="Re delle nevi" />
+
+    <String Key="WeaponParts.Name.110703" Value="Re delle nevi" />
+
+    <String Key="WeaponParts.Name.110704" Value="Re delle nevi" />
+
+    <String Key="WeaponParts.Name.110711" Value="Gravità" />
+
+    <String Key="WeaponParts.Name.110712" Value="Gravità" />
+
+    <String Key="WeaponParts.Name.110713" Value="Gravità" />
+
+    <String Key="WeaponParts.Name.110714" Value="Gravità" />
+
+    <String Key="WeaponParts.Name.110721" Value="Comune" />
+
+    <String Key="WeaponParts.Name.110722" Value="Raro" />
+
+    <String Key="WeaponParts.Name.110723" Value="Epico" />
+
+    <String Key="WeaponParts.Name.110724" Value="Leggendario" />
+
+    <String Key="WeaponParts.Name.110731" Value="Cannone ad aria" />
+
+    <String Key="WeaponParts.Name.110732" Value="Cannone ad aria" />
+
+    <String Key="WeaponParts.Name.110733" Value="Cannone ad aria" />
+
+    <String Key="WeaponParts.Name.110734" Value="Cannone ad aria" />
+
+    <String Key="WeaponParts.Name.110741" Value="Foglia spirituale" />
+
+    <String Key="WeaponParts.Name.110742" Value="Foglia spirituale" />
+
+    <String Key="WeaponParts.Name.110743" Value="Foglia spirituale" />
+
+    <String Key="WeaponParts.Name.110744" Value="Foglia spirituale" />
+
+    <String Key="WeaponParts.Name.110755" Value="Annientamento" />
+
+    <String Key="WeaponParts.Name.110765" Value="Calamità" />
+
+    <String Key="WeaponParts.Name.110775" Value="Gola" />
+
+    <String Key="WeaponParts.Name.110785" Value="Loto cremisi" />
+
+    <String Key="WeaponParts.Name.110795" Value="Assassino del mulino" />
+
+    <String Key="WeaponParts.Name.110811" Value="Avanguardia" />
+
+    <String Key="WeaponParts.Name.110812" Value="Avanguardia" />
+
+    <String Key="WeaponParts.Name.110813" Value="Avanguardia" />
+
+    <String Key="WeaponParts.Name.110814" Value="Avanguardia" />
+
+  </Dictionary>
+
+</Dictionaries>

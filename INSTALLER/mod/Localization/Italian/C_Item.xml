@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Item.Name.31" Value="Reliquia non identificata" />
+
+    <String Key="Item.Name.32" Value="Carta dei tarocchi non identificata" />
+
+    <String Key="Item.Name.33" Value="Reliquia epica non identificata" />
+
+    <String Key="Item.Name.34" Value="Reliquia leggendaria non identificata" />
+
+    <String Key="Item.Name.35" Value="Arma non identificata" />
+
+    <String Key="Item.Name.36" Value="Componente d'arma non identificato" />
+
+    <String Key="Item.Name.37" Value="Arma epica non identificata" />
+
+    <String Key="Item.Name.38" Value="Arma leggendaria non identificata" />
+
+    <String Key="Item.Name.39" Value="Componente d'arma epico non identificato" />
+
+    <String Key="Item.Name.40" Value="Componente d'arma leggendario non identificato" />
+
+    <String Key="Item.Name.7001" Value="Pozione curativa" />
+
+    <String Key="Item.Name.7002" Value="Pozione curativa superiore" />
+
+    <String Key="Item.Name.7101" Value="Pozione della cadenza di fuoco" />
+
+    <String Key="Item.Name.7102" Value="Pozione della ricarica" />
+
+    <String Key="Item.Name.7103" Value="Pozione dell'armatura" />
+
+    <String Key="Item.Name.7104" Value="Pozione del ghepardo" />
+
+    <String Key="Item.Name.7105" Value="Pozione della probabilità di critico" />
+
+    <String Key="Item.Name.7106" Value="Pozione dei danni critici" />
+
+    <String Key="Item.Name.7107" Value="Pozione dei danni finali" />
+
+    <String Key="Item.Name.7108" Value="Pozione della Punizione" />
+
+    <String Key="Item.Name.7109" Value="Pozione di Mida" />
+
+    <String Key="Item.Name.7110" Value="Pozione dei proiettili" />
+
+    <String Key="Item.Name.7111" Value="Pozione della Brace" />
+
+    <String Key="Item.Name.7112" Value="Pozione della Crescita" />
+
+    <String Key="Item.Name.7113" Value="Pozione fisica" />
+
+    <String Key="Item.Name.7114" Value="Pozione del gelo" />
+
+    <String Key="Item.Name.7115" Value="Pozione elettrica" />
+
+    <String Key="Item.Name.7116" Value="Pozione acida" />
+
+    <String Key="Item.Name.7117" Value="Pozione del fuoco" />
+
+    <String Key="Item.Name.7201" Value="Pozione del desiderio" />
+
+    <String Key="Item.Name.7202" Value="Pozione del desiderio" />
+
+    <String Key="Item.Name.7203" Value="Pozione del desiderio" />
+
+    <String Key="Item.Name.7301" Value="Pozione di Mida inferiore" />
+
+    <String Key="Item.Name.7302" Value="Pozione di Mida superiore" />
+
+    <String Key="Item.Name.7303" Value="Pozione di Mida leggendaria" />
+
+    <String Key="Item.Name.7304" Value="Pozione rara" />
+
+    <String Key="Item.Name.7305" Value="Pozione epica" />
+
+    <String Key="Item.Name.7306" Value="Pozione leggendaria" />
+
+    <String Key="Item.Name.7307" Value="Pozione della replica" />
+
+    <String Key="Item.Name.7308" Value="Pozione della pietrificazione" />
+
+    <String Key="Item.Name.7309" Value="Pozione della strega" />
+
+    <String Key="Item.Name.7310" Value="Pozione dell'esplorazione" />
+
+    <String Key="Item.Name.7311" Value="Pozione dell'assimilazione" />
+
+    <String Key="Item.Name.7312" Value="Pozione elementale" />
+
+    <String Key="Item.Name.7313" Value="Pozione prismatica" />
+
+    <String Key="Item.Name.7314" Value="Martello leggendario" />
+
+    <String Key="Item.Name.7315" Value="Pozione della reliquia casuale" />
+
+    <String Key="Item.Name.7316" Value="Pozione della reliquia fisica" />
+
+    <String Key="Item.Name.7317" Value="Pozione della reliquia di gelo" />
+
+    <String Key="Item.Name.7318" Value="Pozione della reliquia elettrica" />
+
+    <String Key="Item.Name.7319" Value="Pozione della reliquia acida" />
+
+    <String Key="Item.Name.7320" Value="Pozione della reliquia di fuoco" />
+
+    <String Key="Item.Name.7321" Value="Pozione della reliquia generica" />
+
+    <String Key="Item.Introduce.31" Value="Scegli una reliquia." />
+
+    <String Key="Item.Introduce.32" Value="Scegli una carta dei tarocchi." />
+
+    <String Key="Item.Introduce.33" Value="Scegli una reliquia &lt;color=#b41cf4&gt;epica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.34" Value="Scegli una reliquia &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.35" Value="Scegli un'arma." />
+
+    <String Key="Item.Introduce.36" Value="Scegli un componente d'arma." />
+
+    <String Key="Item.Introduce.37" Value="Scegli un'arma &lt;color=#b41cf4&gt;epica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.38" Value="Scegli un'arma &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.39" Value="Scegli un componente d'arma &lt;color=#b41cf4&gt;epico&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.40" Value="Scegli un componente d'arma &lt;color=#f4a51c&gt;leggendario&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7001" Value="Ripristina il 20% della salute" />
+
+    <String Key="Item.Introduce.7002" Value="Ripristina il 50% della salute" />
+
+    <String Key="Item.Introduce.7101" Value="Cadenza di fuoco permanente +20%." />
+
+    <String Key="Item.Introduce.7102" Value="Velocità di ricarica permanente +20%." />
+
+    <String Key="Item.Introduce.7103" Value="Armatura +20." />
+
+    <String Key="Item.Introduce.7104" Value="Velocità di movimento permanente +20%." />
+
+    <String Key="Item.Introduce.7105" Value="Probabilità di critico permanente +10%." />
+
+    <String Key="Item.Introduce.7106" Value="Danni critici permanenti +20%." />
+
+    <String Key="Item.Introduce.7107" Value="Danni finali permanenti +20%." />
+
+    <String Key="Item.Introduce.7108" Value="Probabilità di &lt;link=\&quot;9034\&quot;&gt;Punizione&lt;/link&gt; permanente +20%." />
+
+    <String Key="Item.Introduce.7109" Value="Monete ottenute +10%." />
+
+    <String Key="Item.Introduce.7110" Value="Proiettili permanenti +2." />
+
+    <String Key="Item.Introduce.7111" Value="Accumuli di &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt; +10." />
+
+    <String Key="Item.Introduce.7112" Value="Accumuli di &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt; +10." />
+
+    <String Key="Item.Introduce.7113" Value="Probabilità di ottenere reliquie &lt;color=#e92f2f&gt;fisiche&lt;/color&gt; +10%" />
+
+    <String Key="Item.Introduce.7114" Value="Probabilità di ottenere reliquie di &lt;color=#11f7ef&gt;gelo&lt;/color&gt; +10%" />
+
+    <String Key="Item.Introduce.7115" Value="Probabilità di ottenere reliquie &lt;color=#f7e301&gt;elettriche&lt;/color&gt; +10%" />
+
+    <String Key="Item.Introduce.7116" Value="Probabilità di ottenere reliquie &lt;color=#3dda4f&gt;acide&lt;/color&gt; +10%" />
+
+    <String Key="Item.Introduce.7117" Value="Probabilità di ottenere reliquie di &lt;color=#f44f06&gt;fuoco&lt;/color&gt; +10%" />
+
+    <String Key="Item.Introduce.7201" Value="Realtà intessuta dall'illusione." />
+
+    <String Key="Item.Introduce.7202" Value="Realtà intessuta dall'illusione." />
+
+    <String Key="Item.Introduce.7203" Value="Realtà intessuta dall'illusione." />
+
+    <String Key="Item.Introduce.7301" Value="Distruggi la reliquia di qualità più bassa; ricevi una reliquia &lt;color=#1c77f4&gt;rara&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7302" Value="Distruggi la reliquia di qualità più bassa; ricevi una reliquia &lt;color=#b41cf4&gt;epica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7303" Value="Distruggi la reliquia di qualità più bassa; ricevi una reliquia &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7304" Value="Aggiorna il negozio; tutte le merci diventano di qualità &lt;color=#1c77f4&gt;rara&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7305" Value="Aggiorna il negozio; tutte le merci diventano di qualità &lt;color=#b41cf4&gt;epica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7306" Value="Aggiorna il negozio; tutte le merci diventano di qualità &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7307" Value="Ottieni una copia di una delle tue reliquie." />
+
+    <String Key="Item.Introduce.7308" Value="Blocca completamente la prossima istanza di danno." />
+
+    <String Key="Item.Introduce.7309" Value="Nella prossima battaglia, danni +50%, danni subiti +100%." />
+
+    <String Key="Item.Introduce.7310" Value="Scegli 1 fra 3 reliquie dell'elemento che possiedi in maggior quantità." />
+
+    <String Key="Item.Introduce.7311" Value="Aggiorna il negozio; tutte le merci corrispondono all'elemento dell'arma principale." />
+
+    <String Key="Item.Introduce.7312" Value="Distruggi 1 reliquia nell'inventario. Per il resto della partita, probabilità di ottenere reliquie dello stesso elemento +10%." />
+
+    <String Key="Item.Introduce.7313" Value="Ottieni permanentemente +2% ai danni finali per ogni diverso elemento delle reliquie che possiedi." />
+
+    <String Key="Item.Introduce.7314" Value="Distruggi 1 reliquia nell'inventario. Ottieni permanentemente il suo effetto." />
+
+    <String Key="Item.Introduce.7315" Value="Ottieni una reliquia casuale." />
+
+    <String Key="Item.Introduce.7316" Value="Scegli una reliquia &lt;color=#e92f2f&gt;fisica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7317" Value="Scegli una reliquia di &lt;color=#11f7ef&gt;gelo&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7318" Value="Scegli una reliquia &lt;color=#f7e301&gt;elettrica&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7319" Value="Scegli una reliquia &lt;color=#3dda4f&gt;acida&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7320" Value="Scegli una reliquia di &lt;color=#f44f06&gt;fuoco&lt;/color&gt;." />
+
+    <String Key="Item.Introduce.7321" Value="Scegli una reliquia generica." />
+
+    <String Key="Item.UnlockCondition.100225" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.100255" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.100285" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.100315" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.100345" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.110615" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41001" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41002" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41003" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41004" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41005" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41006" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41007" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41008" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41009" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41010" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41011" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41012" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41013" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41014" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41015" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41016" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41017" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41018" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41019" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41020" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41021" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41022" Value="Si sblocca completando una partita con la carta dei tarocchi corrispondente." />
+
+    <String Key="Item.UnlockCondition.41176" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41177" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41178" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41179" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41180" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41181" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41182" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41183" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41184" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+    <String Key="Item.UnlockCondition.41185" Value="Si sblocca tramite gli Appunti del cacciatore." />
+
+  </Dictionary>
+
+</Dictionaries>

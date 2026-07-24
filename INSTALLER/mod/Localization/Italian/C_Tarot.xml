@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Tarot.Name.42011" Value="Il Matto" />
+
+    <String Key="Tarot.Name.42012" Value="Il Matto (Rovescio)" />
+
+    <String Key="Tarot.Name.42021" Value="Il Mago" />
+
+    <String Key="Tarot.Name.42022" Value="Il Mago (Rovescio)" />
+
+    <String Key="Tarot.Name.42031" Value="La Papessa" />
+
+    <String Key="Tarot.Name.42032" Value="La Papessa (Rovescio)" />
+
+    <String Key="Tarot.Name.42041" Value="L'Imperatrice" />
+
+    <String Key="Tarot.Name.42042" Value="L'Imperatrice (Rovescio)" />
+
+    <String Key="Tarot.Name.42051" Value="L'Imperatore" />
+
+    <String Key="Tarot.Name.42052" Value="L'Imperatore (Rovescio)" />
+
+    <String Key="Tarot.Name.42061" Value="Il Papa" />
+
+    <String Key="Tarot.Name.42062" Value="Il Papa (Rovescio)" />
+
+    <String Key="Tarot.Name.42071" Value="Gli Amanti" />
+
+    <String Key="Tarot.Name.42072" Value="Gli Amanti (Rovescio)" />
+
+    <String Key="Tarot.Name.42081" Value="Il Carro" />
+
+    <String Key="Tarot.Name.42082" Value="Il Carro (Rovescio)" />
+
+    <String Key="Tarot.Name.42091" Value="La Forza" />
+
+    <String Key="Tarot.Name.42092" Value="La Forza (Rovescio)" />
+
+    <String Key="Tarot.Name.42101" Value="L'Eremita" />
+
+    <String Key="Tarot.Name.42102" Value="L'Eremita (Rovescio)" />
+
+    <String Key="Tarot.Name.42111" Value="La Ruota della Fortuna" />
+
+    <String Key="Tarot.Name.42112" Value="La Ruota della Fortuna (Rovescio)" />
+
+    <String Key="Tarot.Name.42121" Value="La Giustizia" />
+
+    <String Key="Tarot.Name.42122" Value="La Giustizia (Rovescio)" />
+
+    <String Key="Tarot.Name.42131" Value="L'Appeso" />
+
+    <String Key="Tarot.Name.42132" Value="L'Appeso (Rovescio)" />
+
+    <String Key="Tarot.Name.42141" Value="La Morte" />
+
+    <String Key="Tarot.Name.42142" Value="La Morte (Rovescio)" />
+
+    <String Key="Tarot.Name.42151" Value="La Temperanza" />
+
+    <String Key="Tarot.Name.42152" Value="La Temperanza (Rovescio)" />
+
+    <String Key="Tarot.Name.42161" Value="Il Diavolo" />
+
+    <String Key="Tarot.Name.42162" Value="Il Diavolo (Rovescio)" />
+
+    <String Key="Tarot.Name.42171" Value="La Torre" />
+
+    <String Key="Tarot.Name.42172" Value="La Torre (Rovescio)" />
+
+    <String Key="Tarot.Name.42181" Value="La Stella" />
+
+    <String Key="Tarot.Name.42182" Value="La Stella (Rovescio)" />
+
+    <String Key="Tarot.Name.42191" Value="La Luna" />
+
+    <String Key="Tarot.Name.42192" Value="La Luna (Rovescio)" />
+
+    <String Key="Tarot.Name.42201" Value="Il Sole" />
+
+    <String Key="Tarot.Name.42202" Value="Il Sole (Rovescio)" />
+
+    <String Key="Tarot.Name.42211" Value="Il Giudizio" />
+
+    <String Key="Tarot.Name.42212" Value="Il Giudizio (Rovescio)" />
+
+    <String Key="Tarot.Name.42221" Value="Il Mondo" />
+
+    <String Key="Tarot.Name.42222" Value="Il Mondo (Rovescio)" />
+
+    <String Key="Tarot.Description.42011" Value="I tuoi effetti di &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt; si attivano 1 volta aggiuntiva." />
+
+    <String Key="Tarot.Description.42012" Value="Quando smantelli una reliquia con &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;: attiva due volte tutti i tuoi effetti di &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42021" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9031\&quot;&gt;[Primo colpo]&lt;/link&gt;&lt;/color&gt;: si trasforma in un proiettile magico. I nemici colpiti diventano &lt;color=#d6b85b&gt;conigli&lt;/color&gt; per 2 secondi.\nInfliggi il 50% di danni aggiuntivi ai &lt;color=#d6b85b&gt;conigli&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42022" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9031\&quot;&gt;[Primo colpo]&lt;/link&gt;&lt;/color&gt;: si trasforma in un proiettile magico. I nemici colpiti diventano &lt;color=#d6b85b&gt;conigli&lt;/color&gt; per 2 secondi.\nInfliggi il 100% di danni aggiuntivi ai &lt;color=#d6b85b&gt;conigli&lt;/color&gt;.\nAttenzione: talvolta i proiettili magici possono ritorcersi contro di te, facendoti perdere tutti i proiettili." />
+
+    <String Key="Tarot.Description.42031" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]:&lt;/link&gt;&lt;/color&gt; ripristina il 10% della salute.\nIl 20% delle cure in eccesso viene convertito in altrettanti accumuli di &lt;color=#d6b85b&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42032" Value="Le cure in eccesso vengono convertite nel doppio dell'&lt;color=#d6b85b&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42041" Value="Ogni volta che &lt;color=#d6b85b&gt;smantelli&lt;/color&gt; un oggetto, hai il 25% di probabilità di ricevere un oggetto dello stesso tipo." />
+
+    <String Key="Tarot.Description.42042" Value="Ogni volta che &lt;color=#d6b85b&gt;smantelli&lt;/color&gt; un oggetto, hai il 15% di probabilità di ricevere un oggetto dello stesso tipo e di qualità non inferiore a quello smantellato." />
+
+    <String Key="Tarot.Description.42051" Value="Tutta la probabilità di critico ottenuta da altre fonti raddoppia.\nMetà della probabilità di critico in eccesso viene convertita in altrettanti danni critici." />
+
+    <String Key="Tarot.Description.42052" Value="I tuoi danni critici base diventano dinamici e variano dal 200% al 450%." />
+
+    <String Key="Tarot.Description.42061" Value="Contrassegni come &lt;color=#d6b85b&gt;[Eretico]&lt;/color&gt; il nemico con più salute finché non muore. Danneggiare un &lt;color=#d6b85b&gt;[Eretico]&lt;/color&gt; infligge inoltre &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; pari alla metà dei danni inflitti." />
+
+    <String Key="Tarot.Description.42062" Value="Contrassegni come &lt;color=#d6b85b&gt;[Eretico]&lt;/color&gt; il nemico con più salute finché non muore. Danneggiare un &lt;color=#d6b85b&gt;[Eretico]&lt;/color&gt; infligge inoltre &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; pari alla metà dei danni inflitti.\nTu e il nemico vi infliggete a vicenda il 50% di danni aggiuntivi." />
+
+    <String Key="Tarot.Description.42071" Value="Ottieni gli &lt;color=#d6b85b&gt;effetti arma&lt;/color&gt; della tua arma secondaria.\n Ottieni gli &lt;color=#d6b85b&gt;effetti passivi&lt;/color&gt; del componente dell'arma secondaria.\nPoiché l'amore è imperfetto, alcuni non avranno effetto." />
+
+    <String Key="Tarot.Description.42072" Value="&lt;color=#d6b85b&gt;All'uso dell'abilità di battaglia:&lt;/color&gt; lancia l'abilità di battaglia dell'arma secondaria." />
+
+    <String Key="Tarot.Description.42081" Value="Con &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;: attiva tutti i tuoi effetti di &lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42082" Value="Con &lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt;: attiva tutti i tuoi effetti di &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42091" Value="Danni finali +75%." />
+
+    <String Key="Tarot.Description.42092" Value="Danni finali +120%, danni subiti +30%" />
+
+    <String Key="Tarot.Description.42101" Value="Se non ci sono unità (alleate o nemiche) entro 300 metri da te, cadenza di fuoco +50% e velocità di ricarica +50%. Inoltre, respinge periodicamente i nemici in avvicinamento." />
+
+    <String Key="Tarot.Description.42102" Value="Se non ci sono unità (alleate o nemiche) entro 300 metri da te, ogni secondo aumenta del 150% i danni del tuo prossimo proiettile, fino a 3 accumuli. Inoltre, respinge periodicamente i nemici in avvicinamento." />
+
+    <String Key="Tarot.Description.42111" Value="Ti permette di aggiornare una volta le carte dei tarocchi durante la selezione.\nPer ogni carta diritta che possiedi, danni finali +15%." />
+
+    <String Key="Tarot.Description.42112" Value="Ti permette di rovesciare una carta dei tarocchi durante la selezione.\nPer ogni carta rovesciata che possiedi, danni finali +25%, danni subiti +10%" />
+
+    <String Key="Tarot.Description.42121" Value="Converte tutta la salute attuale in &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;.\nPer ogni 1% di salute perduta, danni finali +2%." />
+
+    <String Key="Tarot.Description.42122" Value="Ripristina immediatamente il 50% della salute massima.\nPer ogni 1% di salute rimanente, danni finali +1,5%." />
+
+    <String Key="Tarot.Description.42131" Value="I tuoi effetti di &lt;link=\&quot;9022\&quot;&gt;&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;&lt;/link&gt; si attivano 1 volta aggiuntiva." />
+
+    <String Key="Tarot.Description.42132" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]: &lt;/link&gt;&lt;/color&gt;quando entri in un negozio, la volta successiva in cui si attiva la &lt;link=\&quot;9022\&quot;&gt;&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;&lt;/link&gt; di una reliquia, l'effetto di &lt;link=\&quot;9022\&quot;&gt;&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;&lt;/link&gt; si attiva 5 volte." />
+
+    <String Key="Tarot.Description.42141" Value="I tuoi effetti di &lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt; si attivano 1 volta aggiuntiva." />
+
+    <String Key="Tarot.Description.42142" Value="Una volta per negozio, &lt;color=#d6b85b&gt;acquistare&lt;/color&gt; una reliquia con effetti di &lt;color=#d6b85b&gt;&lt;link=&quot;9002&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt; la distrugge immediatamente e ne conferisce gli effetti in modo permanente." />
+
+    <String Key="Tarot.Description.42151" Value="I primi cinque aggiornamenti del negozio sono gratuiti.\nA ogni quinto aggiornamento, una reliquia casuale nel negozio diventa forgiata." />
+
+    <String Key="Tarot.Description.42152" Value="Scambia il prezzo d'acquisto del negozio con quello di aggiornamento, ma smantellare oggetti nel negozio non conferisce più componenti." />
+
+    <String Key="Tarot.Description.42161" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;: conferisce 1 accumulo di [Patto infernale], aumentando del 100% i danni subiti; viene rimosso dopo aver subito danni.\n&lt;link=\&quot;9002\&quot;&gt;&lt;color=#d6b85b&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt;&lt;/color&gt;&lt;/link&gt;: rimuove tutti gli accumuli di [Patto infernale]. Ogni accumulo di [Patto infernale] viene convertito in una reliquia casuale." />
+
+    <String Key="Tarot.Description.42162" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;: conferisce 1 accumulo di [Patto infernale], aumentando del 200% i danni subiti; viene rimosso dopo aver subito danni.\n&lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt;: rimuove tutti gli accumuli di [Patto infernale]. Ogni accumulo di [Patto infernale] viene convertito in monete." />
+
+    <String Key="Tarot.Description.42171" Value="Conferisce 1 &lt;color=#D77D3A&gt;reliquia leggendaria non identificata&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42172" Value="Conferisce 1 reliquia &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;.\n&lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;:&lt;/color&gt; conferisce 1 accumulo di &lt;color=#d6b85b&gt;Marchio della Torre Bianca&lt;/color&gt;. Quando raggiunge 20 accumuli, consuma tutti i marchi e conferisce 1 reliquia &lt;color=#f4a51c&gt;leggendaria&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42181" Value="Quando subisci un colpo fatale, ripristina completamente la salute, quindi distrugge &lt;color=#d6b85b&gt;[Carta dei tarocchi - La Stella]&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42182" Value="Quando subisci un colpo fatale, ottieni &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt; pari alla salute massima e distruggi &lt;color=#d6b85b&gt;[Carta dei tarocchi - La Stella]&lt;/color&gt;." />
+
+    <String Key="Tarot.Description.42191" Value="&lt;color=#d6b85b&gt;All'attivazione di &lt;link=\&quot;9033\&quot;&gt;Trasmutazione&lt;/link&gt;:&lt;/color&gt; 30% di probabilità di attivare 1 volta aggiuntiva l'effetto di &lt;link=\&quot;9033\&quot;&gt;Trasmutazione&lt;/link&gt; dell'arma secondaria." />
+
+    <String Key="Tarot.Description.42192" Value="Danni da Trasmutazione +100%.\n&lt;color=#d6b85b&gt;All'attivazione di &lt;link=\&quot;9033\&quot;&gt;Trasmutazione&lt;/link&gt;:&lt;/color&gt; infligge il 100% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; aggiuntivi." />
+
+    <String Key="Tarot.Description.42201" Value="Conferisce la &lt;color=#d6b85b&gt;Benedizione del Sole Sacro&lt;/color&gt;, aumentando i danni finali in base alla posizione del sole. A mezzogiorno, danni finali +150%." />
+
+    <String Key="Tarot.Description.42202" Value="Conferisce la &lt;color=#d6b85b&gt;Benedizione del Sole Ardente&lt;/color&gt;, aumentando i danni finali in base alla posizione del sole. \nA mezzogiorno, danni finali +300%. Al tramonto, danni finali -100%." />
+
+    <String Key="Tarot.Description.42211" Value="Quando infliggi danni a nemici con la salute al massimo, rimuovi direttamente il 20% della loro salute." />
+
+    <String Key="Tarot.Description.42212" Value="Quando infliggi danni a nemici con la salute al massimo, rimuovi direttamente il 60% della loro salute. \nTuttavia, i nemici recuperano il 50% della salute massima nei 10 secondi successivi." />
+
+    <String Key="Tarot.Description.42221" Value="Quando ottieni permanentemente &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;, &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt; o &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, ottieni 2 accumuli aggiuntivi." />
+
+    <String Key="Tarot.Description.42222" Value="Quando ottieni permanentemente &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;, &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt; o &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, puoi ottenere al massimo 1 accumulo.\nQuando ottieni permanentemente &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;, &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt; o &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, gli accumuli degli altri due +1." />
+
+    <String Key="Tarot.UpDescription.42151" Value="(Aggiornamenti attuali: &lt;color=#d6b85b&gt;{1001:1720}/{0}&lt;/color&gt;&lt;/link&gt;)" />
+
+    <String Key="Tarot.UpDescription.42172" Value="(Accumuli di Marchio attuali: &lt;color=#d6b85b&gt;{1001:1714}/{0}&lt;/color&gt;&lt;/link&gt;)" />
+
+    <String Key="Tarot.CompleteDescription.42172" Value="Missione completata" />
+
+  </Dictionary>
+
+</Dictionaries>

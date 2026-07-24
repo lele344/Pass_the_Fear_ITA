@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="FightingAttributes.Short.1121" Value="Accumulo di &lt;color=#e92f2f&gt;[Emorragia]&lt;/color&gt;" />
+
+    <String Key="FightingAttributes.Short.1122" Value="Accumulo di &lt;color=#11f7ef&gt;[Congelamento]&lt;/color&gt;" />
+
+    <String Key="FightingAttributes.Short.1123" Value="Accumulo di &lt;color=#f7e301&gt;[Interferenza]&lt;/color&gt;" />
+
+    <String Key="FightingAttributes.Short.1124" Value="Accumulo di &lt;color=#3dda4f&gt;[Corrosione]&lt;/color&gt;" />
+
+    <String Key="FightingAttributes.Short.1125" Value="Accumulo di &lt;color=#f44f06&gt;[Ignizione]&lt;/color&gt;" />
+
+  </Dictionary>
+
+</Dictionaries>

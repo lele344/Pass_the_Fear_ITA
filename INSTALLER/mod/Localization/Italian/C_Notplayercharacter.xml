@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Notplayercharacter.id.30121" Value="Quartiermastro" />
+
+    <String Key="Notplayercharacter.id.30141" Value="Sorella" />
+
+    <String Key="Notplayercharacter.id.30142" Value="Dirigiti alla Stella Psionica" />
+
+    <String Key="Notplayercharacter.id.30151" Value="Cacciatore ferito" />
+
+    <String Key="Notplayercharacter.id.30152" Value="Elena ferita" />
+
+    <String Key="Notplayercharacter.id.30153" Value="Sacerdote ferito" />
+
+    <String Key="Notplayercharacter.id.30154" Value="Forziere misterioso" />
+
+    <String Key="Notplayercharacter.id.30161" Value="Alchimista" />
+
+    <String Key="Notplayercharacter.id.30181" Value="Medico scalzo" />
+
+    <String Key="Notplayercharacter.id.30201" Value="Mercante dei potenziamenti" />
+
+    <String Key="Notplayercharacter.id.30211" Value="Mercante dei potenziamenti" />
+
+    <String Key="Notplayercharacter.id.30221" Value="Strega smemorata" />
+
+    <String Key="Notplayercharacter.id.30231" Value="Forziere" />
+
+    <String Key="Notplayercharacter.id.30241" Value="Sacerdote braccato" />
+
+    <String Key="Notplayercharacter.id.30251" Value="Divinatrice" />
+
+    <String Key="Notplayercharacter.id.30261" Value="Sacerdotessa Lily" />
+
+    <String Key="Notplayercharacter.id.30262" Value="Sacerdotessa Lily" />
+
+    <String Key="Notplayercharacter.id.30271" Value="Divinatrice" />
+
+    <String Key="Notplayercharacter.id.30281" Value="Artigiano divino" />
+
+    <String Key="Notplayercharacter.id.30282" Value="Forgia divina" />
+
+    <String Key="Notplayercharacter.id.30283" Value="Fabbro vincolato" />
+
+    <String Key="Notplayercharacter.id.30291" Value="Appunti del cacciatore" />
+
+    <String Key="Notplayercharacter.id.30301" Value="Albero dei talenti" />
+
+    <String Key="Notplayercharacter.id.30311" Value="Ruota delle emote" />
+
+    <String Key="Notplayercharacter.id.30321" Value="Selezione difficoltà" />
+
+    <String Key="Notplayercharacter.id.30331" Value="Jenny in ansia" />
+
+    <String Key="Notplayercharacter.id.30341" Value="Marcus valoroso" />
+
+    <String Key="Notplayercharacter.id.30351" Value="Lanny risvegliata" />
+
+    <String Key="Notplayercharacter.id.30361" Value="Tavola delle sfere" />
+
+    <String Key="Notplayercharacter.id.30371" Value="Spettatore del circo 1" />
+
+    <String Key="Notplayercharacter.id.30372" Value="Spettatore del circo 2" />
+
+    <String Key="Notplayercharacter.id.30373" Value="Spettatore del circo 3" />
+
+    <String Key="Notplayercharacter.id.30374" Value="Spettatore del circo 4" />
+
+    <String Key="Notplayercharacter.id.30375" Value="Spettatore del circo 5" />
+
+    <String Key="Notplayercharacter.id.30381" Value="Quartiermastro gravemente ferito" />
+
+    <String Key="Notplayercharacter.id.30391" Value="Sorella gravemente ferita" />
+
+    <String Key="Notplayercharacter.id.30401" Value="Narratore della flotta" />
+
+    <String Key="Notplayercharacter.id.30411" Value="Donna in abiti orientali" />
+
+    <String Key="Notplayercharacter.id.30421" Value="Donna misteriosa" />
+
+    <String Key="Notplayercharacter.id.30431" Value="Arma nella vasca" />
+
+    <String Key="Notplayercharacter.id.30441" Value="Mercante universale" />
+
+    <String Key="Notplayercharacter.id.30442" Value="Mercante universale" />
+
+    <String Key="Notplayercharacter.id.30443" Value="Mercante universale" />
+
+    <String Key="Notplayercharacter.id.30444" Value="Mercante universale" />
+
+    <String Key="Notplayercharacter.id.30445" Value="Mercante universale" />
+
+    <String Key="Notplayercharacter.id.30451" Value="Forziere del Regno segreto (comune)" />
+
+    <String Key="Notplayercharacter.id.30452" Value="Forziere del Regno segreto (dorato)" />
+
+    <String Key="Notplayercharacter.id.30453" Value="Forziere del Regno segreto (rosso)" />
+
+    <String Key="Notplayercharacter.id.30461" Value="Stele del Regno segreto" />
+
+    <String Key="Notplayercharacter.id.30471" Value="Cristallo misterioso" />
+
+    <String Key="Notplayercharacter.id.30481" Value="Frammento di storia 1" />
+
+    <String Key="Notplayercharacter.id.30491" Value="Frammento di storia 2" />
+
+    <String Key="Notplayercharacter.id.30501" Value="Frammento di storia 3" />
+
+    <String Key="Notplayercharacter.id.30511" Value="Frammento di storia 4" />
+
+    <String Key="Notplayercharacter.id.30521" Value="Frammento di storia 5" />
+
+    <String Key="Notplayercharacter.id.30531" Value="Frammento di storia 6" />
+
+    <String Key="Notplayercharacter.id.30541" Value="Io" />
+
+    <String Key="Notplayercharacter.id.30551" Value="Sussurro misterioso" />
+
+    <String Key="Notplayercharacter.id.30561" Value="Timone" />
+
+    <String Key="Notplayercharacter.id.30571" Value="Giglio" />
+
+    <String Key="Notplayercharacter.id.30581" Value="Giglio" />
+
+    <String Key="Notplayercharacter.id.30591" Value="Frammento di storia 7" />
+
+    <String Key="Notplayercharacter.id.30601" Value="Frammento di storia 8" />
+
+    <String Key="Notplayercharacter.id.30611" Value="Frammento di storia 9" />
+
+    <String Key="Notplayercharacter.id.30621" Value="Residuo dell'Ascensore delle Possibilità" />
+
+    <String Key="Notplayercharacter.id.30631" Value="Boss sacerdote finale" />
+
+    <String Key="Notplayercharacter.id.30641" Value="Giullare" />
+
+    <String Key="Notplayercharacter.id.30651" Value="Lanny" />
+
+    <String Key="Notplayercharacter.id.30661" Value="Marco" />
+
+    <String Key="Notplayercharacter.id.30671" Value="Jenny" />
+
+    <String Key="Notplayercharacter.id.30681" Value="Elena" />
+
+    <String Key="Notplayercharacter.id.30691" Value="Tenaglia lunga" />
+
+    <String Key="Notplayercharacter.id.30701" Value="Stella" />
+
+    <String Key="Notplayercharacter.id.30711" Value="Giglio" />
+
+    <String Key="Notplayercharacter.id.30721" Value="Tutti in silenzio" />
+
+    <String Key="Notplayercharacter.Action.30111" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30112" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30113" Value="Origlia" />
+
+    <String Key="Notplayercharacter.Action.30121" Value="Accarezza" />
+
+    <String Key="Notplayercharacter.Action.30131" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30132" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30133" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30141" Value="Ripristina il 30% della salute" />
+
+    <String Key="Notplayercharacter.Action.30142" Value="Prosegui" />
+
+    <String Key="Notplayercharacter.Action.30143" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30144" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30151" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30152" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30153" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30154" Value="Apri" />
+
+    <String Key="Notplayercharacter.Action.30161" Value="Prepara pozione" />
+
+    <String Key="Notplayercharacter.Action.30171" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30181" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30191" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30201" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30211" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30221" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30231" Value="Apri" />
+
+    <String Key="Notplayercharacter.Action.30241" Value="Salva" />
+
+    <String Key="Notplayercharacter.Action.30251" Value="Divinizza" />
+
+    <String Key="Notplayercharacter.Action.30261" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30262" Value="Ripristina il 30% della salute" />
+
+    <String Key="Notplayercharacter.Action.30271" Value="Divinizza" />
+
+    <String Key="Notplayercharacter.Action.30272" Value="Salva" />
+
+    <String Key="Notplayercharacter.Action.30281" Value="Forgia" />
+
+    <String Key="Notplayercharacter.Action.30282" Value="Forgia" />
+
+    <String Key="Notplayercharacter.Action.30283" Value="Salva" />
+
+    <String Key="Notplayercharacter.Action.30291" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30301" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30311" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30321" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30361" Value="Preparati" />
+
+    <String Key="Notplayercharacter.Action.30371" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30372" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30373" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30374" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30375" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30381" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30391" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30401" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30411" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30421" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30431" Value="Tocca" />
+
+    <String Key="Notplayercharacter.Action.30441" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30442" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30443" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30444" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30445" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30451" Value="Apri" />
+
+    <String Key="Notplayercharacter.Action.30452" Value="Apri" />
+
+    <String Key="Notplayercharacter.Action.30453" Value="Apri" />
+
+    <String Key="Notplayercharacter.Action.30461" Value="Tocca" />
+
+    <String Key="Notplayercharacter.Action.30471" Value="Tocca" />
+
+    <String Key="Notplayercharacter.Action.30481" Value="Tocca" />
+
+    <String Key="Notplayercharacter.Action.30491" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30501" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30511" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30521" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30531" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30541" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30551" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30561" Value="Parti" />
+
+    <String Key="Notplayercharacter.Action.30571" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30581" Value="Parla" />
+
+    <String Key="Notplayercharacter.Action.30591" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30601" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30611" Value="Esamina" />
+
+    <String Key="Notplayercharacter.Action.30621" Value="Preparati" />
+
+    <String Key="Notplayercharacter.Action.30631" Value="Preparati" />
+
+  </Dictionary>
+
+</Dictionaries>

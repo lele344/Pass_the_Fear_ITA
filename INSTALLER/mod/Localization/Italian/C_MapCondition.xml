@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="MapCondition.UIEffect.10001" Value="Se la tua squadra subisce meno di 3 ferite, otterrai ricompense extra!" />
+
+    <String Key="MapCondition.UIEffect.10101" Value="Se completi la fase in meno di 30 secondi, otterrai ricompense extra!" />
+
+    <String Key="MapCondition.UIEffect.10201" Value="Mostri potenti stanno invadendo l'area!" />
+
+    <String Key="MapCondition.UIEffect.20000" Value="Più rapidamente completi la fase, migliori saranno le ricompense.\nTempo rimanente &gt; 20 s: reliquia epica non identificata.\nTempo rimanente &gt; 0 s: reliquia non identificata.\nTempo scaduto: 1 reliquia casuale." />
+
+    <String Key="MapCondition.UIEffect.20101" Value="Proteggi il forziere! Si romperà dopo aver subito 3 colpi!" />
+
+    <String Key="MapCondition.UIEffect.20201" Value="Sconfiggi il boss!" />
+
+    <String Key="MapCondition.UIConditional.10001" Value="Ferite consentite: {0}" />
+
+    <String Key="MapCondition.UIConditional.10101" Value="Tempo rimanente: {0}" />
+
+    <String Key="MapCondition.UIConditional.10201" Value="0" />
+
+    <String Key="MapCondition.UIConditional.20000" Value="Tempo rimanente: {0}" />
+
+    <String Key="MapCondition.UIConditional.20101" Value="Ferite consentite: {0}" />
+
+    <String Key="MapCondition.UIConditional.20201" Value="0" />
+
+  </Dictionary>
+
+</Dictionaries>

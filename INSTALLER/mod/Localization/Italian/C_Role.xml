@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Role.Name.20001" Value="Giullare" />
+
+    <String Key="Role.Name.20002" Value="Lanny" />
+
+    <String Key="Role.Name.20003" Value="Marco" />
+
+    <String Key="Role.Name.20004" Value="Jenny" />
+
+    <String Key="Role.Name.20005" Value="Elena" />
+
+    <String Key="Role.Name.200051" Value="Elena" />
+
+    <String Key="Role.Name.20006" Value="Tenaglia lunga" />
+
+    <String Key="Role.Name.20007" Value="Stella" />
+
+    <String Key="Role.Name.23001" Value="Labi, Strega Coniglio Folle (bianca)" />
+
+    <String Key="Role.Name.23002" Value="Caldo" />
+
+    <String Key="Role.Name.23003" Value="Ella" />
+
+    <String Key="Role.Name.23103" Value="Ella" />
+
+    <String Key="Role.Name.23004" Value="Piantina in vaso" />
+
+    <String Key="Role.Name.23005" Value="Maestro illusionista" />
+
+    <String Key="Role.Name.2300502" Value="Maestro illusionista" />
+
+    <String Key="Role.Name.23006" Value="Domatrice di bestie" />
+
+    <String Key="Role.Name.2300601" Value="Domatrice di bestie" />
+
+    <String Key="Role.Name.23007" Value="Danzatrice" />
+
+    <String Key="Role.Name.2300701" Value="Danzatrice" />
+
+    <String Key="Role.Name.23008" Value="Benedizione su Alicia" />
+
+    <String Key="Role.Name.23009" Value="Studioso Raven" />
+
+    <String Key="Role.Name.23010" Value="Wavelock, unita come un sol uomo" />
+
+    <String Key="Role.Name.230101" Value="Artigliere infernale" />
+
+    <String Key="Role.Name.230102" Value="Cavaliere fuciliere" />
+
+    <String Key="Role.Name.230103" Value="L'Ancora Imperiale" />
+
+    <String Key="Role.Name.23011" Value="Raccoglitore di Cadaveri" />
+
+    <String Key="Role.Name.23012" Value="Peccati di Wavelock" />
+
+    <String Key="Role.Name.230123" Value="Echi del rancore" />
+
+    <String Key="Role.Name.23013" Value="Lorelei, Cavaliera della Dea" />
+
+    <String Key="Role.Name.23014" Value="Alicia, la diva della divinità negata" />
+
+    <String Key="Role.Name.23015" Value="Alicia, la principessa vendicativa" />
+
+    <String Key="Role.Name.23016" Value="Alicia, la Strega della Calamità" />
+
+    <String Key="Role.Name.240022" Value="Il Leone perduto" />
+
+    <String Key="Role.Name.240031" Value="Chimera del massacro gigante" />
+
+    <String Key="Role.Name.21002" Value="Spettro della strega" />
+
+    <String Key="Role.Name.21003" Value="Strega minore" />
+
+    <String Key="Role.Name.21004" Value="Strega di basso rango" />
+
+    <String Key="Role.Name.21005" Value="Segugio marrone con un occhio solo" />
+
+    <String Key="Role.Name.21006" Value="Segugio nero con un occhio solo" />
+
+    <String Key="Role.Name.21007" Value="Slime verde" />
+
+    <String Key="Role.Name.21008" Value="Ragazza slime blu" />
+
+    <String Key="Role.Name.21009" Value="Cacciatore verde rianimato" />
+
+    <String Key="Role.Name.21010" Value="Cacciatore rosso rianimato" />
+
+    <String Key="Role.Name.21011" Value="Civile rianimato" />
+
+    <String Key="Role.Name.21012" Value="Segugio di fuoco" />
+
+    <String Key="Role.Name.21013" Value="Vergine di ferro infuocata" />
+
+    <String Key="Role.Name.21014" Value="Madre fluttuante blu" />
+
+    <String Key="Role.Name.21015" Value="Fluttuante blu" />
+
+    <String Key="Role.Name.21016" Value="Strega del fuoco" />
+
+    <String Key="Role.Name.21017" Value="Segugio fungino corrotto" />
+
+    <String Key="Role.Name.21018" Value="Strega doppelgänger" />
+
+    <String Key="Role.Name.210181" Value="Doppio della Strega doppelgänger" />
+
+    <String Key="Role.Name.21019" Value="Cacciatore cecchino" />
+
+    <String Key="Role.Name.21020" Value="Cacciatore con doppio fucile" />
+
+    <String Key="Role.Name.21021" Value="Cristallo di mana difensivo" />
+
+    <String Key="Role.Name.21022" Value="Strega delle bombe" />
+
+    <String Key="Role.Name.21023" Value="Strega del tempo" />
+
+    <String Key="Role.Name.21024" Value="Sacerdote bianco rianimato" />
+
+    <String Key="Role.Name.21025" Value="Pifferaio corrotto" />
+
+    <String Key="Role.Name.21026" Value="Ratto nero della peste" />
+
+    <String Key="Role.Name.21027" Value="Marinaio corrotto" />
+
+    <String Key="Role.Name.21028" Value="Capitano corrotto" />
+
+    <String Key="Role.Name.21029" Value="Verme delle carogne" />
+
+    <String Key="Role.Name.21030" Value="Strega calamaro" />
+
+    <String Key="Role.Name.21031" Value="Guardia con lancia corrotta" />
+
+    <String Key="Role.Name.21032" Value="Mago del gelo corrotto" />
+
+    <String Key="Role.Name.21033" Value="Spadaccino reale corrotto" />
+
+    <String Key="Role.Name.21034" Value="Guardia corrotta con martello pesante" />
+
+    <String Key="Role.Name.21035" Value="Spettro del mercante" />
+
+    <String Key="Role.Name.21036" Value="Spettro del sacerdote" />
+
+    <String Key="Role.Name.21037" Value="Spettro della domestica" />
+
+    <String Key="Role.Name.21038" Value="Imitare" />
+
+    <String Key="Role.Name.21039" Value="Spettro del paesano" />
+
+    <String Key="Role.Name.21040" Value="Spettro del nobile" />
+
+    <String Key="Role.Name.21041" Value="Clown lanciatore di coltelli" />
+
+    <String Key="Role.Name.21042" Value="Cacciatore elettrico" />
+
+    <String Key="Role.Name.21043" Value="Strega dei fanghi" />
+
+    <String Key="Role.Name.21044" Value="Cavalieri con stocco" />
+
+    <String Key="Role.Name.21045" Value="Attentatore suicida" />
+
+    <String Key="Role.Name.21046" Value="Cacciatore verde dell'Ordine" />
+
+    <String Key="Role.Name.21047" Value="Cacciatore cecchino dell'Ordine" />
+
+    <String Key="Role.Name.21048" Value="Guardia con lancia dell'Ordine" />
+
+    <String Key="Role.Name.21049" Value="Mago del gelo dell'Ordine" />
+
+    <String Key="Role.Name.21050" Value="Spadaccino reale dell'Ordine" />
+
+    <String Key="Role.Name.21051" Value="Guardia con martello pesante dell'Ordine" />
+
+    <String Key="Role.Name.22002" Value="Sacerdote rianimato" />
+
+    <String Key="Role.Name.22003" Value="Chimera del massacro" />
+
+    <String Key="Role.Name.22007" Value="Chimera del massacro gigante" />
+
+    <String Key="Role.Name.22004" Value="Granchio gigante corrotto" />
+
+    <String Key="Role.Name.22005" Value="Cadavere immondo" />
+
+    <String Key="Role.Name.22006" Value="Artigliere pesante" />
+
+    <String Key="Role.Name.22008" Value="Cardinale" />
+
+    <String Key="Role.Name.22009" Value="Sacerdote dell'Ordine" />
+
+    <String Key="Role.Name.220081" Value="Croce evocata dal Cardinale" />
+
+    <String Key="Role.Name.230021" Value="Segugio di fuoco" />
+
+    <String Key="Role.Name.230022" Value="Abilità di Hotty 1: Zanna ardente" />
+
+    <String Key="Role.Name.230026" Value="Forziere che evoca Hotty" />
+
+    <String Key="Role.Name.231031" Value="Vergine di ferro ingabbiata nelle fiamme" />
+
+    <String Key="Role.Name.230062" Value="Leone" />
+
+    <String Key="Role.Name.230111" Value="Zombi evocato dal Becchino" />
+
+    <String Key="Role.Introduce.20001" Value="Farò del mio meglio per aiutare tutti!" />
+
+    <String Key="Role.Introduce.20002" Value="Ti va di cercare qualche tesoro insieme?" />
+
+    <String Key="Role.Introduce.20003" Value="Tenetevi le spacconate per quando saremo ancora vivi, ragazzi." />
+
+    <String Key="Role.Introduce.20004" Value="Umpf, mi sento sul punto di esplodere!" />
+
+    <String Key="Role.Introduce.20005" Value="La fonte dell'anomalia è sull'isola. Scoprirò cosa sta succedendo." />
+
+    <String Key="Role.Introduce.20006" Value="In breve, il nemico cadrà." />
+
+    <String Key="Role.Introduce.20007" Value="Le stelle hanno parlato: la vittoria è garantita al 100%! ☆" />
+
+  </Dictionary>
+
+</Dictionaries>

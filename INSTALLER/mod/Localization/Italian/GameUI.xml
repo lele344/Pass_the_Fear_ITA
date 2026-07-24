@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="GameUI.Login.1" Value="Giocatore singolo" />
+
+    <String Key="GameUI.Login.2" Value="Multigiocatore " />
+
+    <String Key="GameUI.Login.3" Value="Carica partita" />
+
+    <String Key="GameUI.Login.4" Value="Impostazioni" />
+
+    <String Key="GameUI.Login.5" Value="Esci dal gioco" />
+
+    <String Key="GameUI.Setting.Title.1" Value="Generale" />
+
+    <String Key="GameUI.Setting.Title.2" Value="Grafica" />
+
+    <String Key="GameUI.Setting.Title.3" Value="Tastiera e mouse" />
+
+    <String Key="GameUI.Setting.Title.4" Value="Controllore" />
+
+    <String Key="GameUI.Setting.Rule.1" Value="Lingua" />
+
+    <String Key="GameUI.Setting.Rule.2" Value="Volume principale" />
+
+    <String Key="GameUI.Setting.Rule.3" Value="Musica" />
+
+    <String Key="GameUI.Setting.Rule.4" Value="Effetti sonori" />
+
+    <String Key="GameUI.Setting.Rule.5" Value="Voci" />
+
+    <String Key="GameUI.Setting.Rule.6" Value="Nascondi effetti" />
+
+    <String Key="GameUI.Setting.Frame.1" Value="Impostazioni schermo" />
+
+    <String Key="GameUI.Setting.Frame.2" Value="Schermo intero" />
+
+    <String Key="GameUI.Setting.Frame.3" Value="In finestra" />
+
+    <String Key="GameUI.Setting.Frame.4" Value="Senza bordi" />
+
+    <String Key="GameUI.Setting.Frame.5" Value="Risoluzione" />
+
+    <String Key="GameUI.Setting.Frame.6" Value="Mostra danni" />
+
+    <String Key="GameUI.Setting.Frame.7" Value="Mostra salute" />
+
+    <String Key="GameUI.Setting.Frame.8" Value="Oscillazione schermo" />
+
+    <String Key="GameUI.Setting.Frame.9" Value="Luminosità" />
+
+    <String Key="GameUI.Setting.Frame.10" Value="Sincronizzazione verticale" />
+
+    <String Key="GameUI.Setting.Frame.11" Value="Qualità effetti" />
+
+    <String Key="GameUI.Setting.Frame.12" Value="Nascondi tutti gli effetti" />
+
+    <String Key="GameUI.Setting.Frame.13" Value="Qualità bassa" />
+
+    <String Key="GameUI.Setting.Frame.14" Value="Qualità media" />
+
+    <String Key="GameUI.Setting.Frame.15" Value="Qualità alta" />
+
+    <String Key="GameUI.Setting.Frame.16" Value="Ultra" />
+
+    <String Key="GameUI.Setting.Frame.17" Value="Nascondi effetti dei compagni" />
+
+    <String Key="GameUI.Setting.Frame.18" Value="Stabilizzazione frequenza fotogrammi" />
+
+    <String Key="GameUI.Setting.Frame.19" Value="Qualità effetti dei compagni" />
+
+    <String Key="GameUI.Setting.Control.1" Value="Muovi in alto" />
+
+    <String Key="GameUI.Setting.Control.2" Value="Muovi in basso" />
+
+    <String Key="GameUI.Setting.Control.3" Value="Muovi a sinistra" />
+
+    <String Key="GameUI.Setting.Control.4" Value="Muovi a destra" />
+
+    <String Key="GameUI.Setting.Control.5" Value="Spara" />
+
+    <String Key="GameUI.Setting.Control.6" Value="Abilità di Battaglia" />
+
+    <String Key="GameUI.Setting.Control.7" Value="Suprema" />
+
+    <String Key="GameUI.Setting.Control.8" Value="Schiva" />
+
+    <String Key="GameUI.Setting.Control.9" Value="Ricarica" />
+
+    <String Key="GameUI.Setting.Control.10" Value="Raccogli / Interagisci" />
+
+    <String Key="GameUI.Setting.Control.11" Value="Condividi" />
+
+    <String Key="GameUI.Setting.Control.12" Value="Cambia arma" />
+
+    <String Key="GameUI.Setting.Control.13" Value="Modalità di mira" />
+
+    <String Key="GameUI.Setting.Control.14" Value="Mira manuale" />
+
+    <String Key="GameUI.Setting.Control.15" Value="Assistenza alla mira" />
+
+    <String Key="GameUI.Setting.Control.16" Value="Mira automatica (più vicino)" />
+
+    <String Key="GameUI.Setting.Control.17" Value="Vibrazione controller" />
+
+    <String Key="GameUI.Setting.Control.18" Value="Raggio di assistenza alla mira" />
+
+    <String Key="GameUI.Setting.Control.19" Value="Mira automatica (priorità boss)" />
+
+    <String Key="GameUI.Setting.1" Value="Ripristina" />
+
+    <String Key="GameUI.Setting.2" Value="Indietro" />
+
+    <String Key="GameUI.Setting.3" Value="Quando è attiva, alcuni effetti vengono disabilitati a frequenze fotogrammi basse per stabilizzare le prestazioni." />
+
+    <String Key="GameUI.Setting.4" Value="Quando questa opzione è attiva, tutti gli effetti dei compagni vengono nascosti." />
+
+    <String Key="GameUI.Save.1" Value="Seleziona" />
+
+    <String Key="GameUI.Save.2" Value="Indietro" />
+
+    <String Key="GameUI.Save.3" Value="Tieni premuto per eliminare il salvataggio" />
+
+    <String Key="GameUI.Save.4" Value="Salvataggio vuoto" />
+
+    <String Key="GameUI.Save.6" Value="Ultima partita" />
+
+    <String Key="GameUI.Save.7" Value="Partite totali" />
+
+    <String Key="GameUI.Save.8" Value="Livello squadra" />
+
+    <String Key="GameUI.Save.9" Value="Appunti del cacciatore" />
+
+    <String Key="GameUI.Save.10" Value="Difficoltà attuale" />
+
+    <String Key="GameUI.Save.11" Value="Eliminare il salvataggio {0}?" />
+
+    <String Key="GameUI.Battle.1" Value="Selezione personaggio…" />
+
+    <String Key="GameUI.Battle.2" Value="Obiettivo missione" />
+
+    <String Key="GameUI.Battle.3" Value="Difficoltà {0}" />
+
+    <String Key="GameUI.Battle.4" Value="Danni totali" />
+
+    <String Key="GameUI.Battle.5" Value="Danni nella singola fase" />
+
+    <String Key="GameUI.Func.1" Value="Difficoltà" />
+
+    <String Key="GameUI.Func.2" Value="Creatore" />
+
+    <String Key="GameUI.Func.3" Value="Sblocca" />
+
+    <String Key="GameUI.Func.4" Value="Ricompense di sblocco" />
+
+    <String Key="GameUI.Func.5" Value="Condizioni di sblocco" />
+
+    <String Key="GameUI.Func.6" Value="Componente d'Arma" />
+
+    <String Key="GameUI.Func.7" Value="Secondi" />
+
+    <String Key="GameUI.Func.8" Value="Tempo di recupero" />
+
+    <String Key="GameUI.Func.9" Value="Livello" />
+
+    <String Key="GameUI.Func.10" Value="Statistiche base" />
+
+    <String Key="GameUI.Func.11" Value="Potenziamenti" />
+
+    <String Key="GameUI.Func.12" Value="Statistiche di tiro" />
+
+    <String Key="GameUI.Func.13" Value="Rianimazione" />
+
+    <String Key="GameUI.Func.14" Value="Condividi" />
+
+    <String Key="GameUI.Func.15" Value="Annulla condivisione" />
+
+    <String Key="GameUI.Func.16" Value="Salva" />
+
+    <String Key="GameUI.Func.17" Value="Punti rimanenti" />
+
+    <String Key="GameUI.Func.18" Value="Livello squadra" />
+
+    <String Key="GameUI.Func.19" Value="Punti abilità squadra" />
+
+    <String Key="GameUI.Func.20" Value="Muovi" />
+
+    <String Key="GameUI.Func.21" Value="Monete" />
+
+    <String Key="GameUI.Func.22" Value="Oggetto non identificato" />
+
+    <String Key="GameUI.Func.23" Value="Arma" />
+
+    <String Key="GameUI.Func.24" Value="Componente d'Arma" />
+
+    <String Key="GameUI.Func.25" Value="Reliquia" />
+
+    <String Key="GameUI.Func.26" Value="Carta dei tarocchi" />
+
+    <String Key="GameUI.Func.27" Value="Pozione" />
+
+    <String Key="GameUI.Func.28" Value="Frammento di storia" />
+
+    <String Key="GameUI.Func.29" Value="Schiva" />
+
+    <String Key="GameUI.Func.30" Value="Attacco" />
+
+    <String Key="GameUI.Func.31" Value="Ricarica" />
+
+    <String Key="GameUI.Func.32" Value="Questo frammento di storia è bloccato." />
+
+    <String Key="GameUI.Func.33" Value="Danni elementali" />
+
+    <String Key="GameUI.Func.34" Value="Abilità base" />
+
+    <String Key="GameUI.Func.35" Value="Specializzazione novizio" />
+
+    <String Key="GameUI.Func.36" Value="Specializzazione avanzata" />
+
+    <String Key="GameUI.Func.37" Value="Specializzazione epica" />
+
+    <String Key="GameUI.Func.38" Value="Specializzazione leggendaria" />
+
+    <String Key="GameUI.Func.39" Value="Componente d'Arma" />
+
+    <String Key="GameUI.Func.40" Value="Dal Martello leggendario" />
+
+    <String Key="GameUI.Func.41" Value="Dallo smantellamento" />
+
+    <String Key="GameUI.Func.42" Value="Selezione personaggio…" />
+
+    <String Key="GameUI.Func.43" Value="Nuovo" />
+
+    <String Key="GameUI.Func.44" Value="Comune" />
+
+    <String Key="GameUI.Func.45" Value="Raro" />
+
+    <String Key="GameUI.Func.46" Value="Epico" />
+
+    <String Key="GameUI.Func.47" Value="Leggendario" />
+
+    <String Key="GameUI.Func.48" Value="Leggero" />
+
+    <String Key="GameUI.Func.49" Value="Medio" />
+
+    <String Key="GameUI.Func.50" Value="Pesante" />
+
+    <String Key="GameUI.Func.51" Value="Salute" />
+
+    <String Key="GameUI.Func.52" Value="Velocità di movimento" />
+
+    <String Key="GameUI.Func.53" Value="Probabilità di critico" />
+
+    <String Key="GameUI.Func.54" Value="Danni critici" />
+
+    <String Key="GameUI.Func.55" Value="Probabilità di Punizione" />
+
+    <String Key="GameUI.Func.56" Value="Attacco dei Proiettili" />
+
+    <String Key="GameUI.Func.57" Value="Velocità di ricarica" />
+
+    <String Key="GameUI.Func.58" Value="Cadenza di fuoco" />
+
+    <String Key="GameUI.Func.59" Value="Danni finali" />
+
+    <String Key="GameUI.Func.60" Value="Info personaggio" />
+
+    <String Key="GameUI.Func.61" Value="Condividi" />
+
+    <String Key="GameUI.Func.62" Value="Annulla condivisione" />
+
+    <String Key="GameUI.Func.63" Value="Raccogli" />
+
+    <String Key="GameUI.Func.64" Value="Acquista" />
+
+    <String Key="GameUI.Func.65" Value="Sostituisci" />
+
+    <String Key="GameUI.Func.66" Value="Attiva" />
+
+    <String Key="GameUI.Func.67" Value="Fabbro" />
+
+    <String Key="GameUI.Func.68" Value="Chiudi" />
+
+    <String Key="GameUI.Func.69" Value="Potenzia arma" />
+
+    <String Key="GameUI.Func.70" Value="Potenzia componente d'arma" />
+
+    <String Key="GameUI.Func.71" Value="Mantieni" />
+
+    <String Key="GameUI.Func.72" Value="Cambia" />
+
+    <String Key="GameUI.Func.73" Value="Ricalcola affissi" />
+
+    <String Key="GameUI.Func.74" Value="Scambia componenti" />
+
+    <String Key="GameUI.Func.75" Value="Lascia" />
+
+    <String Key="GameUI.Func.76" Value="Dettagli personaggio" />
+
+    <String Key="GameUI.Func.77" Value="Torna all'inventario" />
+
+    <String Key="GameUI.Func.78" Value="Cambia arma" />
+
+    <String Key="GameUI.Func.79" Value="Sostituisci" />
+
+    <String Key="GameUI.Func.80" Value="Dettagli" />
+
+    <String Key="GameUI.Func.81" Value="Seleziona" />
+
+    <String Key="GameUI.Func.82" Value="Selezione difficoltà" />
+
+    <String Key="GameUI.Func.83" Value="Completa una partita per sbloccare la difficoltà successiva" />
+
+    <String Key="GameUI.Func.84" Value="Conferma" />
+
+    <String Key="GameUI.Func.85" Value="Potenzia" />
+
+    <String Key="GameUI.Func.86" Value="Avvia" />
+
+    <String Key="GameUI.Func.87" Value="Esci" />
+
+    <String Key="GameUI.Func.88" Value="Punti abilità rimanenti" />
+
+    <String Key="GameUI.Func.89" Value="Restituisci punti" />
+
+    <String Key="GameUI.Func.90" Value="Disponibile" />
+
+    <String Key="GameUI.Func.91" Value="Attivato" />
+
+    <String Key="GameUI.Func.92" Value="Raggiungi il livello" />
+
+    <String Key="GameUI.Func.93" Value="Sblocca" />
+
+    <String Key="GameUI.Func.94" Value="Indizi della storia" />
+
+    <String Key="GameUI.Func.95" Value="Sblocco oggetto" />
+
+    <String Key="GameUI.Func.96" Value="Posseduto" />
+
+    <String Key="GameUI.Func.97" Value="Ricompensa!" />
+
+    <String Key="GameUI.Func.98" Value="Seleziona" />
+
+    <String Key="GameUI.Func.99" Value="Aggiorna" />
+
+    <String Key="GameUI.Func.100" Value="Rovescia" />
+
+    <String Key="GameUI.Func.101" Value="Scelta del destino" />
+
+    <String Key="GameUI.Func.102" Value="Equipaggiato" />
+
+    <String Key="GameUI.Func.103" Value="Non equipaggiato" />
+
+    <String Key="GameUI.Func.104" Value="Risultati combattimento" />
+
+    <String Key="GameUI.Func.105" Value="Durata partita:" />
+
+    <String Key="GameUI.Func.106" Value="Indietro" />
+
+    <String Key="GameUI.Func.107" Value="Danni totali" />
+
+    <String Key="GameUI.Func.108" Value="Danni al boss" />
+
+    <String Key="GameUI.Func.109" Value="Danni subiti" />
+
+    <String Key="GameUI.Func.110" Value="Abbattimenti subiti" />
+
+    <String Key="GameUI.Func.111" Value="Compagni rianimati" />
+
+    <String Key="GameUI.Func.112" Value="DPS" />
+
+    <String Key="GameUI.Func.113" Value="Probabilità di critico:" />
+
+    <String Key="GameUI.Func.114" Value="Effetto arma:" />
+
+    <String Key="GameUI.Func.115" Value="Tempo di recupero:" />
+
+    <String Key="GameUI.Func.116" Value="Effetto passivo:" />
+
+    <String Key="GameUI.Func.117" Value="Regole dell'accampamento" />
+
+    <String Key="GameUI.Func.118" Value="Difficoltà" />
+
+    <String Key="GameUI.Func.119" Value="Tipo di accampamento" />
+
+    <String Key="GameUI.Func.120" Value="Limite giocatori" />
+
+    <String Key="GameUI.Func.121" Value="Conferma" />
+
+    <String Key="GameUI.Func.122" Value="Indietro" />
+
+    <String Key="GameUI.Func.123" Value="Inserisci codice" />
+
+    <String Key="GameUI.Func.124" Value="Crea lobby" />
+
+    <String Key="GameUI.Func.125" Value="Entra con codice" />
+
+    <String Key="GameUI.Func.126" Value="Chiudi" />
+
+    <String Key="GameUI.Func.127" Value="Codice lobby" />
+
+    <String Key="GameUI.Func.128" Value="Copia" />
+
+    <String Key="GameUI.Func.129" Value="Scambia" />
+
+    <String Key="GameUI.Func.130" Value="Continua" />
+
+    <String Key="GameUI.Func.131" Value="Impostazioni" />
+
+    <String Key="GameUI.Func.132" Value="Espelli giocatore" />
+
+    <String Key="GameUI.Func.133" Value="Ricomincia" />
+
+    <String Key="GameUI.Func.134" Value="Disconnetti" />
+
+    <String Key="GameUI.Func.135" Value="Esci" />
+
+    <String Key="GameUI.Func.136" Value="Pausa disponibile soltanto in giocatore singolo" />
+
+    <String Key="GameUI.Func.137" Value="Statistiche danni" />
+
+    <String Key="GameUI.Func.138" Value="Tornare all'accampamento e iniziare una nuova partita?" />
+
+    <String Key="GameUI.Func.139" Value="Tornare all'accampamento e iniziare una nuova partita?" />
+
+    <String Key="GameUI.Func.140" Value="Avviso" />
+
+    <String Key="GameUI.Func.141" Value="Conferma" />
+
+    <String Key="GameUI.Func.142" Value="Uscendo dal multigiocatore non potrai riconnetterti, ma potrai continuare in giocatore singolo. Confermi l'uscita?" />
+
+    <String Key="GameUI.Func.143" Value="Tornare al menu principale? I progressi non salvati andranno persi." />
+
+    <String Key="GameUI.Func.144" Value="Tornare al menu principale?" />
+
+    <String Key="GameUI.Func.145" Value="Copiato!" />
+
+    <String Key="GameUI.Func.146" Value="Talento principale" />
+
+    <String Key="GameUI.Func.147" Value="Suprema" />
+
+    <String Key="GameUI.Func.148" Value="Talento novizio" />
+
+    <String Key="GameUI.Func.149" Value="Talento intermedio" />
+
+    <String Key="GameUI.Func.150" Value="Talento avanzato" />
+
+    <String Key="GameUI.Func.151" Value="Talento superiore" />
+
+    <String Key="GameUI.Func.152" Value="Talento supremo" />
+
+    <String Key="GameUI.Func.153" Value="Completa il tutorial per sbloccare il multigiocatore." />
+
+    <String Key="GameUI.Func.154" Value="Questa lobby è piena. Impossibile entrare." />
+
+    <String Key="GameUI.Func.155" Value="Impossibile entrare. Connessione all'host scaduta." />
+
+    <String Key="GameUI.Func.156" Value="La lobby è già stata avviata. Non puoi entrare a partita iniziata." />
+
+    <String Key="GameUI.Func.157" Value="La lobby non esiste. Impossibile connettersi." />
+
+    <String Key="GameUI.Func.158" Value="Connetti" />
+
+    <String Key="GameUI.Func.159" Value="La demo è terminata. Grazie per aver giocato." />
+
+    <String Key="GameUI.Func.160" Value="Tieni premuto per smantellare" />
+
+    <String Key="GameUI.Func.161" Value="SCONFITTA" />
+
+    <String Key="GameUI.Func.162" Value="Connessione multigiocatore persa" />
+
+    <String Key="GameUI.Func.163" Value="Incolla" />
+
+    <String Key="GameUI.Func.164" Value="Passando al giocatore singolo o iniziando una nuova partita non potrai riconnetterti alla lobby precedente. Continuare?" />
+
+    <String Key="GameUI.Func.165" Value="Cambiando salvataggio non potrai riconnetterti alla lobby precedente. Continuare?" />
+
+    <String Key="GameUI.Func.166" Value="L'host ha sciolto la lobby." />
+
+    <String Key="GameUI.Func.167" Value="Il giocatore {0} ha lasciato la lobby." />
+
+    <String Key="GameUI.Func.168" Value="Questa lobby è piena. Impossibile entrare." />
+
+    <String Key="GameUI.Func.169" Value="La lobby è già stata avviata. Non puoi entrare a partita iniziata." />
+
+    <String Key="GameUI.Func.170" Value="La lobby non esiste." />
+
+    <String Key="GameUI.Func.171" Value="La versione attuale non corrisponde a quella dell'host." />
+
+    <String Key="GameUI.Func.172" Value="Lasciando la lobby come host, la lobby verrà sciolta, ma potrai continuare in modalità giocatore singolo. Continuare?" />
+
+    <String Key="GameUI.Func.173" Value="Riconnessione…" />
+
+    <String Key="GameUI.Func.174" Value="La lobby è stata sciolta oppure l'host non l'ha avviata." />
+
+    <String Key="GameUI.Func.175" Value="Configura ruota delle emote" />
+
+    <String Key="GameUI.Func.176" Value="Premi" />
+
+    <String Key="GameUI.Func.177" Value="Apri ruota" />
+
+    <String Key="GameUI.Func.178" Value="Raccolta emote" />
+
+    <String Key="GameUI.Func.179" Value="Cambia emote" />
+
+    <String Key="GameUI.Func.180" Value="Posseduto" />
+
+    <String Key="GameUI.Func.181" Value="Tutto" />
+
+    <String Key="GameUI.Func.182" Value="Configura questa emote" />
+
+    <String Key="GameUI.Func.183" Value="Rimuovi" />
+
+    <String Key="GameUI.Func.184" Value="Non ancora ottenuto" />
+
+    <String Key="GameUI.Func.185" Value="Enciclopedia degli oggetti" />
+
+    <String Key="GameUI.Func.186" Value="Scheda sinistra" />
+
+    <String Key="GameUI.Func.187" Value="Scheda destra" />
+
+    <String Key="GameUI.Func.188" Value="Posseduto / Non posseduto" />
+
+    <String Key="GameUI.Func.189" Value="Apri ruota" />
+
+    <String Key="GameUI.Func.190" Value="Forgia" />
+
+    <String Key="GameUI.Func.191" Value="Stazione di forgia distrutta" />
+
+    <String Key="GameUI.Func.192" Value="Seleziona" />
+
+    <String Key="GameUI.Func.193" Value="Questa volta è gratis!" />
+
+    <String Key="GameUI.Func.194" Value="Iniziando una nuova partita non potrai riconnetterti alla lobby precedente. Conferma." />
+
+    <String Key="GameUI.Func.195" Value="Seleziona reliquie con lo stesso nome per la Forgiatura proibita" />
+
+    <String Key="GameUI.Func.196" Value="Seleziona una reliquia qui sotto" />
+
+    <String Key="GameUI.Func.197" Value="Aggiungi alla lista dei desideri" />
+
+    <String Key="GameUI.Func.198" Value="Grazie di cuore per aver giocato! Il gioco è ancora in sviluppo e sono in arrivo molti altri contenuti. Ti invitiamo a unirti alla nostra comunità e a condividere con noi i tuoi preziosi commenti. Se il gioco ti è piaciuto, aggiungilo alla lista dei desideri. Grazie ancora per aver giocato! Nel menu, seleziona [Torna all'accampamento] per iniziare una nuova partita." />
+
+    <String Key="GameUI.Func.199" Value="Questo frammento di storia è bloccato." />
+
+    <String Key="GameUI.Func.200" Value="Questo oggetto non è mai stato raccolto." />
+
+    <String Key="GameUI.Func.201" Value="Enciclopedia degli oggetti" />
+
+    <String Key="GameUI.Func.202" Value="Appunti del cacciatore" />
+
+    <String Key="GameUI.Func.203" Value="Indizio I" />
+
+    <String Key="GameUI.Func.204" Value="Indizio II" />
+
+    <String Key="GameUI.Func.205" Value="Indizio III" />
+
+    <String Key="GameUI.Func.206" Value="1) Questo gioco di ruolo è destinato agli utenti dai 16 anni in su. Ai minori si consiglia di giocare sotto la supervisione di un tutore.  2) Il gioco è ambientato in un mondo immaginario, con una trama originale e un'ambientazione fantasy. I suoi contenuti promuovono valori positivi e non si basano sulla storia o su eventi reali. Il sistema di gioco è incentrato sull'azione e comprende numerose fasi casuali che incoraggiano i giocatori a migliorare le proprie capacità e a mettersi alla prova. Il gioco non include funzioni sociali che consentano di interagire con estranei.  3) Il gioco dispone di un sistema di verifica dell'identità reale. Gli utenti riconosciuti come minorenni saranno soggetti alle seguenti regole:     1. Alcuni nuovi capitoli richiedono un pagamento per essere sbloccati.     2. Gli utenti di età inferiore a 8 anni non possono effettuare pagamenti. Gli utenti dagli 8 ai 15 anni possono spendere al massimo 50 RMB per transazione e 200 RMB al mese.     3. Gli utenti dai 16 ai 17 anni possono spendere al massimo 100 RMB per transazione e 400 RMB al mese.     4. I minori possono accedere soltanto dalle 20:00 alle 21:00 di venerdì, sabato, domenica e nei giorni festivi ufficiali. L'accesso è limitato in tutti gli altri orari.  4) Il gioco è incentrato sul combattimento e sulla storia, aiuta a sviluppare la capacità di risolvere problemi e la coordinazione oculo-manuale e offre un'esperienza positiva che incoraggia la fiducia in sé e la crescita personale." />
+
+    <String Key="GameUI.Func.207" Value="Probabilità di successo" />
+
+    <String Key="GameUI.Func.208" Value="Inizia una nuova partita" />
+
+    <String Key="GameUI.Func.209" Value="Ricomincia" />
+
+    <String Key="GameUI.Func.210" Value="Scegli un personaggio" />
+
+    <String Key="GameUI.Func.211" Value="Cari giocatori,  benvenuti in questa demo! Grazie di cuore per aver dedicato del tempo al nostro gioco durante lo sviluppo.  In questa demo potrete giocare nei panni di 4 personaggi unici, con oltre 30 armi e componenti d'arma, più di 170 reliquie e 22 carte dei tarocchi, ciascuna dotata di effetti positivi e negativi. Speriamo che queste combinazioni stimolino la vostra creatività e ispirino configurazioni e stili di gioco inaspettati.  In questa demo abbiamo attivato anche il multigiocatore. Le relative funzioni sono ancora in lavorazione, quindi potreste incontrare problemi di prestazioni o altri comportamenti imprevisti. Vi ringraziamo per la pazienza e saremo felici di ricevere commenti e segnalazioni di errori.  Grazie ancora per aver giocato. Speriamo che il viaggio vi piaccia: i vostri commenti ci aiuteranno a rendere il gioco ancora migliore." />
+
+    <String Key="GameUI.Func.212" Value="Introduzione" />
+
+    <String Key="GameUI.Func.213" Value="Riconnetti" />
+
+    <String Key="GameUI.Func.214" Value="Codice errato" />
+
+    <String Key="GameUI.Func.215" Value="Coraggioso cacciatore, hai superato di gran lunga le nostre aspettative e hai trovato la configurazione perfetta per te.  Completare la modalità Difficile è la nostra ricompensa per te, ma vederti trionfare è la ricompensa più grande per noi.  I boss hanno sofferto abbastanza: concedi loro una tregua, per ora. Con l'uscita della versione completa ti attenderanno sfide ancora più grandi, difficili e appaganti. Nel frattempo, grazie per aver giocato. Non vediamo l'ora di rivederti alla prossima caccia." />
+
+    <String Key="GameUI.Func.216" Value="Tieni premuto per rimuovere l'arma secondaria" />
+
+    <String Key="GameUI.Func.217" Value="Mitico" />
+
+    <String Key="GameUI.Func.218" Value="Annulla" />
+
+    <String Key="GameUI.Func.219" Value="Cerca" />
+
+    <String Key="GameUI.Func.220" Value="Ripristina" />
+
+    <String Key="GameUI.Func.221" Value="Avvia" />
+
+    <String Key="GameUI.Func.222" Value="Preparati" />
+
+    <String Key="GameUI.Func.223" Value="Non pronto" />
+
+    <String Key="GameUI.Func.224" Value="Lobby totali" />
+
+    <String Key="GameUI.Func.225" Value="Tipo di server" />
+
+    <String Key="GameUI.Func.226" Value="Amici" />
+
+    <String Key="GameUI.Func.227" Value="Codice" />
+
+    <String Key="GameUI.Func.228" Value="Giocatori" />
+
+    <String Key="GameUI.Func.229" Value="Mostra lobby con partita in corso" />
+
+    <String Key="GameUI.Func.230" Value="Mostra" />
+
+    <String Key="GameUI.Func.231" Value="Nascondi" />
+
+    <String Key="GameUI.Func.232" Value="Mostra lobby piene" />
+
+    <String Key="GameUI.Func.233" Value="Locale" />
+
+    <String Key="GameUI.Func.234" Value="Tutto" />
+
+    <String Key="GameUI.Func.235" Value="Solo amici" />
+
+    <String Key="GameUI.Func.236" Value="Aperta" />
+
+    <String Key="GameUI.Func.237" Value="Bloccata" />
+
+    <String Key="GameUI.Func.238" Value="Filtri" />
+
+    <String Key="GameUI.Func.239" Value="Lobby" />
+
+    <String Key="GameUI.Func.240" Value="Viaggio" />
+
+    <String Key="GameUI.Func.241" Value="Comune" />
+
+    <String Key="GameUI.Func.242" Value="Difficile" />
+
+    <String Key="GameUI.Func.243" Value="Inferno" />
+
+    <String Key="GameUI.Func.244" Value="Incubo" />
+
+    <String Key="GameUI.Func.245" Value="Realtà" />
+
+    <String Key="GameUI.Func.246" Value="Tutto" />
+
+    <String Key="GameUI.Func.247" Value="Giocatori" />
+
+    <String Key="GameUI.Func.248" Value="Rete" />
+
+    <String Key="GameUI.Func.249" Value="Annulla" />
+
+    <String Key="GameUI.Func.250" Value="Inserisci nome lobby" />
+
+    <String Key="GameUI.Func.251" Value="- Lobby" />
+
+    <String Key="GameUI.Func.252" Value="Cerca" />
+
+    <String Key="GameUI.Func.253" Value="Inserisci codice" />
+
+    <String Key="GameUI.Func.254" Value="Lobby piena" />
+
+    <String Key="GameUI.Func.255" Value="Seleziona" />
+
+    <String Key="GameUI.Func.256" Value="Entra" />
+
+    <String Key="GameUI.Func.257" Value="Nome obbligatorio" />
+
+    <String Key="GameUI.Func.258" Value="Vapore" />
+
+    <String Key="GameUI.Func.259" Value="LAN" />
+
+    <String Key="GameUI.Func.260" Value="Nome" />
+
+    <String Key="GameUI.Func.261" Value="Hall" />
+
+    <String Key="GameUI.Func.262" Value="Cerca per nome" />
+
+    <String Key="GameUI.Func.263" Value="Cerca per codice" />
+
+    <String Key="GameUI.Func.264" Value="Sei già in una lobby. Non puoi entrare nuovamente." />
+
+    <String Key="GameUI.Func.265" Value="Sei già in partita. Non puoi entrare nel multigiocatore." />
+
+    <String Key="GameUI.Func.266" Value="Obiettivo missione" />
+
+    <String Key="GameUI.Func.267" Value="Aggiorna" />
+
+    <String Key="GameUI.Func.268" Value="LAN" />
+
+    <String Key="GameUI.Func.269" Value="Cerca per nome" />
+
+    <String Key="GameUI.Func.270" Value="Cerca per codice" />
+
+    <String Key="GameUI.Func.271" Value="Connessione..." />
+
+    <String Key="GameUI.Func.272" Value="Lobby non trovata" />
+
+    <String Key="GameUI.Func.273" Value="La lobby è piena." />
+
+    <String Key="GameUI.Func.274" Value="Accesso non riuscito: errore sconosciuto!" />
+
+    <String Key="GameUI.Func.275" Value="Ti è stato vietato l'accesso a questa lobby!" />
+
+    <String Key="GameUI.Func.276" Value="Entra" />
+
+    <String Key="GameUI.Func.277" Value="Tipo di lobby" />
+
+    <String Key="GameUI.Func.278" Value="Lobby pubblica" />
+
+    <String Key="GameUI.Func.279" Value="Lobby privata" />
+
+    <String Key="GameUI.Func.280" Value="Visualizza le Distorsioni nel pannello dei dettagli del personaggio" />
+
+    <String Key="GameUI.Func.281" Value="Salute nemici" />
+
+    <String Key="GameUI.Func.282" Value="Attacco nemici" />
+
+    <String Key="GameUI.Func.283" Value="Non attivato" />
+
+    <String Key="GameUI.Func.284" Value="Facoltativo" />
+
+    <String Key="GameUI.Func.285" Value="Consigliato" />
+
+    <String Key="GameUI.Func.286" Value="Cicatrice di battaglia del caos" />
+
+    <String Key="GameUI.Func.287" Value="Attiva {0} nodi di Distorsione" />
+
+    <String Key="GameUI.Func.288" Value="Danni da Trasmutazione" />
+
+    <String Key="GameUI.Func.289" Value="Riconnessione..." />
+
+    <String Key="GameUI.Func.290" Value="Cambia" />
+
+    <String Key="GameUI.Func.291" Value="Esamina" />
+
+    <String Key="GameUI.Func.292" Value="Rilevata latenza elevata. Cambiare rete del server?" />
+
+    <String Key="GameUI.Func.293" Value="Reliquia forgiata" />
+
+    <String Key="GameUI.Func.294" Value="Non selezionato" />
+
+    <String Key="GameUI.Func.295" Value="Attiva tutti i lucchetti dorati" />
+
+    <String Key="GameUI.Func.296" Value="Base" />
+
+    <String Key="GameUI.Func.297" Value="Battaglia" />
+
+    <String Key="GameUI.Func.298" Value="Statistiche" />
+
+    <String Key="GameUI.Func.299" Value="Abilità base" />
+
+    <String Key="GameUI.Func.300" Value="BUFF" />
+
+    <String Key="GameUI.Func.301" Value="Potenziamenti" />
+
+    <String Key="GameUI.Func.302" Value="Danni da Emorragia" />
+
+    <String Key="GameUI.Func.303" Value="Danni da Congelamento" />
+
+    <String Key="GameUI.Func.304" Value="Limite danni da Interferenza" />
+
+    <String Key="GameUI.Func.305" Value="Danni da Corrosione" />
+
+    <String Key="GameUI.Func.306" Value="Danni da Ignizione" />
+
+    <String Key="GameUI.Func.307" Value="In attesa della selezione dell'host" />
+
+    <String Key="GameUI.Func.308" Value="Limite attacco dei proiettili" />
+
+    <String Key="GameUI.Func.309" Value="Casuale" />
+
+    <String Key="GameUI.Func.310" Value="Si sblocca eliminando &lt;color=#d32424&gt;[Ella]&lt;/color&gt;." />
+
+    <String Key="GameUI.Func.311" Value="Si sblocca eliminando &lt;color=#d32424&gt;[Benedizione su Alicia]&lt;/color&gt;." />
+
+    <String Key="GameUI.Func.312" Value="Si sblocca eliminando &lt;color=#d32424&gt;[Wavelock, unita come un sol uomo!]&lt;/color&gt;." />
+
+    <String Key="GameUI.Func.313" Value="Si sblocca eliminando &lt;color=#d32424&gt;[Peccati di Wavelock]&lt;/color&gt;." />
+
+    <String Key="GameUI.Func.314" Value="È possibile sbloccare nuovi Appunti del cacciatore." />
+
+    <String Key="GameUI.Func.315" Value="- Inventario" />
+
+    <String Key="GameUI.Func.316" Value="L'host ti ha espulso dalla lobby." />
+
+    <String Key="GameUI.Func.317" Value="Visualizzazione inventario G{0}" />
+
+    <String Key="GameUI.Func.318" Value="Sblocca personaggio:" />
+
+    <String Key="GameUI.Func.319" Value="Cambio non riuscito!" />
+
+    <String Key="GameUI.Func.320" Value="Interagisci" />
+
+    <String Key="GameUI.Func.321" Value="Stato bonus" />
+
+    <String Key="GameUI.Func.322" Value="Il mio inventario" />
+
+    <String Key="GameUI.Func.323" Value="- Inventario" />
+
+    <String Key="GameUI.Func.324" Value="Inventario precedente" />
+
+    <String Key="GameUI.Func.325" Value="Inventario successivo" />
+
+    <String Key="GameUI.Func.326" Value="Talento di squadra" />
+
+    <String Key="GameUI.Func.327" Value="La rete potrebbe presentare un'anomalia" />
+
+    <String Key="GameUI.Func.328" Value="Possibili motivi per cui non puoi creare una stanza o entrare in quella di un altro giocatore:\n1. Steam è offline oppure l'inizializzazione di Steamworks SDK non è riuscita.\n2. Tu e il tuo compagno usate nodi VPN in regioni diverse, e questo può impedire l'attraversamento NAT di Steam.\n3. Disattivare la VPN mentre Steam è in esecuzione può interrompere la connessione ai server di Steam senza mostrare alcun avviso.\n\nPossibile soluzione: disattiva la VPN e riavvia Steam." />
+
+    <String Key="GameUI.Chatpter.1" Value="Atto I: Notte del cataclisma" />
+
+    <String Key="GameUI.Chatpter.2" Value="Atto II: Festa della rovina" />
+
+    <String Key="GameUI.Chatpter.3" Value="Atto III: Sepolti nella tempesta" />
+
+    <String Key="GameUI.Chatpter.4" Value="Atto IV: Peccati del passato" />
+
+    <String Key="GameUI.Chatpter.5" Value="Atto V: Elegia di Alicia" />
+
+    <String Key="GameUI.Chatpter.6" Value="Atto VI: Ti prego, sopravvivi" />
+
+    <String Key="GameUI.ChatpterDesc.1" Value="Calendario del Sole Sacro, 16 luglio 1246, 20:18\nBoschi di Brezzamarina, Isola di Wavelock" />
+
+    <String Key="GameUI.ChatpterDesc.2" Value="Calendario del Sole Sacro, 16 luglio 1246, 22:26\nViale del Re, Isola di Wavelock" />
+
+    <String Key="GameUI.ChatpterDesc.3" Value="Calendario del Sole Sacro, 17 luglio 1246, 00:37\nAscensore dell'aeroporto, Isola di Wavelock" />
+
+    <String Key="GameUI.ChatpterDesc.4" Value="Calendario del Sole Sacro, 17 luglio 1246, 01:52\nFogne della fortezza, Isola di Wavelock" />
+
+    <String Key="GameUI.ChatpterDesc.5" Value="Calendario del Sole Sacro, 17 luglio 1246, 03:28\nFortezza di Wavelock, Isola di Wavelock" />
+
+    <String Key="GameUI.ChatpterDesc.6" Value="Calendario del Sole Sacro, 17 luglio 1246, 04:44\nPorto della fortezza, Isola di Wavelock" />
+
+    <String Key="GameUI.Skill.1" Value="Suprema" />
+
+    <String Key="GameUI.Skill.2" Value="Carica" />
+
+    <String Key="GameUI.Skill.3" Value="Abilità di Battaglia" />
+
+    <String Key="GameUI.Skill.4" Value="Effetto Passivo" />
+
+    <String Key="GameUI.Skill.5" Value="Generale" />
+
+    <String Key="GameUI.Skill.6" Value="Fisico" />
+
+    <String Key="GameUI.Skill.7" Value="Gelo" />
+
+    <String Key="GameUI.Skill.8" Value="Fulmine" />
+
+    <String Key="GameUI.Skill.9" Value="Acido" />
+
+    <String Key="GameUI.Skill.10" Value="Fuoco" />
+
+    <String Key="GameUI.Skill.11" Value="DANNI" />
+
+    <String Key="GameUI.Skill.12" Value="Abilità di Battaglia" />
+
+    <String Key="GameUI.Skill.13" Value="Attacco dei Proiettili" />
+
+    <String Key="GameUI.Skill.14" Value="Multicolore" />
+
+    <String Key="GameUI.Relic.1" Value="Reliquia" />
+
+    <String Key="GameUI.Relic.2" Value="Scegli una Reliquia da duplicare." />
+
+    <String Key="GameUI.Relic.3" Value="Scegli una Reliquia da distruggere e ottieni permanentemente il suo effetto." />
+
+    <String Key="GameUI.Relic.4" Value="Scegli una Reliquia da distruggere. La probabilità di ritrovamento delle Reliquie dello stesso elemento aumenta del 10% per il resto della partita." />
+
+    <String Key="GameUI.Weapon.1" Value="Arma" />
+
+    <String Key="GameUI.Weapon.2" Value="Componente d'Arma" />
+
+    <String Key="GameUI.Video.1" Value="Buon compleanno, Alicia." />
+
+    <String Key="GameUI.Video.2" Value="Oggi, ci riuniamo qui per offrirti le nostre benedizioni." />
+
+    <String Key="GameUI.Video.3" Value="Sei nata per essere amata, il tesoro di questo mondo," />
+
+    <String Key="GameUI.Video.4" Value="e il gioiello splendente di Wavelock." />
+
+    <String Key="GameUI.Video.5" Value="Che questo amore ti nutra e ti guidi attraverso l'oscurità del cambiamento." />
+
+    <String Key="GameUI.Video.6" Value="Forse ti attende un nuovo destino." />
+
+    <String Key="GameUI.Video.7" Value="Ma qualunque cosa accada," />
+
+    <String Key="GameUI.Video.8" Value="Custodisci questa verità nel cuore:" />
+
+    <String Key="GameUI.Video.9" Value="sei la mia adorata bambina." />
+
+    <String Key="GameUI.Video.10" Value="Ti auguro felicità eterna." />
+
+    <String Key="GameUI.Video.11" Value="E attraverso il tuo potere," />
+
+    <String Key="GameUI.Video.12" Value="la felicità possa giungere a tutti coloro che ti amano," />
+
+    <String Key="GameUI.Video.13" Value="e riportare questo mondo all'alba." />
+
+  </Dictionary>
+
+</Dictionaries>

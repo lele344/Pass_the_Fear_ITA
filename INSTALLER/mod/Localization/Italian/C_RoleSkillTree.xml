@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="RoleSkillTree.Name.2000112" Value="Cuore di giustizia" />
+
+    <String Key="RoleSkillTree.Name.2000111" Value="Fortuna del novizio" />
+
+    <String Key="RoleSkillTree.Name.2000121" Value="Raggio di fortuna" />
+
+    <String Key="RoleSkillTree.Name.2000122" Value="Contrattacco d'impeto" />
+
+    <String Key="RoleSkillTree.Name.2000123" Value="Fortuna mutevole" />
+
+    <String Key="RoleSkillTree.Name.2000131" Value="Alto spirito combattivo" />
+
+    <String Key="RoleSkillTree.Name.2000132" Value="Ruota del destino" />
+
+    <String Key="RoleSkillTree.Name.2000133" Value="Giustizia fulminea" />
+
+    <String Key="RoleSkillTree.Name.2000141" Value="Giustizia divina" />
+
+    <String Key="RoleSkillTree.Name.2000142" Value="Fortuna costante" />
+
+    <String Key="RoleSkillTree.Name.2000143" Value="È ora di contrattaccare" />
+
+    <String Key="RoleSkillTree.Name.2000151" Value="Fino alla fine" />
+
+    <String Key="RoleSkillTree.Name.2000152" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000153" Value="Sulla cresta dell'onda" />
+
+    <String Key="RoleSkillTree.Name.2000161" Value="Diventerò un eroe!" />
+
+    <String Key="RoleSkillTree.Name.2000162" Value="Eroe benedetto" />
+
+    <String Key="RoleSkillTree.Name.2000163" Value="Contrattacco disperato" />
+
+    <String Key="RoleSkillTree.Name.2000212" Value="Tutto o niente" />
+
+    <String Key="RoleSkillTree.Name.2000211" Value="Esperta di commercio" />
+
+    <String Key="RoleSkillTree.Name.2000221" Value="Salvadanaio di Lanny" />
+
+    <String Key="RoleSkillTree.Name.2000222" Value="Ancora una Volta" />
+
+    <String Key="RoleSkillTree.Name.2000223" Value="Cercatore d'oro" />
+
+    <String Key="RoleSkillTree.Name.2000231" Value="Contenimento del rischio" />
+
+    <String Key="RoleSkillTree.Name.2000232" Value="Attività sostenibile" />
+
+    <String Key="RoleSkillTree.Name.2000233" Value="Proiettile dorato fortunato" />
+
+    <String Key="RoleSkillTree.Name.2000241" Value="Goccia a goccia" />
+
+    <String Key="RoleSkillTree.Name.2000242" Value="Niente sprechi" />
+
+    <String Key="RoleSkillTree.Name.2000243" Value="I cacciatori\nnon tornano mai a mani vuote!" />
+
+    <String Key="RoleSkillTree.Name.2000251" Value="Compra sicurezza" />
+
+    <String Key="RoleSkillTree.Name.2000252" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000253" Value="Commercio felice" />
+
+    <String Key="RoleSkillTree.Name.2000261" Value="La tiratrice dorata" />
+
+    <String Key="RoleSkillTree.Name.2000262" Value="Grande vincitrice" />
+
+    <String Key="RoleSkillTree.Name.2000263" Value="Maestra del commercio" />
+
+    <String Key="RoleSkillTree.Name.2000312" Value="Proiettile d'argento fatale" />
+
+    <String Key="RoleSkillTree.Name.2000311" Value="Colpo geminato" />
+
+    <String Key="RoleSkillTree.Name.2000321" Value="Tempesta di proiettili" />
+
+    <String Key="RoleSkillTree.Name.2000322" Value="Sinergia di fuoco" />
+
+    <String Key="RoleSkillTree.Name.2000323" Value="Colpo geminato +" />
+
+    <String Key="RoleSkillTree.Name.2000331" Value="Centro perfetto" />
+
+    <String Key="RoleSkillTree.Name.2000332" Value="Proiettile d'argento fatale +" />
+
+    <String Key="RoleSkillTree.Name.2000333" Value="Spara e stermina!" />
+
+    <String Key="RoleSkillTree.Name.2000341" Value="Preda in vista" />
+
+    <String Key="RoleSkillTree.Name.2000342" Value="Proiettile con nucleo di piombo" />
+
+    <String Key="RoleSkillTree.Name.2000343" Value="Fuoco rapido" />
+
+    <String Key="RoleSkillTree.Name.2000351" Value="Ben preparato" />
+
+    <String Key="RoleSkillTree.Name.2000352" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000353" Value="Bottino di sopravvivenza" />
+
+    <String Key="RoleSkillTree.Name.2000361" Value="Tempesta mortale" />
+
+    <String Key="RoleSkillTree.Name.2000362" Value="Vecchio cacciatore" />
+
+    <String Key="RoleSkillTree.Name.2000363" Value="Triplo colpo" />
+
+    <String Key="RoleSkillTree.Name.2000411" Value="Da scarto a tesoro" />
+
+    <String Key="RoleSkillTree.Name.2000412" Value="Bomba selvaggia" />
+
+    <String Key="RoleSkillTree.Name.2000421" Value="Riciclaggio dei rottami" />
+
+    <String Key="RoleSkillTree.Name.2000422" Value="Modifica semplice" />
+
+    <String Key="RoleSkillTree.Name.2000423" Value="Assemblaggio di rottami" />
+
+    <String Key="RoleSkillTree.Name.2000431" Value="Bomba spezzarmatura" />
+
+    <String Key="RoleSkillTree.Name.2000432" Value="Bomba di Trasmutazione" />
+
+    <String Key="RoleSkillTree.Name.2000433" Value="Bomba a vuoto" />
+
+    <String Key="RoleSkillTree.Name.2000441" Value="Genio dell'assemblaggio" />
+
+    <String Key="RoleSkillTree.Name.2000442" Value="Bombe gemelle" />
+
+    <String Key="RoleSkillTree.Name.2000443" Value="Bomba a grappolo" />
+
+    <String Key="RoleSkillTree.Name.2000451" Value="Bomba curativa" />
+
+    <String Key="RoleSkillTree.Name.2000452" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000453" Value="Armatura di rottami" />
+
+    <String Key="RoleSkillTree.Name.2000461" Value="Specialista anti-corazzati" />
+
+    <String Key="RoleSkillTree.Name.2000462" Value="Assemblatrice leggendaria" />
+
+    <String Key="RoleSkillTree.Name.2000463" Value="Modifica esplosiva dei componenti" />
+
+    <String Key="RoleSkillTree.Name.2000512" Value="È ora di cacciare demoni" />
+
+    <String Key="RoleSkillTree.Name.2000511" Value="Freccia d'argento cacciademoni" />
+
+    <String Key="RoleSkillTree.Name.2000521" Value="Marchio di caccia" />
+
+    <String Key="RoleSkillTree.Name.2000522" Value="Nessuna via di fuga" />
+
+    <String Key="RoleSkillTree.Name.2000523" Value="Estirpa la radice" />
+
+    <String Key="RoleSkillTree.Name.2000531" Value="Momento doloroso" />
+
+    <String Key="RoleSkillTree.Name.2000532" Value="Nessuna pietà" />
+
+    <String Key="RoleSkillTree.Name.2000533" Value="Fluente" />
+
+    <String Key="RoleSkillTree.Name.2000541" Value="Danza cacciademoni" />
+
+    <String Key="RoleSkillTree.Name.2000542" Value="Attivazione automatica" />
+
+    <String Key="RoleSkillTree.Name.2000543" Value="Colpo invisibile" />
+
+    <String Key="RoleSkillTree.Name.2000551" Value="Combattimento prolungato" />
+
+    <String Key="RoleSkillTree.Name.2000552" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000553" Value="Sfreccia oltre" />
+
+    <String Key="RoleSkillTree.Name.2000561" Value="Freccia d'argento spezzademoni" />
+
+    <String Key="RoleSkillTree.Name.2000562" Value="Danza della morte" />
+
+    <String Key="RoleSkillTree.Name.2000563" Value="Freccia d'argento esplosiva" />
+
+    <String Key="RoleSkillTree.Name.2000612" Value="Ambra" />
+
+    <String Key="RoleSkillTree.Name.2000611" Value="Distruggili!" />
+
+    <String Key="RoleSkillTree.Name.2000621" Value="Combattimento coordinato" />
+
+    <String Key="RoleSkillTree.Name.2000622" Value="Soffio del drago +" />
+
+    <String Key="RoleSkillTree.Name.2000623" Value="Fiamma del drago brucia-armatura" />
+
+    <String Key="RoleSkillTree.Name.2000631" Value="Burrasca del drago spirituale" />
+
+    <String Key="RoleSkillTree.Name.2000632" Value="Soffi del drago multipli" />
+
+    <String Key="RoleSkillTree.Name.2000633" Value="Soffio del caos" />
+
+    <String Key="RoleSkillTree.Name.2000641" Value="Fiamma del drago esplosiva" />
+
+    <String Key="RoleSkillTree.Name.2000642" Value="Fiamma del drago temprante" />
+
+    <String Key="RoleSkillTree.Name.2000643" Value="Fiamma del drago eterna" />
+
+    <String Key="RoleSkillTree.Name.2000651" Value="Drago spirituale guardiano" />
+
+    <String Key="RoleSkillTree.Name.2000652" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000653" Value="Fiamma del drago debilitante" />
+
+    <String Key="RoleSkillTree.Name.2000661" Value="Maledizione del drago antico" />
+
+    <String Key="RoleSkillTree.Name.2000662" Value="Unità fra umano e drago" />
+
+    <String Key="RoleSkillTree.Name.2000663" Value="Proiettile draconico temprato" />
+
+    <String Key="RoleSkillTree.Name.2000711" Value="Ruota del destino" />
+
+    <String Key="RoleSkillTree.Name.2000712" Value="Formazione di carte stellari" />
+
+    <String Key="RoleSkillTree.Name.2000721" Value="Scelta del destino" />
+
+    <String Key="RoleSkillTree.Name.2000722" Value="Triplice destino" />
+
+    <String Key="RoleSkillTree.Name.2000723" Value="Destino rovesciato" />
+
+    <String Key="RoleSkillTree.Name.2000731" Value="Splendore della bacchetta" />
+
+    <String Key="RoleSkillTree.Name.2000732" Value="Carte-spada volanti" />
+
+    <String Key="RoleSkillTree.Name.2000733" Value="Presagio del calice" />
+
+    <String Key="RoleSkillTree.Name.2000741" Value="Amplificazione del pentacolo" />
+
+    <String Key="RoleSkillTree.Name.2000742" Value="Riflesso invertito" />
+
+    <String Key="RoleSkillTree.Name.2000743" Value="Stella infinita" />
+
+    <String Key="RoleSkillTree.Name.2000751" Value="Scambio del destino" />
+
+    <String Key="RoleSkillTree.Name.2000752" Value="Indomabile" />
+
+    <String Key="RoleSkillTree.Name.2000753" Value="Celerità stellare" />
+
+    <String Key="RoleSkillTree.Name.2000761" Value="Messaggera del destino" />
+
+    <String Key="RoleSkillTree.Name.2000762" Value="Danza delle stelle" />
+
+    <String Key="RoleSkillTree.Name.2000763" Value="Guida del destino" />
+
+    <String Key="RoleSkillTree.Description.2000112" Value="Alimentato dal &lt;color=#d6b85b&gt;Cuore di giustizia&lt;/color&gt;, Jester trova il coraggio e aumenta del 60% la cadenza di fuoco e la velocità di ricarica per 8 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000111" Value="Ogni 60 secondi, Jester ottiene &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt;, che gli permette di schivare il colpo successivo. &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; viene quindi consumata." />
+
+    <String Key="RoleSkillTree.Description.2000121" Value="Quando Jester possiede &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt;: probabilità di critico +15%, probabilità di &lt;link=\&quot;9034\&quot;&gt;Punizione&lt;/link&gt; +15%." />
+
+    <String Key="RoleSkillTree.Description.2000122" Value="Quando &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; viene consumata, Jester spara un proiettile d'argento contro il nemico più vicino, infliggendo il 280% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000123" Value="Ogni volta che Jester subisce danni, il tempo di recupero di &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; si riduce di 10 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000131" Value="Più bassa è la salute di Jester, più forte è l'effetto di &lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt;, che aumenta del 50% della salute mancante di Jester." />
+
+    <String Key="RoleSkillTree.Description.2000132" Value="Quando &lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt; viene attivato, Jester consuma immediatamente &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; e poi la recupera." />
+
+    <String Key="RoleSkillTree.Description.2000133" Value="&lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt; aumenta del 40% la cadenza di fuoco di Jester." />
+
+    <String Key="RoleSkillTree.Description.2000141" Value="Quando Jester possiede &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt;, i danni critici aumentano del 30%." />
+
+    <String Key="RoleSkillTree.Description.2000142" Value="Il tempo di recupero di &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; si riduce di 30 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000143" Value="Quando &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; viene consumata, i danni finali di Jester aumentano del 40% per 8 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000151" Value="Dopo aver attivato &lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt;, la salute di Jester non può scendere sotto 1 per 5 secondi. Se subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt; con l'indicatore della suprema pieno, &lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt; si attiva automaticamente." />
+
+    <String Key="RoleSkillTree.Description.2000152" Value="Quando Jester subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt;, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000153" Value="Quando &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; viene consumata, Jester ha il 30% di probabilità di recuperarla." />
+
+    <String Key="RoleSkillTree.Description.2000161" Value="&lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt; dura 4 secondi in più e aumenta inoltre del 60% la velocità di movimento di Jester, del 40% la velocità di ricarica e del 40% i danni finali." />
+
+    <String Key="RoleSkillTree.Description.2000162" Value="Quando Jester spara sotto l'effetto di &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt;, ha una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 12% di attivare gratuitamente &lt;color=#d6b85b&gt;[Cuore di giustizia]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000163" Value="Quando &lt;color=#d6b85b&gt;[Fortuna del novizio]&lt;/color&gt; viene consumata, Jester ricarica immediatamente tutti i proiettili e, con il colpo successivo, spara un proiettile della giustizia aggiuntivo che infligge il 900% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000212" Value="Aumenta del 100% i danni finali e del 60% i danni subiti per 8 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000211" Value="Dopo che Lanny spende 200 monete, ottiene 1 &lt;color=#d6b85b&gt;reliquia epica&lt;/color&gt; &lt;color=#bd30e7&gt;non identificata&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000221" Value="La prima volta che Lanny apre un forziere, ottiene la sua reliquia esclusiva: &lt;color=#05B2EA&gt;Salvadanaio di Lanny&lt;/color&gt;.\n \n&lt;color=#05B2EA&gt;Salvadanaio di Lanny&lt;/color&gt;\n&lt;color=#d6b85b&gt;Allo smantellamento&lt;/color&gt;: conferisce un numero di monete pari a quelle possedute." />
+
+    <String Key="RoleSkillTree.Description.2000222" Value="&lt;color=#d6b85b&gt;[Esperta di commercio]&lt;/color&gt; può attivarsi due volte, ma la seconda attivazione costa il doppio delle monete." />
+
+    <String Key="RoleSkillTree.Description.2000223" Value="Monete ottenute +20%." />
+
+    <String Key="RoleSkillTree.Description.2000231" Value="&lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt; non aumenta più i danni subiti da Lanny." />
+
+    <String Key="RoleSkillTree.Description.2000232" Value="Durata di &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt; +50%." />
+
+    <String Key="RoleSkillTree.Description.2000233" Value="Mentre è sotto l'effetto di &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt;, Lanny ottiene +30% alla probabilità di critico." />
+
+    <String Key="RoleSkillTree.Description.2000241" Value="Per ogni 10 monete raccolte, il bonus ai danni finali di &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt; aumenta dell'1%, fino a 60 accumuli." />
+
+    <String Key="RoleSkillTree.Description.2000242" Value="Cadenza di fuoco +15%.\nQuando &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt; è pronto, Lanny lo attiva automaticamente colpendo un nemico." />
+
+    <String Key="RoleSkillTree.Description.2000243" Value="La prima volta che usa &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt; in una partita, Lanny ottiene 1 reliquia casuale &lt;color=#f4a51c&gt;non leggendaria&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000251" Value="Se Lanny possiede più di 25 monete quando subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt;, ripristina il 30% della salute al costo di 25 monete.\nOgni attivazione raddoppia il costo." />
+
+    <String Key="RoleSkillTree.Description.2000252" Value="Quando Lanny subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt;, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000253" Value="Dopo l'attivazione di &lt;color=#d6b85b&gt;[Esperta di commercio]&lt;/color&gt;, Lanny ottiene 35 &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000261" Value="Mentre è sotto l'effetto di &lt;color=#d6b85b&gt;[Tutto o niente]&lt;/color&gt;, ogni colpo spara una moneta aggiuntiva che infligge al bersaglio &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt; pari al 100% dell'attacco dei proiettili." />
+
+    <String Key="RoleSkillTree.Description.2000262" Value="Dopo l'attivazione di &lt;color=#d6b85b&gt;[Esperta di commercio]&lt;/color&gt;, Lanny ottiene la sua reliquia esclusiva: &lt;color=#D77D3A&gt;Catalizzatore di forgia&lt;/color&gt;.\n \n&lt;color=#D77D3A&gt;Moneta portafortuna universale&lt;/color&gt;\nPuò essere forgiata con qualsiasi reliquia.\n&lt;color=#d6b85b&gt;&lt;link=\&quot;9022\&quot;&gt;[Frantumazione]&lt;/link&gt;&lt;/color&gt;: conferisce permanentemente 7 accumuli di &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;, &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt; e &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000263" Value="Potenzia &lt;color=#d6b85b&gt;[Esperta di commercio]&lt;/color&gt; affinché ricompensi con 1 &lt;color=#d6b85b&gt;reliquia leggendaria&lt;/color&gt; &lt;color=#D77D3A&gt;non identificata&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000312" Value="Spara 5 proiettili d'argento contro nemici casuali in un'ampia area circostante, ciascuno dei quali infligge il 140% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000311" Value="Mentre spari, hai il 15% di probabilità di attivare &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt;, sparando 1 proiettile aggiuntivo." />
+
+    <String Key="RoleSkillTree.Description.2000321" Value="Dopo aver lanciato &lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt;, i 3 colpi successivi attivano sicuramente &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000322" Value="&lt;color=#d6b85b&gt;Quando usi l'abilità di battaglia&lt;/color&gt;, il colpo successivo attiva sicuramente &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000323" Value="Probabilità di attivazione di &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt; +10%." />
+
+    <String Key="RoleSkillTree.Description.2000331" Value="&lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt; infligge danni doppi con un colpo critico." />
+
+    <String Key="RoleSkillTree.Description.2000332" Value="Danni finali di &lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt; +60%." />
+
+    <String Key="RoleSkillTree.Description.2000333" Value="&lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt; spara 3 proiettili aggiuntivi e può perforare i nemici." />
+
+    <String Key="RoleSkillTree.Description.2000341" Value="Quando &lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt; colpisce un bersaglio, applica &lt;color=#d6b85b&gt;[Marchio del cacciatore]&lt;/color&gt;, facendo sì che il bersaglio subisca il 50% di danni aggiuntivi per 6 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000342" Value="Attacco dei proiettili +20%." />
+
+    <String Key="RoleSkillTree.Description.2000343" Value="&lt;color=#d6b85b&gt;Ricarica&lt;/color&gt;: aumenta del 20% la cadenza di fuoco di Marcus per 3 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000351" Value="All'inizio della partita, Marcus ottiene 30 &lt;color=#11f7ef&gt;[Armatura]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000352" Value="Quando Marcus subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt;, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000353" Value="Quando la salute di Marcus scende sotto il 20%, ogni colpo a segno ripristina l'1% della sua salute massima." />
+
+    <String Key="RoleSkillTree.Description.2000361" Value="Quando &lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt; colpisce un nemico, ha il 50% di probabilità di attivare l'effetto di &lt;color=#d6b85b&gt;&lt;color=#d6b85b&gt;&lt;link=\&quot;9033\&quot;&gt;[Trasmutazione]&lt;/link&gt;&lt;/color&gt;&lt;/color&gt; dell'arma attuale." />
+
+    <String Key="RoleSkillTree.Description.2000362" Value="Quando si attiva &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt;, hai una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 40% di sparare gratuitamente un &lt;color=#d6b85b&gt;[Proiettile d'argento fatale]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000363" Value="Probabilità di attivazione di &lt;color=#d6b85b&gt;[Colpo geminato]&lt;/color&gt; +8%.\nQuando si attiva, spara anche 1 proiettile aggiuntivo." />
+
+    <String Key="RoleSkillTree.Description.2000411" Value="Ogni {1002:1001} armi o componenti d'arma &lt;color=#d6b85b&gt;smantellati&lt;/color&gt;, ottieni casualmente 1 arma o componente d'arma &lt;color=#d6b85b&gt;non identificato&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000412" Value="Jenny lancia una &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; contro il nemico più vicino entro 1000 di portata. La bomba esplode e infligge ai nemici nell'area il 600% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000421" Value="Quando si attiva &lt;color=#d6b85b&gt;[Da scarto a tesoro]&lt;/color&gt;, conferisce 10 componenti aggiuntivi." />
+
+    <String Key="RoleSkillTree.Description.2000422" Value="Per ogni 10 componenti posseduti, tutti i danni aumentano dell'1%, fino al 30%." />
+
+    <String Key="RoleSkillTree.Description.2000423" Value="Alla seconda attivazione di &lt;color=#d6b85b&gt;[Da scarto a tesoro]&lt;/color&gt; in ogni partita, potenzia la Bomba selvaggia dell'abilità attiva, aumentando del 50% i danni finali inflitti e del 20% l'area." />
+
+    <String Key="RoleSkillTree.Description.2000431" Value="I nemici colpiti da &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; subiscono il 15% di danni aggiuntivi da tutte le fonti per 8 secondi. Si accumula fino a 3 volte." />
+
+    <String Key="RoleSkillTree.Description.2000432" Value="Quando &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; colpisce i nemici, ha il 25% di probabilità di attivare l'&lt;color=#d6b85b&gt;effetto di Trasmutazione&lt;/color&gt; dell'arma attuale di Jenny." />
+
+    <String Key="RoleSkillTree.Description.2000433" Value="Quando &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; colpisce i nemici, crea inoltre un vuoto di 500 metri che attira verso il centro i nemici vicini." />
+
+    <String Key="RoleSkillTree.Description.2000441" Value="Il numero di smantellamenti necessari per attivare &lt;color=#d6b85b&gt;[Da scarto a tesoro]&lt;/color&gt; si riduce di 1." />
+
+    <String Key="RoleSkillTree.Description.2000442" Value="Lanciare &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; ha il 50% di probabilità di scagliare 1 bomba aggiuntiva. In combattimento, se &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; è pronta, viene lanciata automaticamente quando i proiettili vanno a segno." />
+
+    <String Key="RoleSkillTree.Description.2000443" Value="Quando &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; esplode, disperde 6 bombe-gatto secondarie entro 200 metri. Ciascuna infligge il 20% dei danni della bomba originale." />
+
+    <String Key="RoleSkillTree.Description.2000451" Value="Quando Jenny usa &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt; con meno del 20% di salute, ripristina il 10% della salute perduta." />
+
+    <String Key="RoleSkillTree.Description.2000452" Value="Quando Jenny subisce un colpo fatale, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000453" Value="Quando si attiva &lt;color=#d6b85b&gt;[Da scarto a tesoro]&lt;/color&gt;, conferisce armatura pari al 10% della salute massima." />
+
+    <String Key="RoleSkillTree.Description.2000461" Value="Infliggi il 30% di danni aggiuntivi ai nemici élite e ai boss. Dopo aver eliminato un boss, viene inoltre rilasciata 1 arma o componente d'arma." />
+
+    <String Key="RoleSkillTree.Description.2000462" Value="Alla quinta attivazione di &lt;color=#d6b85b&gt;[Da scarto a tesoro]&lt;/color&gt; in ogni partita, ottieni 1 &lt;color=#d6b85b&gt;arma o componente d'arma&lt;/color&gt; &lt;color=#D77D3A&gt;leggendario non identificato&lt;/color&gt;. Quando possiedi armi o componenti d'arma di qualità leggendaria o superiore, i danni finali aumentano del 15%." />
+
+    <String Key="RoleSkillTree.Description.2000463" Value="Usare l'abilità di battaglia conferisce una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 23% di lanciare gratuitamente 1 &lt;color=#d6b85b&gt;[Bomba selvaggia]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000512" Value="Entra in &lt;color=#d6b85b&gt;È ora di cacciare demoni&lt;/color&gt; per 8 secondi, aumentando del 20% la probabilità di critico, la cadenza di fuoco e la velocità di ricarica di Elena. La sua schivata viene sostituita dallo &lt;color=#d6b85b&gt;Scatto&lt;/color&gt;, che le permette di sparare e ricaricare mentre &lt;color=#d6b85b&gt;scatta&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000511" Value="&lt;color=#d6b85b&gt;Dopo aver sparato&lt;/color&gt;: la prossima schivata di Elena scocca una &lt;color=#d6b85b&gt;Freccia d'argento cacciademoni&lt;/color&gt; contro il nemico più vicino, infliggendo il 30% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000521" Value="Quando &lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt; colpisce, marchia il nemico, facendogli subire il 15% di danni aggiuntivi per 3 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000522" Value="Quando si attiva &lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt;, hai una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 60% di scoccare 1 freccia aggiuntiva." />
+
+    <String Key="RoleSkillTree.Description.2000523" Value="&lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt; infligge il 70% di danni finali aggiuntivi ai nemici con meno del 50% di salute." />
+
+    <String Key="RoleSkillTree.Description.2000531" Value="Durata di &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt; +50%." />
+
+    <String Key="RoleSkillTree.Description.2000532" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, i danni critici di Elena aumentano del 40%." />
+
+    <String Key="RoleSkillTree.Description.2000533" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, la cadenza di fuoco e la velocità di ricarica di Elena aumentano del 30%." />
+
+    <String Key="RoleSkillTree.Description.2000541" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, la schivata di Elena scocca automaticamente una &lt;color=#d6b85b&gt;Freccia d'argento cacciademoni&lt;/color&gt; contro il nemico più vicino senza dover prima sparare. In combattimento, se &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt; è pronto, schivare lo attiva automaticamente." />
+
+    <String Key="RoleSkillTree.Description.2000542" Value="La condizione di attivazione di &lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt; diventa: mentre spari, hai una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 60% di scoccare 1 &lt;color=#d6b85b&gt;Freccia d'argento cacciademoni&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000543" Value="Elena infligge il 40% di danni aggiuntivi ai nemici con più del 75% di salute." />
+
+    <String Key="RoleSkillTree.Description.2000551" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, se Elena ha meno del 35% di salute, ripristina ogni secondo il 2% della salute massima e aumenta del 40% la velocità di movimento." />
+
+    <String Key="RoleSkillTree.Description.2000552" Value="Quando Elena subisce un &lt;color=#e92f2f&gt;colpo fatale&lt;/color&gt;, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000553" Value="La finestra d'invincibilità della schivata di Elena viene prolungata di 0,1 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000561" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, &lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt; infligge il 400% dei danni e scocca 1 freccia aggiuntiva." />
+
+    <String Key="RoleSkillTree.Description.2000562" Value="Durante &lt;color=#d6b85b&gt;[È ora di cacciare demoni]&lt;/color&gt;, i colpi di Elena non consumano proiettili." />
+
+    <String Key="RoleSkillTree.Description.2000563" Value="Quando &lt;color=#d6b85b&gt;[Freccia d'argento cacciademoni]&lt;/color&gt; colpisce, scaglia nell'area vicina 5 &lt;color=#d6b85b&gt;schegge di freccia d'argento&lt;/color&gt; perforanti. Ogni scheggia infligge il 25% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000612" Value="Evoca Amber. Ogni secondo, Amber soffia &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; contro i nemici, infliggendo l'80% dei danni elementali dell'arma principale e applicando &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt;.\n &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt;: infligge ogni secondo, per 4 secondi, danni elementali dell'arma principale pari al 10% dei DPS dell'arma. Si accumula fino a 5 volte." />
+
+    <String Key="RoleSkillTree.Description.2000611" Value="Amber entra in &lt;color=#d6b85b&gt;[Furia]&lt;/color&gt;, aumentando del 100% i danni finali e la velocità d'attacco per 10 secondi." />
+
+    <String Key="RoleSkillTree.Description.2000621" Value="Quando lanci l'abilità di battaglia, ordini immediatamente ad Amber di attaccare una volta." />
+
+    <String Key="RoleSkillTree.Description.2000622" Value="Danni base del &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; di Amber +100%." />
+
+    <String Key="RoleSkillTree.Description.2000623" Value="I nemici affetti da &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt; subiscono il 10% di danni aggiuntivi da tutte le fonti." />
+
+    <String Key="RoleSkillTree.Description.2000631" Value="Mentre Amber è in &lt;color=#d6b85b&gt;[Furia]&lt;/color&gt;, cadenza di fuoco di Long Tong +45%." />
+
+    <String Key="RoleSkillTree.Description.2000632" Value="Mentre Amber è in &lt;color=#d6b85b&gt;[Furia]&lt;/color&gt;, sferra 2 &lt;color=#d6b85b&gt;[Soffi del drago]&lt;/color&gt; aggiuntivi." />
+
+    <String Key="RoleSkillTree.Description.2000633" Value="Mentre Amber è in &lt;color=#d6b85b&gt;[Furia]&lt;/color&gt;, quando &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; colpisce un nemico, ha il 25% di probabilità di attivare direttamente l'effetto di Trasmutazione dell'arma attuale di Long Tong." />
+
+    <String Key="RoleSkillTree.Description.2000641" Value="Quando Amber sferra &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt;, ha il 30% di probabilità di emettere 3 &lt;color=#d6b85b&gt;[Soffi del drago minori]&lt;/color&gt;, ciascuno dei quali infligge metà dei danni di &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000642" Value="Mentre Amber è in &lt;color=#d6b85b&gt;[Furia]&lt;/color&gt;, quando &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; colpisce, danneggia i nemici entro 300 di raggio dal bersaglio e li attira verso di esso." />
+
+    <String Key="RoleSkillTree.Description.2000643" Value="Danni base di &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt; +100%, accumuli massimi +2 e non scade più." />
+
+    <String Key="RoleSkillTree.Description.2000651" Value="Quando Long Tong subisce danni con meno del 25% di salute, Amber li blocca al suo posto. Amber entra poi in letargo finché Long Tong non usa nuovamente &lt;color=#d6b85b&gt;[Distruggili!]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000652" Value="Quando Long Tong subisce un colpo fatale, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000653" Value="I danni subiti da Long Tong dai nemici affetti da &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt; si riducono del 30%." />
+
+    <String Key="RoleSkillTree.Description.2000661" Value="Quando Amber sferra &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt;, ha il 10% di probabilità di azzerare il tempo di recupero dell'abilità di battaglia.\n I danni di &lt;color=#d6b85b&gt;[Soffio del drago]&lt;/color&gt; e &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt; di Amber aumentano del 40% del tuo bonus ai &lt;color=#a024ff&gt;danni delle abilità di battaglia&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000662" Value="Mentre spari, hai una &lt;color=#99b7bb&gt;&lt;link=\&quot;9035\&quot;&gt;probabilità adattiva&lt;/link&gt;&lt;/color&gt; del 10% di lanciare gratuitamente &lt;color=#d6b85b&gt;[Distruggili!]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000663" Value="Quando i proiettili colpiscono nemici affetti da &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt;, hanno il 25% di probabilità di attivare &lt;color=#d6b85b&gt;[Esplosione della Fiamma del drago]&lt;/color&gt;, infliggendo al bersaglio e ai nemici entro 150 metri danni elementali dell'arma attuale pari al 40% dei danni dei proiettili. Ogni accumulo di &lt;color=#d6b85b&gt;[Fiamma del drago]&lt;/color&gt; aumenta questi danni del 100%." />
+
+    <String Key="RoleSkillTree.Description.2000711" Value="Quando entri in un crocevia, ti vengono mostrate 2 &lt;color=#d6b85b&gt;[Carte dei tarocchi]&lt;/color&gt; casuali. Puoi sceglierne 1 e ottenerne temporaneamente l'effetto fino al prossimo ingresso in un crocevia, senza occupare uno slot per carte dei tarocchi." />
+
+    <String Key="RoleSkillTree.Description.2000712" Value="Evoca il potere delle stelle. Stella ottiene 5 accumuli di &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;. &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;: il prossimo colpo spara 1 &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; aggiuntiva, che infligge il 200% dei &lt;color=#d6b85b&gt;danni elementali dell'arma attuale&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000721" Value="Se la &lt;color=#d6b85b&gt;[Carta dei tarocchi]&lt;/color&gt; scelta da [Ruota del destino] è diritta, ottieni permanentemente 15 accumuli di &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt;. Se è rovesciata, ottieni permanentemente 15 accumuli di &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000722" Value="[Ruota del destino] mostra 3 &lt;color=#d6b85b&gt;[Carte dei tarocchi]&lt;/color&gt; casuali." />
+
+    <String Key="RoleSkillTree.Description.2000723" Value="Quando [Ruota del destino] rivela una carta dei tarocchi, puoi rovesciarla." />
+
+    <String Key="RoleSkillTree.Description.2000731" Value="Ogni accumulo di &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt; aumenta del 10% i danni delle abilità di battaglia. Quando &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; infligge danni, ha il 20% di probabilità di azzerare il tempo di recupero dell'abilità di battaglia." />
+
+    <String Key="RoleSkillTree.Description.2000732" Value="Danni di &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; +30%; può perforare i nemici." />
+
+    <String Key="RoleSkillTree.Description.2000733" Value="Quando &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; infligge danni, ha il 50% di probabilità di attivare l'effetto di Trasmutazione dell'arma attuale." />
+
+    <String Key="RoleSkillTree.Description.2000741" Value="Quando lanci [Formazione di carte stellari], ottieni 5 accumuli aggiuntivi di &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000742" Value="Le carte dei tarocchi di [Ruota del destino] potenziano Stella. Diritta: ogni volta che ottieni &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;, ottieni 1 accumulo aggiuntivo. Rovescio: &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; crea all'impatto un'esplosione stellare che infligge metà dei danni entro 250 metri dal bersaglio." />
+
+    <String Key="RoleSkillTree.Description.2000743" Value="Quando consumi &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;, hai il 30% di probabilità di recuperare 1 accumulo di &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;." />
+
+    <String Key="RoleSkillTree.Description.2000751" Value="Quando Stella subisce un colpo fatale, distrugge casualmente 1 carta dei tarocchi e ripristina il 25% della salute massima." />
+
+    <String Key="RoleSkillTree.Description.2000752" Value="Quando Stella subisce un colpo fatale, ripristina immediatamente il 50% della salute massima. Si attiva una volta per partita." />
+
+    <String Key="RoleSkillTree.Description.2000753" Value="Dopo aver consumato &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;, velocità di movimento +5% per 8 secondi. Si accumula fino a 10 volte." />
+
+    <String Key="RoleSkillTree.Description.2000761" Value="Dopo aver selezionato un personaggio, [Ruota del destino] si attiva una volta e ottieni permanentemente l'effetto di quella carta dei tarocchi." />
+
+    <String Key="RoleSkillTree.Description.2000762" Value="Quando usi l'abilità di battaglia: ottieni 1 accumulo di &lt;color=#d6b85b&gt;[Luce stellare]&lt;/color&gt;. Quando ottieni Luce stellare, &lt;color=#d6b85b&gt;[Carta stellare]&lt;/color&gt; ha il 30% di probabilità di sparare 1 carta aggiuntiva." />
+
+    <String Key="RoleSkillTree.Description.2000763" Value="Quando gli slot delle carte dei tarocchi sono pieni, ottieni casualmente 1 &lt;color=#D77D3A&gt;reliquia esclusiva&lt;/color&gt; per una carta dei tarocchi che possiedi." />
+
+    <String Key="RoleSkillTree.UpDescription.2000211" Value="Monete spese: &lt;color=#d6b85b&gt;{1001:1844}/{0}&lt;/color&gt;&lt;/link&gt;." />
+
+    <String Key="RoleSkillTree.UpDescription.2000411" Value="Attivazioni: &lt;color=#d6b85b&gt;{1001:1994}/{1002:1001}&lt;/color&gt;&lt;/link&gt;." />
+
+    <String Key="RoleSkillTree.UpDescription.2000423" Value="Attivazioni: &lt;color=#d6b85b&gt;{1001:1844}/{0}&lt;/color&gt;&lt;/link&gt;." />
+
+    <String Key="RoleSkillTree.UpDescription.2000462" Value="Attivazioni: &lt;color=#d6b85b&gt;{1001:1844}/{0}&lt;/color&gt;&lt;/link&gt;." />
+
+    <String Key="RoleSkillTree.CompleteDescription.2000211" Value="Missione completata." />
+
+    <String Key="RoleSkillTree.CompleteDescription.2000423" Value="Missione completata." />
+
+    <String Key="RoleSkillTree.CompleteDescription.2000462" Value="Missione completata." />
+
+  </Dictionary>
+
+</Dictionaries>

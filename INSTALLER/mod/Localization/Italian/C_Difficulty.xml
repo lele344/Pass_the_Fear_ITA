@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Difficulty.DifficultyName.1101" Value="Viaggio" />
+
+    <String Key="Difficulty.DifficultyName.1201" Value="Viaggio" />
+
+    <String Key="Difficulty.DifficultyName.2101" Value="Comune" />
+
+    <String Key="Difficulty.DifficultyName.3101" Value="Difficile" />
+
+    <String Key="Difficulty.DifficultyName.3201" Value="Difficile" />
+
+    <String Key="Difficulty.DifficultyName.3202" Value="Difficile" />
+
+    <String Key="Difficulty.DifficultyName.4101" Value="Incubo" />
+
+    <String Key="Difficulty.DifficultyName.4201" Value="Incubo" />
+
+    <String Key="Difficulty.DifficultyName.4202" Value="Incubo" />
+
+    <String Key="Difficulty.DifficultyName.5101" Value="Inferno" />
+
+    <String Key="Difficulty.DifficultyName.5201" Value="Inferno" />
+
+    <String Key="Difficulty.DifficultyName.5202" Value="Inferno" />
+
+    <String Key="Difficulty.DifficultyName.6101" Value="Realtà" />
+
+    <String Key="Difficulty.DifficultyName.6201" Value="Realtà" />
+
+    <String Key="Difficulty.DifficultyName.6202" Value="Realtà" />
+
+    <String Key="Difficulty.Description.1101" Value="&lt;color=#3dda4f&gt;Subisci il 50% di danni in meno.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.1201" Value="&lt;color=#f44f06&gt;Gemme dell'Anima ottenute ed ESP della squadra ottenuta -50%.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.2101" Value="Nessun effetto speciale." />
+
+    <String Key="Difficulty.Description.3101" Value="&lt;color=#3dda4f&gt;Un cacciatore esperto sa riconoscere i tesori. La probabilità di ottenere oggetti di alta qualità aumenta leggermente.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.3201" Value="&lt;color=#f44f06&gt;Prima della partenza, rivela una Cicatrice di Battaglia del Caos.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.3202" Value="&lt;color=#f44f06&gt;La Calamità si diffonde. Compaiono nemici del capitolo successivo.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.4101" Value="&lt;color=#3dda4f&gt;Un cacciatore esperto sa riconoscere i tesori. La probabilità di ottenere oggetti di alta qualità aumenta leggermente.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.4201" Value="&lt;color=#f44f06&gt;Prima della partenza, rivela 2 Cicatrici di Battaglia del Caos.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.4202" Value="&lt;color=#f44f06&gt;La Calamità si diffonde. Compaiono nemici dei 2 capitoli successivi.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.5101" Value="&lt;color=#3dda4f&gt;La fortuna del cacciatore migliora. La probabilità di ottenere oggetti di alta qualità aumenta.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.5201" Value="&lt;color=#f44f06&gt;Prima della partenza, rivela 3 Cicatrici di Battaglia del Caos.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.5202" Value="&lt;color=#f44f06&gt;La Calamità si diffonde. Compaiono nemici dei 3 capitoli successivi.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.6101" Value="&lt;color=#3dda4f&gt;Il cacciatore diventa un maestro cercatore di tesori. La probabilità di ottenere oggetti di alta qualità aumenta notevolmente.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.6201" Value="&lt;color=#f44f06&gt;Prima della partenza, rivela 3 Cicatrici di Battaglia del Caos. Ogni capitolo rivela 1 Cicatrice di Battaglia del Caos aggiuntiva.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.6202" Value="&lt;color=#f44f06&gt;La Calamità si diffonde. Compaiono nemici dei 4 capitoli successivi.&lt;/color&gt;" />
+
+  </Dictionary>
+
+</Dictionaries>

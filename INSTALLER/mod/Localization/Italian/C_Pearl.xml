@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Dictionaries>
+
+  <Dictionary Language="Italian">
+
+    <String Key="Pearl.Name.51101" Value="Preparazione: moneta" />
+
+    <String Key="Pearl.Name.51102" Value="Preparazione: salvadanaio" />
+
+    <String Key="Pearl.Name.51103" Value="Preparazione: reliquia leggendaria" />
+
+    <String Key="Pearl.Name.51104" Value="Preparazione: moneta portafortuna universale" />
+
+    <String Key="Pearl.Name.51105" Value="Preparazione: fornace" />
+
+    <String Key="Pearl.Name.51201" Value="Ira dell'artigiano" />
+
+    <String Key="Pearl.Name.51202" Value="Martello leggendario dell'artigiano" />
+
+    <String Key="Pearl.Name.51203" Value="Pozione di clonazione dell'artigiano" />
+
+    <String Key="Pearl.Name.51301" Value="Merci nascoste" />
+
+    <String Key="Pearl.Name.51302" Value="Buono sconto" />
+
+    <String Key="Pearl.Name.51401" Value="Tiro +" />
+
+    <String Key="Pearl.Name.51402" Value="Trasmutazione +" />
+
+    <String Key="Pearl.Name.51403" Value="Abilità di battaglia +" />
+
+    <String Key="Pearl.Name.51404" Value="Elemento +" />
+
+    <String Key="Pearl.Name.51501" Value="Reminiscenza di Hotty" />
+
+    <String Key="Pearl.Name.51502" Value="Reminiscenza di Ella" />
+
+    <String Key="Pearl.Name.51503" Value="Reminiscenza della Piantina in vaso" />
+
+    <String Key="Pearl.Name.51504" Value="Reminiscenza del Maestro illusionista" />
+
+    <String Key="Pearl.Name.51505" Value="Reminiscenza della Danzatrice" />
+
+    <String Key="Pearl.Name.51506" Value="Reminiscenza della Domatrice di bestie" />
+
+    <String Key="Pearl.Name.51507" Value="Reminiscenza della Benedizione su Alicia" />
+
+    <String Key="Pearl.Name.51508" Value="Reminiscenza di Raven" />
+
+    <String Key="Pearl.Name.51509" Value="Reminiscenza dei Tre Cavalieri" />
+
+    <String Key="Pearl.Name.51510" Value="Reminiscenza di Wavelock, unita come un sol uomo" />
+
+    <String Key="Pearl.Name.51511" Value="Reminiscenza del Raccoglitore di Cadaveri" />
+
+    <String Key="Pearl.Name.51512" Value="Reminiscenza dei Peccati di Wavelock" />
+
+    <String Key="Pearl.Name.51513" Value="Reminiscenza di Lorelei, Cavaliera della Dea" />
+
+    <String Key="Pearl.Name.51514" Value="Reminiscenza di Alicia" />
+
+    <String Key="Pearl.Name.51901" Value="Essenza del Matto" />
+
+    <String Key="Pearl.Name.51902" Value="Essenza del Mago" />
+
+    <String Key="Pearl.Name.51903" Value="Essenza della Papessa" />
+
+    <String Key="Pearl.Name.51904" Value="Essenza dell'Imperatrice" />
+
+    <String Key="Pearl.Name.51905" Value="Essenza dell'Imperatore" />
+
+    <String Key="Pearl.Name.51906" Value="Essenza del Papa" />
+
+    <String Key="Pearl.Name.51907" Value="Essenza degli Amanti" />
+
+    <String Key="Pearl.Name.51908" Value="Essenza del Carro" />
+
+    <String Key="Pearl.Name.51909" Value="Essenza della Forza" />
+
+    <String Key="Pearl.Name.51910" Value="Essenza dell'Eremita" />
+
+    <String Key="Pearl.Name.51911" Value="Essenza della Fortuna" />
+
+    <String Key="Pearl.Name.51912" Value="Essenza della Giustizia" />
+
+    <String Key="Pearl.Name.51913" Value="Essenza dell'Appeso" />
+
+    <String Key="Pearl.Name.51914" Value="Essenza della Morte" />
+
+    <String Key="Pearl.Name.51915" Value="Essenza della Temperanza" />
+
+    <String Key="Pearl.Name.51916" Value="Essenza del Diavolo" />
+
+    <String Key="Pearl.Name.51917" Value="Essenza della Torre Bianca" />
+
+    <String Key="Pearl.Name.51918" Value="Essenza della Stella" />
+
+    <String Key="Pearl.Name.51919" Value="Essenza della Luna" />
+
+    <String Key="Pearl.Name.51920" Value="Essenza del Sole" />
+
+    <String Key="Pearl.Name.51921" Value="Essenza del Giudizio" />
+
+    <String Key="Pearl.Name.51922" Value="Essenza del Mondo" />
+
+    <String Key="Pearl.Name.52101" Value="Resistenza al fuoco" />
+
+    <String Key="Pearl.Name.52102" Value="Resistenza fisica" />
+
+    <String Key="Pearl.Name.52103" Value="Resistenza all'acido" />
+
+    <String Key="Pearl.Name.52104" Value="Resistenza elettrica" />
+
+    <String Key="Pearl.Name.52105" Value="Resistenza al gelo" />
+
+    <String Key="Pearl.Name.52201" Value="Scudo oscuro" />
+
+    <String Key="Pearl.Name.52202" Value="Scudo oscuro +" />
+
+    <String Key="Pearl.Name.52301" Value="Dono oscuro" />
+
+    <String Key="Pearl.Name.52302" Value="Dono oscuro +" />
+
+    <String Key="Pearl.Name.52303" Value="Dono oscuro ++" />
+
+    <String Key="Pearl.Name.52401" Value="Componente d'arma arrugginito" />
+
+    <String Key="Pearl.Name.52402" Value="Proiettile arrugginito" />
+
+    <String Key="Pearl.Name.52403" Value="Componente d'arma confiscato" />
+
+    <String Key="Pearl.Name.52404" Value="Proiettile confiscato" />
+
+    <String Key="Pearl.Name.52501" Value="Compulsione" />
+
+    <String Key="Pearl.Name.52502" Value="Fotosensibilità" />
+
+    <String Key="Pearl.Name.52503" Value="Deperimento" />
+
+    <String Key="Pearl.Name.52504" Value="Senza parole" />
+
+    <String Key="Pearl.Name.52505" Value="Distacco" />
+
+    <String Key="Pearl.Name.52506" Value="Irrequietezza" />
+
+    <String Key="Pearl.Name.52507" Value="Perdita di memoria" />
+
+    <String Key="Pearl.Name.52508" Value="Debolezza muscolare" />
+
+    <String Key="Pearl.Name.52509" Value="Zoppia" />
+
+    <String Key="Pearl.Name.52510" Value="Agitazione" />
+
+    <String Key="Pearl.Name.52511" Value="Snobismo" />
+
+    <String Key="Pearl.Name.52601" Value="Vendetta" />
+
+    <String Key="Pearl.Name.52602" Value="Assorbimento vitale" />
+
+    <String Key="Pearl.Name.52603" Value="Esplosione di ghiaccio" />
+
+    <String Key="Pearl.Name.52604" Value="Pozza velenosa" />
+
+    <String Key="Pearl.Name.52605" Value="Lotta" />
+
+    <String Key="Pearl.Name.52701" Value="Territorio del boss" />
+
+    <String Key="Pearl.Name.52702" Value="Territorio dei pesci piccoli" />
+
+    <String Key="Pearl.Name.52801" Value="Caccia alla lumaca" />
+
+    <String Key="Pearl.Name.52802" Value="Caccia alla chimera" />
+
+    <String Key="Pearl.Name.52803" Value="Caccia al comandante" />
+
+    <String Key="Pearl.Name.52901" Value="Scherno del Matto" />
+
+    <String Key="Pearl.Name.52902" Value="Trucco del Mago" />
+
+    <String Key="Pearl.Name.52903" Value="Papessa caduta" />
+
+    <String Key="Pearl.Name.52904" Value="Imperatrice impura" />
+
+    <String Key="Pearl.Name.52905" Value="Ostinazione dell'Imperatore" />
+
+    <String Key="Pearl.Name.52906" Value="Congiura del Papa" />
+
+    <String Key="Pearl.Name.52907" Value="Tradimento degli Amanti" />
+
+    <String Key="Pearl.Name.52908" Value="Carro fuori controllo" />
+
+    <String Key="Pearl.Name.52909" Value="Forza decadente" />
+
+    <String Key="Pearl.Name.52910" Value="Eremita silenzioso" />
+
+    <String Key="Pearl.Name.52911" Value="Fortuna caotica" />
+
+    <String Key="Pearl.Name.52912" Value="Giustizia del malvagio" />
+
+    <String Key="Pearl.Name.52913" Value="Agonia dell'Appeso" />
+
+    <String Key="Pearl.Name.52914" Value="Decreto della Morte" />
+
+    <String Key="Pearl.Name.52915" Value="Crollo della Temperanza" />
+
+    <String Key="Pearl.Name.52916" Value="Diavolo astuto" />
+
+    <String Key="Pearl.Name.52917" Value="Torre Bianca crollata" />
+
+    <String Key="Pearl.Name.52918" Value="Stella fioca" />
+
+    <String Key="Pearl.Name.52919" Value="Luna stagnante" />
+
+    <String Key="Pearl.Name.52920" Value="Sole caduto" />
+
+    <String Key="Pearl.Name.52921" Value="Giudizio ingiusto" />
+
+    <String Key="Pearl.Name.52922" Value="Mondo al collasso" />
+
+    <String Key="Pearl.Description.51101" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni 300 monete." />
+
+    <String Key="Pearl.Description.51102" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni &lt;color=#d6b85b&gt;[Salvadanaio di Lanny]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51103" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni una &lt;color=#D77D3A&gt;reliquia leggendaria non identificata&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51104" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni una &lt;color=#d6b85b&gt;[Moneta portafortuna universale]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51105" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni permanentemente gli effetti di 2 &lt;color=#d6b85b&gt;[Fornaci ardenti]&lt;/color&gt; e 2 &lt;color=#d6b85b&gt;[Crogioli alchemici]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51201" Value="Tutte le reliquie nei forzieri e nei negozi sono reliquie forgiate." />
+
+    <String Key="Pearl.Description.51202" Value="&lt;color=#d6b85b&gt;Quando entri in un negozio:&lt;/color&gt; ottieni una &lt;color=#d6b85b&gt;[Pozione del martello leggendario]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51203" Value="Quando acquisti il primo oggetto in un negozio, ne ottieni una copia aggiuntiva." />
+
+    <String Key="Pearl.Description.51301" Value="Dopo aver aggiornato il negozio 7 volte, ottieni una &lt;color=#D77D3A&gt;reliquia leggendaria non identificata&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51302" Value="I prezzi degli oggetti nei negozi sono ridotti del 30%." />
+
+    <String Key="Pearl.Description.51401" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 10% di probabilità che questo proiettile infligga il 500% di danni aggiuntivi." />
+
+    <String Key="Pearl.Description.51402" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; il tuo prossimo colpo attiva la Trasmutazione dell'elemento delle reliquie che possiedi." />
+
+    <String Key="Pearl.Description.51403" Value="Tempo di recupero dell'abilità di battaglia ridotto di 3 secondi." />
+
+    <String Key="Pearl.Description.51404" Value="Per ogni reliquia che porti, i danni elementali del suo elemento corrispondente aumentano del 10%." />
+
+    <String Key="Pearl.Description.51501" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; libera 16 palle di fuoco verso l'esterno, infliggendo il 200% dei danni elementali dell'arma principale." />
+
+    <String Key="Pearl.Description.51502" Value="&lt;color=#d6b85b&gt;Dopo aver usato la suprema:&lt;/color&gt; libera 16 gigantesche palle di fuoco perforanti, infliggendo il 1000% dei danni elementali dell'arma principale. Le palle di fuoco evocano vortici di fiamme che infliggono ogni secondo il 50% dei danni elementali dell'arma principale per 3 secondi." />
+
+    <String Key="Pearl.Description.51503" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; sotto tutti i nemici crescono delle spine, che infliggono il 100% dei danni elementali dell'arma principale e li immobilizzano per 1 secondo." />
+
+    <String Key="Pearl.Description.51504" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; scaglia un coltello perforante contro il nemico con la minaccia più elevata, infliggendo il 1000% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51505" Value="&lt;color=#d6b85b&gt;Mentre spari:&lt;/color&gt; 80% di probabilità adattiva di aggiungere una ruota danzante, che infligge il 300% di &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51506" Value="&lt;color=#d6b85b&gt;Dopo essere entrato in combattimento:&lt;/color&gt; evoca un anello di fuoco mortale presso il nemico più vicino. L'anello infligge ogni secondo il 200% di &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; e si sposta sempre verso il nemico più vicino a te." />
+
+    <String Key="Pearl.Description.51507" Value="&lt;color=#d6b85b&gt;Quando vieni colpito:&lt;/color&gt; lancia una massa di crema contro l'attaccante, infliggendo il 5000% di &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt; e congelando tutti i nemici nell'area." />
+
+    <String Key="Pearl.Description.51508" Value="Ogni 2 secondi evoca un corvo. Il corvo carica il nemico più vicino, infliggendo il 50% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; ad area e applicando 1 Trasmutazione casuale." />
+
+    <String Key="Pearl.Description.51509" Value="&lt;color=#d6b85b&gt;Dopo aver usato la suprema:&lt;/color&gt; evoca un fantasma dell'Artigliere infernale, che incanala una raffica di proiettili a ventaglio nella direzione mirata, infliggendo il 300% dei danni elementali dell'arma principale ogni 0,3 secondi per 3 secondi." />
+
+    <String Key="Pearl.Description.51510" Value="Quando infliggi &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt;: ogni 0,5 secondi evoca una meteora che colpisce il bersaglio, infliggendo il 300% dei danni elementali dell'arma principale e applicando una vulnerabilità ai danni elementali dell'arma principale del 50%. Si attiva 3 volte." />
+
+    <String Key="Pearl.Description.51511" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9032\&quot;&gt;[Colpo finale]:&lt;/link&gt;&lt;/color&gt; scocca una freccia dell'anima. Le frecce dell'anima infliggono &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; pari al 100% dell'attacco dei proiettili e sono influenzate dal numero di proiettili." />
+
+    <String Key="Pearl.Description.51512" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; sputa melma della possibilità, infliggendo il 500% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt; e causando Paura, quindi sputa Lacrime lunari che infliggono il 200% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51513" Value="&lt;color=#d6b85b&gt;Dopo essere entrato in combattimento:&lt;/color&gt; ogni 3 secondi scatena da 1 a 3 fendenti dimensionali contro tutti i nemici vicini, ciascuno dei quali infligge il 150% di &lt;color=#fff8cb&gt;danni puri&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51514" Value="&lt;color=#d6b85b&gt;Dopo aver usato la suprema:&lt;/color&gt; dopo un breve ritardo, scatena una marea di punizione divina contro il nemico più vicino, infliggendo ogni secondo il 4000% dei danni elementali dell'arma principale per 3 secondi." />
+
+    <String Key="Pearl.Description.51901" Value="Il tuo effetto di &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt; si attiva 1 volta aggiuntiva." />
+
+    <String Key="Pearl.Description.51902" Value="&lt;color=#d6b85b&gt;Dopo aver usato l'abilità di battaglia:&lt;/color&gt; tutti i nemici diventano &lt;color=#d6b85b&gt;[Conigli]&lt;/color&gt; per 2 secondi. Infliggi il 50% di danni aggiuntivi ai &lt;color=#d6b85b&gt;[Conigli]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51903" Value="Dopo aver subito danni, ottieni &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt; pari ai danni subiti." />
+
+    <String Key="Pearl.Description.51904" Value="Quando smantelli un oggetto, ne ricevi uno dello stesso tipo. Una volta per fase." />
+
+    <String Key="Pearl.Description.51905" Value="Tutti i danni inflitti e le cure possono ora essere critici." />
+
+    <String Key="Pearl.Description.51906" Value="Quando un nemico muore: azzera il tempo di recupero dell'abilità di battaglia." />
+
+    <String Key="Pearl.Description.51907" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni permanentemente gli effetti di &lt;color=#d6b85b&gt;[Carta dei tarocchi: Gli Amanti]&lt;/color&gt; e &lt;color=#d6b85b&gt;[Dono degli Amanti]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51908" Value="Distanza della schivata +75%. Infliggi il 100% di &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt; e il 100% di &lt;color=#f7e301&gt;danni elettrici&lt;/color&gt; ai nemici lungo il percorso." />
+
+    <String Key="Pearl.Description.51909" Value="Gli aumenti dei danni subiti non hanno effetto su di te. Ottieni una riduzione complessiva dei danni del 20%." />
+
+    <String Key="Pearl.Description.51910" Value="Quando non ci sono nemici entro 500 metri, ottieni una riduzione complessiva dei danni del 30%." />
+
+    <String Key="Pearl.Description.51911" Value="Quando scegli le reliquie, puoi aggiornare la selezione 1 volta aggiuntiva." />
+
+    <String Key="Pearl.Description.51912" Value="La salute ripristinata nei negozi e nei crocevia viene convertita in altrettanta &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51913" Value="Il tuo effetto di &lt;link=\&quot;9022\&quot;&gt;&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;&lt;/link&gt; si attiva 1 volta aggiuntiva." />
+
+    <String Key="Pearl.Description.51914" Value="Il tuo effetto di &lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt; si attiva 1 volta aggiuntiva." />
+
+    <String Key="Pearl.Description.51915" Value="Il primo oggetto che acquisti in un negozio è gratuito." />
+
+    <String Key="Pearl.Description.51916" Value="Quando completi una fase senza aver subito danni, viene rilasciato un oggetto di qualità &lt;color=#bd30e7&gt;epica&lt;/color&gt; o superiore." />
+
+    <String Key="Pearl.Description.51917" Value="&lt;color=#d6b85b&gt;All'inizio di una partita:&lt;/color&gt; ottieni &lt;color=#d6b85b&gt;[Chiave della Torre]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.51918" Value="Dopo l'eliminazione dell'intera squadra, tutti risorgono con il 100% della salute. Una sola volta." />
+
+    <String Key="Pearl.Description.51919" Value="Quando attivi Trasmutazione, ottieni 1 &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;. Limite di &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt; +999." />
+
+    <String Key="Pearl.Description.51920" Value="Aumenti di dimensioni e ottieni 100 salute base. Tutti i danni elementali +20%." />
+
+    <String Key="Pearl.Description.51921" Value="Quando infliggi danni, hai il 10% di probabilità di infliggerne 10 volte tanto. Se non si attiva, la probabilità aumenta del 10%; si azzera dopo l'attivazione." />
+
+    <String Key="Pearl.Description.51922" Value="&lt;color=#d6b85b&gt;Quando entri in un negozio:&lt;/color&gt; ottieni 2 &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt;, 2 &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt; e 2 &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt;. Si ripete 10 volte." />
+
+    <String Key="Pearl.Description.52101" Value="Quando i nemici subiscono &lt;color=#f44f06&gt;danni da fuoco&lt;/color&gt;, sprigionano un pilastro di fuoco presso ogni giocatore." />
+
+    <String Key="Pearl.Description.52102" Value="Quando i nemici subiscono &lt;color=#e92f2f&gt;danni fisici&lt;/color&gt;, liberano una raffica di proiettili tutt'intorno." />
+
+    <String Key="Pearl.Description.52103" Value="Quando i nemici subiscono &lt;color=#3dda4f&gt;danni da acido&lt;/color&gt;, lasciano una pozza velenosa nella loro posizione." />
+
+    <String Key="Pearl.Description.52104" Value="Dopo aver subito &lt;color=#f7e301&gt;danni elettrici&lt;/color&gt;, i nemici diventano invincibili per 1 secondo." />
+
+    <String Key="Pearl.Description.52105" Value="I nemici sono immuni a tutti gli effetti di controllo mentre subiscono &lt;color=#11f7ef&gt;danni da gelo&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.52201" Value="Tutti i mostri ottengono +50% stabilità e +10% a tutte le resistenze." />
+
+    <String Key="Pearl.Description.52202" Value="Tutti i mostri hanno stabilità completa e +30% a tutte le resistenze." />
+
+    <String Key="Pearl.Description.52301" Value="Alcuni nemici possiedono un affisso casuale." />
+
+    <String Key="Pearl.Description.52302" Value="Alcuni nemici possiedono due affissi casuali." />
+
+    <String Key="Pearl.Description.52303" Value="Alcuni nemici possiedono tre affissi casuali." />
+
+    <String Key="Pearl.Description.52401" Value="Tempo di recupero dell'abilità del componente d'arma +50%." />
+
+    <String Key="Pearl.Description.52402" Value="Cadenza di fuoco base e velocità di ricarica -33%." />
+
+    <String Key="Pearl.Description.52403" Value="Tempo di recupero dell'abilità del componente d'arma +100%." />
+
+    <String Key="Pearl.Description.52404" Value="Cadenza di fuoco base e velocità di ricarica -50%." />
+
+    <String Key="Pearl.Description.52501" Value="Per ogni punto di differenza tra &lt;color=#f44f06&gt;&lt;link=\&quot;9023\&quot;&gt;[Brace]&lt;/link&gt;&lt;/color&gt; e &lt;color=#3dda4f&gt;&lt;link=\&quot;9024\&quot;&gt;[Crescita]&lt;/link&gt;&lt;/color&gt;, i danni subiti aumentano del 2%." />
+
+    <String Key="Pearl.Description.52502" Value="&lt;color=#d6b85b&gt;Quando entri in combattimento:&lt;/color&gt; il tuo campo visivo si riduce del 50%." />
+
+    <String Key="Pearl.Description.52503" Value="&lt;color=#d6b85b&gt;Quando entri in combattimento:&lt;/color&gt; perdi l'1% della salute al secondo, quindi recuperi la stessa quantità al termine del combattimento." />
+
+    <String Key="Pearl.Description.52504" Value="Per 3 secondi dopo aver subito danni, sei &lt;color=#d6b85b&gt;[Silenziato]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.52505" Value="Per ogni nemico entro 300 metri, perdi l'1% della salute al secondo." />
+
+    <String Key="Pearl.Description.52506" Value="Mentre sei in combattimento, ti muovi sempre nell'ultima direzione scelta." />
+
+    <String Key="Pearl.Description.52507" Value="La ricarica ha il 30% di probabilità di fallire." />
+
+    <String Key="Pearl.Description.52508" Value="I danni dei nemici hanno il 30% di probabilità di essere critici." />
+
+    <String Key="Pearl.Description.52509" Value="La schivata ha un tempo di recupero di 1 secondo." />
+
+    <String Key="Pearl.Description.52510" Value="La tua salute può essere ripristinata soltanto fino al 70%." />
+
+    <String Key="Pearl.Description.52511" Value="&lt;color=#d6b85b&gt;Quando entri in un crocevia:&lt;/color&gt; smantella automaticamente le cinque reliquie di qualità più bassa." />
+
+    <String Key="Pearl.Description.52601" Value="Quando un nemico muore, gli altri nemici ottengono +10% all'attacco fino al termine del combattimento." />
+
+    <String Key="Pearl.Description.52602" Value="Quando un nemico ti danneggia, ripristina il 50% della propria salute. I boss ne ripristinano invece il 10%." />
+
+    <String Key="Pearl.Description.52603" Value="Quando un nemico muore, il suo cadavere provoca un'Esplosione di ghiaccio che ti congela." />
+
+    <String Key="Pearl.Description.52604" Value="Quando un nemico muore, lascia una pozza velenosa permanente." />
+
+    <String Key="Pearl.Description.52605" Value="Quando la salute di un nemico scende sotto il 10%, diventa invincibile per 5 secondi." />
+
+    <String Key="Pearl.Description.52701" Value="Salute del boss +100%, danni inflitti +20%." />
+
+    <String Key="Pearl.Description.52702" Value="Salute dei nemici non boss +100%, danni inflitti +20%." />
+
+    <String Key="Pearl.Description.52801" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt;: evoca una lumaca velenosa che ti dà la caccia." />
+
+    <String Key="Pearl.Description.52802" Value="La Chimera del massacro ti dà la caccia." />
+
+    <String Key="Pearl.Description.52803" Value="Il Capo del culto guaritore ti darà la caccia." />
+
+    <String Key="Pearl.Description.52901" Value="Il tuo effetto di &lt;color=#d6b85b&gt;&lt;link=\&quot;9001\&quot;&gt;[Partenza]&lt;/link&gt;&lt;/color&gt; ha il 50% di probabilità di fallire." />
+
+    <String Key="Pearl.Description.52902" Value="&lt;color=#d6b85b&gt;&lt;link=\&quot;9031\&quot;&gt;[Primo colpo]&lt;/link&gt;&lt;/color&gt;: 30% di probabilità di fare cilecca e perdere tutti i proiettili." />
+
+    <String Key="Pearl.Description.52903" Value="Per ogni 1% di salute aggiuntiva posseduta, tutti i danni subiti aumentano dello 0,5%." />
+
+    <String Key="Pearl.Description.52904" Value="Smantellare oggetti non conferisce più monete." />
+
+    <String Key="Pearl.Description.52905" Value="Non puoi infliggere colpi critici." />
+
+    <String Key="Pearl.Description.52906" Value="Sei giudicato eretico e non puoi ricevere cure nei negozi." />
+
+    <String Key="Pearl.Description.52907" Value="Distrugge lo slot dell'arma secondaria." />
+
+    <String Key="Pearl.Description.52908" Value="Dopo aver schivato, scivoli per altri 0,5 secondi." />
+
+    <String Key="Pearl.Description.52909" Value="Ogni volta che subisci danni, ottieni 1 accumulo di vulnerabilità del 33%. Viene rimosso dopo aver completato la fase." />
+
+    <String Key="Pearl.Description.52910" Value="Quando non ci sono nemici entro 700 metri, sei &lt;color=#d6b85b&gt;[Silenziato]&lt;/color&gt;." />
+
+    <String Key="Pearl.Description.52911" Value="Quando apri il forziere di completamento, hai il 33% di probabilità di non ricevere alcuna ricompensa." />
+
+    <String Key="Pearl.Description.52912" Value="Gli attacchi nemici ignorano &lt;color=#11f7ef&gt;&lt;link=\&quot;9025\&quot;&gt;[Armatura]&lt;/link&gt;&lt;/color&gt; e ti danneggiano direttamente." />
+
+    <String Key="Pearl.Description.52913" Value="Il tuo effetto di &lt;link=\&quot;9022\&quot;&gt;&lt;color=#d6b85b&gt;[Frantumazione]&lt;/color&gt;&lt;/link&gt; ha il 50% di probabilità di fallire." />
+
+    <String Key="Pearl.Description.52914" Value="Il tuo effetto di &lt;color=#d6b85b&gt;&lt;link=\&quot;9002\&quot;&gt;[Destinazione]&lt;/link&gt;&lt;/color&gt; ha il 50% di probabilità di fallire." />
+
+    <String Key="Pearl.Description.52915" Value="Dopo aver acquistato un oggetto in un negozio, i prezzi aumentano permanentemente del 20%." />
+
+    <String Key="Pearl.Description.52916" Value="Per ogni oggetto leggendario che porti, ottieni il 30% di vulnerabilità." />
+
+    <String Key="Pearl.Description.52917" Value="Slot carte dei tarocchi -2" />
+
+    <String Key="Pearl.Description.52918" Value="Tutte le abilità di resurrezione sono disattivate. Non puoi rianimare i compagni in combattimento." />
+
+    <String Key="Pearl.Description.52919" Value="I nemici possono ricevere effetti di Trasmutazione al massimo una volta al secondo." />
+
+    <String Key="Pearl.Description.52920" Value="Ti rimpicciolisci. Tutti i nemici ti infliggono il 50% di danni aggiuntivi." />
+
+    <String Key="Pearl.Description.52921" Value="Quando la tua salute è inferiore al 50%, subire danni ti uccide all'istante." />
+
+    <String Key="Pearl.Description.52922" Value="Slot reliquie -4" />
+
+  </Dictionary>
+
+</Dictionaries>
