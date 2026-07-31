@@ -34,6 +34,10 @@
 
     <String Key="GameUI.Setting.Rule.6" Value="Nascondi effetti" />
 
+    <String Key="GameUI.Setting.Rule.7" Value="Numero di oggetti rilasciati maggiore o uguale a" />
+
+    <String Key="GameUI.Setting.Rule.8" Value="Qualità di smantellamento minore o uguale a" />
+
     <String Key="GameUI.Setting.Frame.1" Value="Impostazioni schermo" />
 
     <String Key="GameUI.Setting.Frame.2" Value="Schermo intero" />
@@ -71,6 +75,8 @@
     <String Key="GameUI.Setting.Frame.18" Value="Stabilizzazione frequenza fotogrammi" />
 
     <String Key="GameUI.Setting.Frame.19" Value="Qualità effetti dei compagni" />
+
+    <String Key="GameUI.Setting.Frame.20" Value="Limite della frequenza dei fotogrammi" />
 
     <String Key="GameUI.Setting.Control.1" Value="Muovi in alto" />
 
@@ -110,6 +116,8 @@
 
     <String Key="GameUI.Setting.Control.19" Value="Mira automatica (priorità boss)" />
 
+    <String Key="GameUI.Setting.Control.20" Value="Intensità della vibrazione del controller" />
+
     <String Key="GameUI.Setting.1" Value="Ripristina" />
 
     <String Key="GameUI.Setting.2" Value="Indietro" />
@@ -117,6 +125,8 @@
     <String Key="GameUI.Setting.3" Value="Quando è attiva, alcuni effetti vengono disabilitati a frequenze fotogrammi basse per stabilizzare le prestazioni." />
 
     <String Key="GameUI.Setting.4" Value="Quando questa opzione è attiva, tutti gli effetti dei compagni vengono nascosti." />
+
+    <String Key="GameUI.Setting.5" Value="Quando è abilitato: smantella automaticamente tutti gli oggetti idonei a terra quando le condizioni sono soddisfatte." />
 
     <String Key="GameUI.Save.1" Value="Seleziona" />
 
@@ -803,6 +813,8 @@
     <String Key="GameUI.Func.327" Value="La rete potrebbe presentare un'anomalia" />
 
     <String Key="GameUI.Func.328" Value="Possibili motivi per cui non puoi creare una stanza o entrare in quella di un altro giocatore:\n1. Steam è offline oppure l'inizializzazione di Steamworks SDK non è riuscita.\n2. Tu e il tuo compagno usate nodi VPN in regioni diverse, e questo può impedire l'attraversamento NAT di Steam.\n3. Disattivare la VPN mentre Steam è in esecuzione può interrompere la connessione ai server di Steam senza mostrare alcun avviso.\n\nPossibile soluzione: disattiva la VPN e riavvia Steam." />
+
+    <String Key="GameUI.Func.329" Value="Skin dorata" />
 
     <String Key="GameUI.Chatpter.1" Value="Atto I: Notte del cataclisma" />
 

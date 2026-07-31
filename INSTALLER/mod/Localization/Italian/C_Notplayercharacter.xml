@@ -154,6 +154,8 @@
 
     <String Key="Notplayercharacter.id.30721" Value="Tutti in silenzio" />
 
+    <String Key="Notplayercharacter.id.30741" Value="？？？" />
+
     <String Key="Notplayercharacter.Action.30111" Value="Parla" />
 
     <String Key="Notplayercharacter.Action.30112" Value="Parla" />

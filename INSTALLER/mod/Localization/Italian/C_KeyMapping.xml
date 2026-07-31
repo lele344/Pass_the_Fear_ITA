@@ -10,6 +10,10 @@
 
     <String Key="KeyMapping.Name.134" Value="Rotellina del mouse" />
 
+    <String Key="KeyMapping.Name.135" Value="Pulsante laterale del mouse" />
+
+    <String Key="KeyMapping.Name.136" Value="Pulsante laterale inferiore del mouse" />
+
   </Dictionary>
 
 </Dictionaries>

@@ -34,6 +34,30 @@
 
     <String Key="Difficulty.DifficultyName.6202" Value="Realtà" />
 
+    <String Key="Difficulty.DifficultyName.7101" Value="La Luna di Sangue si avvicina." />
+
+    <String Key="Difficulty.DifficultyName.7201" Value="La Luna di Sangue si avvicina." />
+
+    <String Key="Difficulty.DifficultyName.7202" Value="La Luna di Sangue si avvicina." />
+
+    <String Key="Difficulty.DifficultyName.8101" Value="" />
+
+    <String Key="Difficulty.DifficultyName.8102" Value="" />
+
+    <String Key="Difficulty.DifficultyName.8103" Value="" />
+
+    <String Key="Difficulty.DifficultyName.9101" Value="" />
+
+    <String Key="Difficulty.DifficultyName.9102" Value="" />
+
+    <String Key="Difficulty.DifficultyName.9103" Value="" />
+
+    <String Key="Difficulty.DifficultyName.10101" Value="" />
+
+    <String Key="Difficulty.DifficultyName.10102" Value="" />
+
+    <String Key="Difficulty.DifficultyName.10103" Value="" />
+
     <String Key="Difficulty.Description.1101" Value="&lt;color=#3dda4f&gt;Subisci il 50% di danni in meno.&lt;/color&gt;" />
 
     <String Key="Difficulty.Description.1201" Value="&lt;color=#f44f06&gt;Gemme dell'Anima ottenute ed ESP della squadra ottenuta -50%.&lt;/color&gt;" />
@@ -63,6 +87,12 @@
     <String Key="Difficulty.Description.6201" Value="&lt;color=#f44f06&gt;Prima della partenza, rivela 3 Cicatrici di Battaglia del Caos. Ogni capitolo rivela 1 Cicatrice di Battaglia del Caos aggiuntiva.&lt;/color&gt;" />
 
     <String Key="Difficulty.Description.6202" Value="&lt;color=#f44f06&gt;La Calamità si diffonde. Compaiono nemici dei 4 capitoli successivi.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.7101" Value="&lt;color=#3dda4f&gt;Il Cacciatore diventa un Maestro dei Tesori, aumentando la probabilità di ottenere armi e accessori &lt;color=#ff4b9a&gt;Mitici&lt;/color&gt;.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.7201" Value="&lt;color=#f44f06&gt;La Luna di Sangue sta per sorgere, e tutti i mostri verranno potenziati.&lt;/color&gt;" />
+
+    <String Key="Difficulty.Description.7202" Value="&lt;color=#f44f06&gt;È difficile immaginare quali terribili eventi si verificheranno con l'arrivo della Luna di Sangue.&lt;/color&gt;" />
 
   </Dictionary>
 
